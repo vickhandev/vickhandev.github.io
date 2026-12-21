@@ -96,9 +96,26 @@ def candidate_places(text):
     return out
 
 
-def geocode(name, cache):
-    """City-level coordinates for a place name, via OpenStreetMap Nominatim (max 1 request a second, cached)."""
-    key = name.lower()
+TLD_COUNTRY = {"uk": "gb", "ie": "ie", "au": "au", "nz": "nz", "ca": "ca", "in": "in", "za": "za", "ph": "ph", "sg": "sg",
+               "de": "de", "fr": "fr", "es": "es", "it": "it", "nl": "nl", "jp": "jp", "br": "br", "mx": "mx", "ar": "ar", "my": "my"}
+TOWN_TYPES = {"city", "town", "village", "hamlet", "suburb", "municipality", "borough", "neighbourhood", "quarter"}
+
+
+def country_hint(site):
+    m = re.search(r"\.([a-z]{2})/?$", site.strip().lower().rstrip("/"))
+    if m and m.group(1) in TLD_COUNTRY:
+        return TLD_COUNTRY[m.group(1)]
+    if re.search(r"\.gov/?$|\.us/?$", site):
+        return "us"
+    return None
+
+
+def geocode(name, cache, cc=None):
+    """City-level coordinates for a place name, via OpenStreetMap Nominatim (max 1 request a second, cached).
+    Only towns and cities are accepted, unless the story qualifies the name ("Fresno, California"), so a
+    vague region never becomes a wrong pin. The news site's country domain (.ie, .co.uk) narrows the search."""
+    qualified = "," in name
+    key = name.lower() + ("|" + cc if cc else "")
     if key in cache:
         return cache[key]
     wait = 1.1 - (time.time() - _last_geo[0])
@@ -107,13 +124,24 @@ def geocode(name, cache):
     _last_geo[0] = time.time()
     res = None
     try:
-        r = requests.get("https://nominatim.openstreetmap.org/search", params={"q": name, "format": "json", "limit": 1, "addressdetails": 0},
-                         headers={"User-Agent": UA}, timeout=20)
+        params = {"q": name, "format": "jsonv2", "limit": 5, "addressdetails": 0}
+        if cc:
+            params["countrycodes"] = cc
+        r = requests.get("https://nominatim.openstreetmap.org/search", params=params, headers={"User-Agent": UA}, timeout=20)
         if r.status_code == 200 and r.json():
-            g = r.json()[0]
-            if g.get("class") in ("place", "boundary") or g.get("type") in ("city", "town", "village", "hamlet", "administrative", "county", "state", "suburb", "island"):
-                res = {"place": g.get("display_name", name).split(",")[0] + ("" if "," not in g.get("display_name", "") else ", " + g["display_name"].split(",")[-1].strip()),
-                       "lat": round(float(g["lat"]), 2), "lon": round(float(g["lon"]), 2)}
+            hits = r.json()
+            towns = [g for g in hits if g.get("addresstype") in TOWN_TYPES or g.get("type") in TOWN_TYPES]
+            pick = towns[0] if towns else (hits[0] if qualified else None)
+            # Two equally likely towns of this name in different countries? Too ambiguous to pin.
+            if pick and not qualified and not cc and len(towns) > 1:
+                other = towns[1]
+                if other["display_name"].split(",")[-1] != pick["display_name"].split(",")[-1] and \
+                        float(other.get("importance", 0)) > 0.8 * float(pick.get("importance", 0)):
+                    pick = None
+            if pick:
+                parts = [p.strip() for p in pick.get("display_name", name).split(",")]
+                res = {"place": parts[0] + (", " + parts[-1] if len(parts) > 1 else ""),
+                       "lat": round(float(pick["lat"]), 2), "lon": round(float(pick["lon"]), 2)}
     except (requests.RequestException, ValueError, KeyError):
         return None  # don't cache network errors
     cache[key] = res
@@ -121,8 +149,10 @@ def geocode(name, cache):
 
 
 def locate(text, cache):
+    text, _, site = text.partition(" ||")
+    cc = country_hint(site)
     for p in candidate_places(text)[:3]:
-        g = geocode(p, cache)
+        g = geocode(p, cache, cc)
         if g:
             return g
     return None
@@ -177,7 +207,8 @@ def parse(xml_bytes, default_source):
         source = (src.text.strip() if src is not None and src.text else default_source)
         date = it.findtext("pubDate")
         desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
-        out.append((title, link, source, date, desc))
+        site = src.get("url", "") if src is not None else ""
+        out.append((title, link, source, date, desc + " ||" + site))
     for it in root.iter("{http://www.w3.org/2005/Atom}entry"):
         title = html.unescape((it.findtext("a:title", namespaces=ns) or "").strip())
         l = it.find("a:link", ns)
@@ -228,6 +259,8 @@ def main():
                 it["kind"] = it.get("kind") if it.get("kind") not in (None, "creature") else classify(it["title"])
             if it["kind"]:
                 old[it["link"]] = it
+                if "lat" not in it and not it.get("geoTried"):
+                    it["relocate"] = True
     seen_titles = {it["title"].lower() for it in old.values()}
     geocache = json.load(open(GEOCACHE, encoding="utf-8")) if os.path.exists(GEOCACHE) else {}
     added = 0
@@ -250,15 +283,21 @@ def main():
             if not kind or NOT_ABOUT.search(clean):
                 continue
             item = {"title": clean, "source": source, "link": link, "date": d.isoformat(),
-                    "creatures": creatures,
+                    "creatures": creatures, "inRelease": any(c["name"] in release for c in creatures),
                     "kind": kind, "label": "Reported, unverified"}
-            where = locate(clean + " . " + desc[:300], geocache)
+            where = locate(clean + " ||" + desc.rpartition(" ||")[2], geocache)
             if where:
                 item.update(where)
             old[link] = item
             seen_titles.add(clean.lower())
             added += 1
         time.sleep(1)
+    for it in old.values():
+        if it.pop("relocate", False):
+            it["geoTried"] = True
+            where = locate(it["title"], geocache)
+            if where:
+                it.update(where)
     items = [it for it in old.values() if now - to_dt(it["date"]) <= timedelta(days=KEEP_DAYS)]
     items.sort(key=lambda it: it["date"], reverse=True)
     items = items[:MAX_ITEMS]
