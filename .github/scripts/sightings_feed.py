@@ -99,6 +99,20 @@ def candidate_places(text):
 TLD_COUNTRY = {"uk": "gb", "ie": "ie", "au": "au", "nz": "nz", "ca": "ca", "in": "in", "za": "za", "ph": "ph", "sg": "sg",
                "de": "de", "fr": "fr", "es": "es", "it": "it", "nl": "nl", "jp": "jp", "br": "br", "mx": "mx", "ar": "ar", "my": "my"}
 TOWN_TYPES = {"city", "town", "village", "hamlet", "suburb", "municipality", "borough", "neighbourhood", "quarter"}
+PLACE_TYPES = TOWN_TYPES | {"county", "state", "province", "region", "island", "administrative", "district"}
+
+
+def _norm(x):
+    import unicodedata
+    x = unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower()
+    x = re.sub(r"\b(county|city|town|of|the|state|province)\b", " ", x)
+    return re.sub(r"[^a-z]+", "", x)
+
+
+def same_name(query, found):
+    """The geocoder's answer must actually be the place the story named (no fuzzy look-alikes)."""
+    q, f = _norm(query.split(",")[0]), _norm(found)
+    return bool(q) and bool(f) and (q == f or (len(q) >= 5 and (q in f or f in q)))
 
 
 def country_hint(site):
@@ -112,8 +126,9 @@ def country_hint(site):
 
 def geocode(name, cache, cc=None):
     """City-level coordinates for a place name, via OpenStreetMap Nominatim (max 1 request a second, cached).
-    Only towns and cities are accepted, unless the story qualifies the name ("Fresno, California"), so a
-    vague region never becomes a wrong pin. The news site's country domain (.ie, .co.uk) narrows the search."""
+    Only towns, cities, counties and islands whose name really matches are accepted (wider regions only when
+    the story qualifies the name, e.g. "Fresno, California"), and names shared by similar places in different
+    countries are skipped, so a vague story never becomes a wrong pin. The news site's country domain (.ie, .co.uk) narrows the search."""
     qualified = "," in name
     key = name.lower() + ("|" + cc if cc else "")
     if key in cache:
@@ -129,14 +144,16 @@ def geocode(name, cache, cc=None):
             params["countrycodes"] = cc
         r = requests.get("https://nominatim.openstreetmap.org/search", params=params, headers={"User-Agent": UA}, timeout=20)
         if r.status_code == 200 and r.json():
-            hits = r.json()
-            towns = [g for g in hits if g.get("addresstype") in TOWN_TYPES or g.get("type") in TOWN_TYPES]
-            pick = towns[0] if towns else (hits[0] if qualified else None)
-            # Two equally likely towns of this name in different countries? Too ambiguous to pin.
-            if pick and not qualified and not cc and len(towns) > 1:
-                other = towns[1]
-                if other["display_name"].split(",")[-1] != pick["display_name"].split(",")[-1] and \
-                        float(other.get("importance", 0)) > 0.8 * float(pick.get("importance", 0)):
+            hits = [g for g in r.json() if g.get("addresstype") in PLACE_TYPES or g.get("type") in PLACE_TYPES]
+            hits = [g for g in hits if same_name(name, g.get("name", ""))]
+            if not qualified:
+                hits = [g for g in hits if g.get("addresstype") in TOWN_TYPES or g.get("addresstype") in ("county", "island")]
+            pick = hits[0] if hits else None
+            # Same name in two countries with similar prominence: too ambiguous to pin.
+            if pick and not qualified and not cc and len(hits) > 1:
+                country = lambda g: g["display_name"].split(",")[-1].strip()
+                rivals = [g for g in hits[1:] if country(g) != country(pick)]
+                if rivals and float(rivals[0].get("importance", 0)) > 0.6 * float(pick.get("importance", 0)):
                     pick = None
             if pick:
                 parts = [p.strip() for p in pick.get("display_name", name).split(",")]
@@ -283,7 +300,7 @@ def main():
             if not kind or NOT_ABOUT.search(clean):
                 continue
             item = {"title": clean, "source": source, "link": link, "date": d.isoformat(),
-                    "creatures": creatures, "inRelease": any(c["name"] in release for c in creatures),
+                    "creatures": creatures,
                     "kind": kind, "label": "Reported, unverified"}
             where = locate(clean + " ||" + desc.rpartition(" ||")[2], geocache)
             if where:
