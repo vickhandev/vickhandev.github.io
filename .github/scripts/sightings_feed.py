@@ -69,7 +69,7 @@ PHENOMENA = [
     ("creature", re.compile(r"\b(mysterious|strange|unknown|unidentified) (creature|animal|beast)\b|\bcryptid", re.I)),
     ("unexplained", re.compile(r"\b(unexplained|mysterious) (boom|noise|sound|hum)s?\b", re.I)),
 ]
-PLACE = re.compile(r"\b(?:in|near|over|outside|above|at)\s+((?:[A-Z][\w.'’-]+)(?:\s+[A-Z][\w.'’-]+){0,3}(?:,\s*[A-Z][\w.]+(?:\s+[A-Z][\w]+)?)?)")
+PLACE = re.compile(r"\b(?:in|near|over|outside|above|at|across|around|from)\s+((?:[A-Z][\w.'’-]+)(?:\s+[A-Z][\w.'’-]+){0,3}(?:,\s*[A-Z][\w.]+(?:\s+[A-Z][\w]+)?)?)")
 NOT_PLACES = {"The", "A", "An", "My", "Our", "Your", "His", "Her", "Their", "Halloween", "Christmas", "December", "January",
               "Night", "Video", "Photos", "Watch", "New", "This", "That", "Home", "School", "Area", "Town", "City", "Space"}
 GEOCACHE = os.environ.get("FEED_GEOCACHE", os.path.join(os.path.dirname(OUT), "geocache.json"))
