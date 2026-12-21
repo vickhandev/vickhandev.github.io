@@ -29,6 +29,9 @@ SEARCHES = [
     "chupacabra", "mothman", "yeti", "skinwalker", "dogman sighting", "lake monster",
     "sea serpent sighting", "thylacine sighting", "big cat sighting", "jersey devil",
     "wendigo", "folklore creature", "mythical creature", "monster sighting", "UMA 未確認生物",
+    # General strange happenings, pinned by the place the story names.
+    "UFO sighting", "UAP sighting", "strange lights in the sky", "mysterious lights", "ghost sighting",
+    "haunted house report", "paranormal activity", "unexplained noise", "mysterious creature spotted",
 ]
 FEEDS = [("https://news.google.com/rss/search?q=%s+when:7d&hl=en-US&gl=US&ceid=US:en" % quote_plus(q), "Google News") for q in SEARCHES]
 FEEDS += [
@@ -58,6 +61,68 @@ QUALIFIERS = {"creature", "heraldry", "mythology", "folklore", "myth", "legend",
 
 def slug(n):
     return re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
+
+
+PHENOMENA = [
+    ("ufo", re.compile(r"\b(ufos?|uaps?|flying saucers?|unidentified (flying|aerial|anomalous)|lights? (in|over) the sky|mysterious lights?|strange lights?|orbs? (seen|spotted))\b", re.I)),
+    ("ghost", re.compile(r"\b(ghosts?|haunt(ed|ing)|apparitions?|poltergeists?|spirits? (seen|caught)|paranormal)\b", re.I)),
+    ("creature", re.compile(r"\b(mysterious|strange|unknown|unidentified) (creature|animal|beast)\b|\bcryptid", re.I)),
+    ("unexplained", re.compile(r"\b(unexplained|mysterious) (boom|noise|sound|hum)s?\b", re.I)),
+]
+PLACE = re.compile(r"\b(?:in|near|over|outside|above|at)\s+((?:[A-Z][\w.'’-]+)(?:\s+[A-Z][\w.'’-]+){0,3}(?:,\s*[A-Z][\w.]+(?:\s+[A-Z][\w]+)?)?)")
+NOT_PLACES = {"The", "A", "An", "My", "Our", "Your", "His", "Her", "Their", "Halloween", "Christmas", "December", "January",
+              "Night", "Video", "Photos", "Watch", "New", "This", "That", "Home", "School", "Area", "Town", "City", "Space"}
+GEOCACHE = os.environ.get("FEED_GEOCACHE", os.path.join(os.path.dirname(OUT), "geocache.json"))
+_last_geo = [0.0]
+
+
+def classify(title):
+    for kind, rx in PHENOMENA:
+        if rx.search(title):
+            return kind
+    return None
+
+
+def candidate_places(text):
+    out = []
+    for m in PLACE.finditer(text):
+        p = m.group(1).strip(" .,'’")
+        if p.split()[0] in NOT_PLACES or len(p) < 3:
+            continue
+        out.append(p)
+    return out
+
+
+def geocode(name, cache):
+    """City-level coordinates for a place name, via OpenStreetMap Nominatim (max 1 request a second, cached)."""
+    key = name.lower()
+    if key in cache:
+        return cache[key]
+    wait = 1.1 - (time.time() - _last_geo[0])
+    if wait > 0:
+        time.sleep(wait)
+    _last_geo[0] = time.time()
+    res = None
+    try:
+        r = requests.get("https://nominatim.openstreetmap.org/search", params={"q": name, "format": "json", "limit": 1, "addressdetails": 0},
+                         headers={"User-Agent": UA}, timeout=20)
+        if r.status_code == 200 and r.json():
+            g = r.json()[0]
+            if g.get("class") in ("place", "boundary") or g.get("type") in ("city", "town", "village", "hamlet", "administrative", "county", "state", "suburb", "island"):
+                res = {"place": g.get("display_name", name).split(",")[0] + ("" if "," not in g.get("display_name", "") else ", " + g["display_name"].split(",")[-1].strip()),
+                       "lat": round(float(g["lat"]), 2), "lon": round(float(g["lon"]), 2)}
+    except (requests.RequestException, ValueError, KeyError):
+        return None  # don't cache network errors
+    cache[key] = res
+    return res
+
+
+def locate(text, cache):
+    for p in candidate_places(text)[:3]:
+        g = geocode(p, cache)
+        if g:
+            return g
+    return None
 
 
 def load_names():
@@ -108,13 +173,14 @@ def parse(xml_bytes, default_source):
         src = it.find("source")
         source = (src.text.strip() if src is not None and src.text else default_source)
         date = it.findtext("pubDate")
-        out.append((title, link, source, date))
+        desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
+        out.append((title, link, source, date, desc))
     for it in root.iter("{http://www.w3.org/2005/Atom}entry"):
         title = html.unescape((it.findtext("a:title", namespaces=ns) or "").strip())
         l = it.find("a:link", ns)
         link = l.get("href") if l is not None else ""
         date = it.findtext("a:updated", namespaces=ns) or it.findtext("a:published", namespaces=ns)
-        out.append((title, link, default_source, date))
+        out.append((title, link, default_source, date, ""))
     return out
 
 
@@ -154,15 +220,20 @@ def main():
         for it in json.load(open(OUT, encoding="utf-8")).get("items", []):
             it["creatures"] = match(it["title"], terms)
             if it["creatures"]:
+                it["kind"] = "creature"
+            else:
+                it["kind"] = it.get("kind") if it.get("kind") not in (None, "creature") else classify(it["title"])
+            if it["kind"]:
                 old[it["link"]] = it
     seen_titles = {it["title"].lower() for it in old.values()}
+    geocache = json.load(open(GEOCACHE, encoding="utf-8")) if os.path.exists(GEOCACHE) else {}
     added = 0
     for url, src in FEEDS:
         body = fetch(url)
         if not body:
             print("skip", url, file=sys.stderr)
             continue
-        for title, link, source, date in parse(body, src):
+        for title, link, source, date, desc in parse(body, src):
             if not title or not link or link in old:
                 continue
             clean = re.sub(r"\s+-\s+[^-]+$", "", title) if src == "Google News" else title
@@ -184,6 +255,8 @@ def main():
     items.sort(key=lambda it: it["date"], reverse=True)
     items = items[:MAX_ITEMS]
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    with open(GEOCACHE, "w", encoding="utf-8") as f:
+        json.dump(geocache, f, ensure_ascii=False, indent=0, sort_keys=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump({"updated": now.isoformat(), "label": "Reported, unverified", "items": items}, f, ensure_ascii=False, indent=1)
     print(f"added {added}, total {len(items)}")
