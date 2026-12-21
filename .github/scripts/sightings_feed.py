@@ -246,11 +246,16 @@ def main():
             if now - d > timedelta(days=KEEP_DAYS):
                 continue
             creatures = match(clean, terms)
-            if not creatures:
+            kind = "creature" if creatures else classify(clean)
+            if not kind or NOT_ABOUT.search(clean):
                 continue
-            old[link] = {"title": clean, "source": source, "link": link, "date": d.isoformat(),
-                         "creatures": creatures,
-                         "label": "Reported, unverified"}
+            item = {"title": clean, "source": source, "link": link, "date": d.isoformat(),
+                    "creatures": creatures,
+                    "kind": kind, "label": "Reported, unverified"}
+            where = locate(clean + " . " + desc[:300], geocache)
+            if where:
+                item.update(where)
+            old[link] = item
             seen_titles.add(clean.lower())
             added += 1
         time.sleep(1)
