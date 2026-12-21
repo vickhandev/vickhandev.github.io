@@ -59,7 +59,10 @@ QUALIFIERS = {"creature", "heraldry", "mythology", "folklore", "myth", "legend",
               "japanese", "chinese", "portugal", "bird", "monster", "sea monster", "water ghost", "hungry ghost"}
 
 
+SLUG_T = str.maketrans({"ð": "d", "Ð": "d", "þ": "th", "Þ": "th", "æ": "ae", "Æ": "ae", "ø": "o", "Ø": "o", "œ": "oe", "ß": "ss", "ł": "l", "Ł": "l", "ı": "i", "ǫ": "o", "ħ": "h", "đ": "d"})
 def slug(n):
+    import unicodedata
+    n = unicodedata.normalize("NFKD", n.translate(SLUG_T)).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
 
 
