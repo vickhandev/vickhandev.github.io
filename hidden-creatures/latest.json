@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-21T13:22:45.273242+00:00",
+ "updated": "2026-12-21T19:06:02.214712+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "Mysterious 'black triangle' UFO caught on camera as witnesses describe giant 'hologram' that vanished in seconds",
+   "source": "Daily Mail",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUG03RHpaVDBxLUR5WElpa3pDMjRvSmZRTGFENjR0eVVxWUVoQVZIZm43UTVNSnlydG5tc2M1S1lPbkYxWUQxeW0wUGtDTDB4ZFNwWlhBSjF4TV9jT1UwM1dUTUowQXZwWnUwMXc5ZXhxNm5YeDBaUzI1YjRiY3FKQU5EWUt4VEtXX1lfM1ppZTRDNURGdHVZaXA2bG56RndCZUJF?oc=5",
+   "date": "2026-12-21T17:52:55+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Ghost Robotics Hires Brownstein to Lobby on Defense Integration",
+   "source": "Legis1",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oMHo2bHBra2VNSGVOcVRYRlFMSFc3djVadXl3a0JQV3E3SkRuRDctc1dGZmFGU0xtaEh3YmVVVGplbk11dG9fbEVWalRFZXNBRDczd0RDQ2lac1JTbUpHaHdUTzB5S0V0dUZXeEVWREpla1BnQmE3d0F3?oc=5",
+   "date": "2026-12-21T17:27:39+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
   {
    "title": "Paranormal investigator spooked by prison ghost",
    "source": "Female First",
@@ -9,6 +27,30 @@
    "date": "2026-12-21T13:02:37+00:00",
    "creatures": [],
    "kind": "ghost",
+   "label": "Reported, unverified",
+   "geoTried": true
+  },
+  {
+   "title": "Bigfoot built like a 'basketball player' spotted in Vermont",
+   "source": "Female First",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGNweXNMRHpCV2oyQUhXT1owMzNJajY0U1NKdVYtcWdvNV9hWTRzWE1HRVI1WjJfbE8wdHJxTk9hZ2Z0cWRaNmxJOVNTOW96QW1fSHJ6ek1CVXlnd0FUdTczWTJna056Q1B6NVA5cUZGTkN5N1YwOFhuZnFYclpHcDVkYzNIUVZVTTdEb01OSW5sb1pNRDBMUEI0TF82eDd0OXRrWVdB?oc=5",
+   "date": "2026-12-21T12:02:01+00:00",
+   "creatures": [
+    {
+     "slug": "bigfoot-sasquatch",
+     "name": "Bigfoot (Sasquatch)"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "I Investigated Britain’s Most Terrifying Cryptid Sighting",
+   "source": "YouTube",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yTlZsSENlanFQM25VbnB1ZXE3MWdyT0tPcG1mYkdGbDhpQnREU1Bhc25IU20wVTkyVkJNMkw3NHY5anNDYnRfcXo3Vm1ya1Rad0UxQlg4R0tDOVpi?oc=5",
+   "date": "2026-12-21T11:31:25+00:00",
+   "creatures": [],
+   "kind": "creature",
    "label": "Reported, unverified"
   },
   {
@@ -31,6 +73,29 @@
    "kind": "ufo",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct",
+   "source": "Premium Times Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYVd2SV9pUzRvbWNlYnBudXVkaXNramloUDBoVFZCMTQxTDFIR3lXTERVLWVfNG1zRExTV04tMXMzdVZWY3o1dk13ZVdYTW5BVHRwbVZJM2J4aU5rejc3OFBhNEhUcllGTkY1NHJ0OXJfVktwSnJyazY3d3laZUh0bHdTcHlDX2FLYnlDMTlSRkppbUs2VVRhOE1QdmtmZlRjQ1Rkcm1yLVdLYkFSSlY2MUw4aEUyU21rdHgzTzlHamxIYVltRUZoRWc3VC1PT3d4VXh5RGZOOUUtZkpJSTdQdWVB?oc=5",
+   "date": "2026-12-21T07:18:55+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Parents say frightening demon-like Krampus marchers crashed Texas Christmas parade",
+   "source": "Christian Post",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFJReDFUNnBWdmJaU3hCWmd3V1Q2Q094WmNvV2VtMmJuODdkcDFPZ28xS0hQeHpvU3dEcE5nOUxKbjI3WVQ4QUpnamRCck5YQ3JtNkxWQk1hajVFam5nZUF5cjdaT2s2WWRodGZ0UjR5TnVQUVFfTEZiUDVmVW44UTNQdEVOUnlqdmFfWE9oZENNaFhCMmpLYUJOOHFVMHBpVU1BWW5R?oc=5",
+   "date": "2026-12-21T05:08:59+00:00",
+   "creatures": [
+    {
+     "slug": "krampus",
+     "name": "Krampus"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
   },
   {
    "title": "Ghost Soldier Sets December 26 Digital Release",
@@ -341,6 +406,15 @@
    "kind": "ghost",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "creatorsearchinsights #🚨👽 AMAZING FOOTAGE: MYSTERIOUS UAP ALLEGEDLY FIRING A POWERFUL LASER BEAM DIRECTLY INTO AN ACTIVE VOLCANO! 🌋 An extraordinary and unexplained sighting appears to show an unidentified aerial phenomen",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxQZlVNbUptVjUxbDJvekhoTkJkUEd0TkZRRUswNXRnaFdldW5pUHVTUDBrYkVlN09oYXlKSTkyZlVpT3RlcDZRWjZKQWdBeUh3RmstOFQ5TlpPNFdTZThMMmgwWFRMVkZLbWhNdmxzNTk2Z1c5cUMtT295Z3B1WWt6bko1VlhtRG1NNnd1dTBTd0tUOWZhQUFXU0NDZXV4SkMxMUR5b3FKc25UYm5lMDI0WUZCeHJWZFUtcVo1eGF0ZTZMcl9PQzZ2Smw0RU53RjJOSmk3NVRkYVkxR0ZHSEwtU0tjaGRkdGZMemMtb1pJaGxMemhGYnlKcW9ad0l6NktDMHc4dy1YeFRpWTJKaWhvamtQeUFVenI5RzVXTkVoUlNYb2w2ekd4Y3k5QkRVaGszc1k1VFU2endZUXpxUEhobE1iczhnc1NpTHN3bUk0a01NU2VkZkZNUFJGMERYeFI3ejlwNXNoUVlNMHVsaVZ2cDFyUkdlUS1yR2UzQ3NYcnBVRTA4MDRwYjQ5WW5QdEFx?oc=5",
+   "date": "2026-12-19T02:41:10+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
   },
   {
    "title": "MI Bigfoot Sighting | Ex-Coach Accused Of 'Forced Sex,' Fake Suicide Claims | Boy Charged In Slaying: MI News",
