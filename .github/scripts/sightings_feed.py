@@ -146,6 +146,10 @@ def geocode(name, cache, cc=None):
         if r.status_code == 200 and r.json():
             hits = [g for g in r.json() if g.get("addresstype") in PLACE_TYPES or g.get("type") in PLACE_TYPES]
             hits = [g for g in hits if same_name(name, g.get("name", ""))]
+            # "in Ohio" means the state, not Ohio County: a county only counts if the story says county (or names it exactly).
+            said_county = re.search(r"county|shire|co\.", name, re.I)
+            hits = [g for g in hits if g.get("addresstype") != "county" or said_county
+                    or g.get("name", "").lower() == name.split(",")[0].strip().lower()]
             if not qualified:
                 hits = [g for g in hits if g.get("addresstype") in TOWN_TYPES or g.get("addresstype") in ("county", "island")]
             pick = hits[0] if hits else None
