@@ -1,7 +1,66 @@
 {
- "updated": "2026-12-21T19:06:02.214712+00:00",
+ "updated": "2026-12-22T01:24:20.781797+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "A holly, haunted Christmas on the Mississippi Gulf Coast - Charleston Sun-Sentinel",
+   "source": "Charleston Sun-Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUhfZTFxelJuRElkOHpoOUstLTJGWGg2NVZDUlJMWk00RmM5a0hXbmItS2hBOXNFT29OVko2SEo1R0ZJUmdYVlkzNDJTOWpSaXJIck9wQnlXV0l5TDdEQWRDTFR0YkZZcFRpTlg2YUo4X2UtQ3A3eGdESktsS3B4ZkR6NUFvdl8tUEM5c1pQVUxtZmpqRlQ4?oc=5",
+   "date": "2026-12-21T23:30:05+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Paranormal researcher who studied under the Warrens to host library program",
+   "source": "The Bristol Press",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdWFRRFZqZldNRTN2RzhNdXhfTzdVZTFsSjdOcnN6anB1WjB1ZkFXMmFVdU8zb1NYMmlrOHRJWVFuc2hwLTlRQjJQZFdGY29GU2owWlgtTTlRdmF6VDd2VllhQmtHTERJa1JzVFE2dWx0TTFFdDlMc2pmb2drNGlZbnVUc2xiUXBlSGdPZzVMbV85TDE0VUZVS1JvVVhBQ0RBd0cwN21fSGpiai1UZmZBUU9yS1VoY2Q5NnRVSUUzVW5jMHJIZTlMSVZrXy05dkVRMWY4MWF0dWN2M2E3eUpEaTBfZjJvcXhoMTlhMU1oTG4?oc=5",
+   "date": "2026-12-21T23:00:00+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "The Pentagon Counted 11 UFO Near-Miss Reports. How Close Did Pilots Get?",
+   "source": "Curiosmos",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BMEl1WDg2X2tqdDVIc3RlMXNHQ0plUFR4SzRMbk5mOExIbTBVTmNyeWJXdUFCdy0yVGlXU09TcHdsb3hhbXhHaVNfUF9WeUl6Y0puaGN1STJMOXQ0WGVYM25ySQ?oc=5",
+   "date": "2026-12-21T21:30:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Haunted Mansion Carriage House Building Painted Blue and Yellow at Magic Kingdom",
+   "source": "disneydining.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXRZWFo0TU50a2ZHb0xrSUpTcW40RlRxaG90MTIzYmp0MHdIS29UQWw2Z1V5Ykl3aFdFN2ZSQkI0QkNndkxxTGhTQU1Ganp2S05JdURjV0FvekNmZ3dnVmlheXhiYXNwdkt6Vy1rS1lJMm55VEVsdEcxYmVOTFVlVUJyTHN5LXVYMzJ5WXNGODdYc1RvcDQ5dUIxMkVxaUJfSTZvRDdLcw?oc=5",
+   "date": "2026-12-21T20:42:35+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Mat Miller Turns Familiar Animals Into Mythical Beings With Botanical Patterns",
+   "source": "freeyork",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RRkk5c3F4Z2VncEF4V0xHdzQwQlZWZFBmNl9CMi04cUFRUm15SHhlbzhsLU83QThDeTktd1R6a3I5SU9yUUlhRjBhQllVLTR6SWE5aUhSZUthUkhnSUNfTzZSTHpnT2tTbFZlbnRSVjdycmh4?oc=5",
+   "date": "2026-12-21T19:17:02+00:00",
+   "creatures": [
+    {
+     "slug": "familiar-argentina",
+     "name": "Familiar (Argentina)"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "How Commercial Pilots Changed the Pentagon’s UFO Map",
+   "source": "curiosmos.com",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iU0MyZVdFTVVjUGtQT3k4ZXB0UnRraTRpZnlPeG44c0d0ay12eVB4WnhzZ0VZcU40NzNlZzM1UnNjd0I2dkJCMWJwcDVuYzBYQ1VMQlRyNVlmNjhRbUZaMUFVZnF3bTdy?oc=5",
+   "date": "2026-12-21T18:30:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
   {
    "title": "Mysterious 'black triangle' UFO caught on camera as witnesses describe giant 'hologram' that vanished in seconds",
    "source": "Daily Mail",
@@ -9,7 +68,8 @@
    "date": "2026-12-21T17:52:55+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Ghost Robotics Hires Brownstein to Lobby on Defense Integration",
@@ -18,7 +78,8 @@
    "date": "2026-12-21T17:27:39+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Paranormal investigator spooked by prison ghost",
@@ -42,7 +103,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "I Investigated Britain’s Most Terrifying Cryptid Sighting",
@@ -51,7 +113,8 @@
    "date": "2026-12-21T11:31:25+00:00",
    "creatures": [],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "NASA SOHO UFO Mystery: Glowing Object Spotted Near the Sun, Is It an Alien Spacecraft?",
@@ -81,7 +144,8 @@
    "date": "2026-12-21T07:18:55+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Parents say frightening demon-like Krampus marchers crashed Texas Christmas parade",
@@ -95,7 +159,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Ghost Soldier Sets December 26 Digital Release",
@@ -318,6 +383,15 @@
    "geoTried": true
   },
   {
+   "title": "Paranormal Activity: Plenty of Things Go Bump in the Night, Including the Plot",
+   "source": "Times Square Chronicles",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPck0xdEx6QlZJa1F1NzdVUk82STdMU2VPTEI5SVJaR2RuRVV3cG5yWVgwcVJQenFiNm9RLWtaYmNjNWlRaXRWUy14aXJXUWZzaTRfcEYtT2ktSHJPRHZrVzRVeElIUV85a3EyZTBmbFZxUzJZdnJUbW9hblNYSF9wYk1PWXVDLWJoTFd2WHhwZ2J4ZHVaSXhfTkxjbVdwLTgw?oc=5",
+   "date": "2026-12-19T18:35:29+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "Sam Winchester Finally Faces Off Against A Cult Classic Cryptid In All-New Story",
    "source": "Comic Book Resources",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16Y25OV3BfSm9UYmlXclVRNXdGSW9OUUo4TFR1V3NsN2J3ZG5BZGJNNV9GMk8tRU1lSFN4RktnSlFObTRFeHdlM29ZX0NTekc2UXB4VlBmT3VUcnd6cmgzZkM3eTA4cXFlOHc?oc=5",
@@ -414,7 +488,8 @@
    "date": "2026-12-19T02:41:10+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "MI Bigfoot Sighting | Ex-Coach Accused Of 'Forced Sex,' Fake Suicide Claims | Boy Charged In Slaying: MI News",
