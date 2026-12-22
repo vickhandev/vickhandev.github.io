@@ -1,7 +1,57 @@
 {
- "updated": "2026-12-22T07:28:50.467831+00:00",
+ "updated": "2026-12-22T13:19:42.253848+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "12 Witnesses Across Two Massachusetts Towns Filed NUFORC Reports Describing a Silent Black Triangle UFO",
+   "source": "International Business Times UK",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS2lBbHlrM0VyMGdRSDEtbHlHcE9DajBtTnNfLXRCYTdCQVI0MGwzUC04Q1ROWERtWno1OGJ3M2FocHZPMHZvSDdNbTQ2aDgwdFA5QVpNNEdEUFA1LTVfOGhRdm9GWVVwd1M0NzNDYjRrYmlFeXdoQTh6aTFFWjhzY3FBWE9EV2NRdDlsX2RXN3dpa3JwY3NhanNXajFVeFlOYjNMZ3l6X0NoSEV4RmItVVkwbWtVLUpSbkpxX01MTExsaVY2OXRPWENINA?oc=5",
+   "date": "2026-12-22T10:45:02+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Trucker Reports 10-second Bigfoot Sighting Near Oscoda Drywall Plant",
+   "source": "1077 WRKR",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxb1RqVHRNUUc0SFNMNUQydEhZbkhaS1BGUmIwbTQyMHozdzZOUEVVZTdzTDQ5VExPTEF6SjlqQXFEZG5JcWY4b3Y1OV9MUXlYRGtwaFEwQ2lheDg?oc=5",
+   "date": "2026-12-22T09:58:26+00:00",
+   "creatures": [
+    {
+     "slug": "bigfoot-sasquatch",
+     "name": "Bigfoot (Sasquatch)"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Florida Dems rehire adviser who resigned over ties to dark money, ghost candidates",
+   "source": "Tampa Bay Times",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1NDd1ZhbDFvRk5wTjFjY0dUazVJT0FqVmM4SzZGYmtwbEExZ2JfUFQ2M1NLS19TN29SNUpFSTJIS2ZJZm0yR25EQWUzTFdlMjFTelA0R2d5Y0t4YWZqTW1CQXdRY2stV0VJaGVxZGVZekNudTdfZl9XdFBHWVBYcTFoV21hQmFfdDNKZnpoeWM4dVJ5SVdzWl9vUHQ3cHZMMmgtWko4U3lLQTNqc3ZHa2F3?oc=5",
+   "date": "2026-12-22T09:34:56+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "The haunted hospital of Cáceres (Cáceres)",
+   "source": "Foro3D",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWUxkeXdHZzBYSGt4Qi10ajNidXJ0dkRLSnRteHJKME9qaHJOVUVRLVpIQjFoRUtaSFB3dl9WbXIyWU1vdXBaV2hRc1NuSWxIYjJ2eHNYa1JxanlFWlFJV0hkT3F0ZEJHNW5hdXctOEdpVml1bmR4UEpEZDZyTUNlZ3hqN2xrTmtsanc?oc=5",
+   "date": "2026-12-22T07:38:03+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "The haunted house of Badajoz (Badajoz)",
+   "source": "Foro3D",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa19TdUJCV0ZoYVc2ekFSVWZpNkl1Mk5aZXRYbDBOdEtXN2xENHg1Nkc1dl9rMDNKbldRcjdoYXNleEg5Q2htV0gteWlQY3FjeWtqR0xxWnd6LTFBX2ltWGFBTTFRMGtWZjBmeHNxYndGOXRrMTdfSGdqT21wRDdaTnJzd3Y?oc=5",
+   "date": "2026-12-22T07:23:39+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
   {
    "title": "'Santa doing a recce' or E.T - Speculation after strange lights spotted over Bexley",
    "source": "News Shopper",
@@ -21,7 +71,8 @@
    "date": "2026-12-22T04:31:00+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "A holly, haunted Christmas on the Mississippi Gulf Coast",
@@ -30,7 +81,8 @@
    "date": "2026-12-22T02:04:56+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Ryan Gosling’s Ghost Rider MCU Debut Reportedly Set Ahead Of 2028 Reboot",
@@ -39,7 +91,8 @@
    "date": "2026-12-22T02:01:00+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Bigfoot Hunter's Decaying Remains Claim Draws Cornell Denial Amid New Sighting",
@@ -53,7 +106,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "A holly, haunted Christmas on the Mississippi Gulf Coast - Charleston Sun-Sentinel",
@@ -288,7 +342,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Michigan Truck Driver Reports Bigfoot Sighting Near Facility",
@@ -761,6 +816,15 @@
    "geoTried": true
   },
   {
+   "title": "Strange lights appear over Y Mountain ahead of College Football Playoff opener",
+   "source": "KUTV",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMXhuWkoxTmg2V3lzWmpxTkRwbXpyYXZaSkJSVE11VXRFN1FiaG50SHFWeGQzSDlOQTVEc0ZZdnBCZTQxWmRfS2ZFcHVwU2FHcjR6RTM1Z0tyVHhMdXJDa2laNm9vZGxRQ1Z6S2RsbDNrOGp0aFhqRHpvV2x0YnlvbDBtTF96RTVJd2s4c1d1a0E3TU81OGV5eWlPMS1wakx6Z3hQNU5XajFqdw?oc=5",
+   "date": "2026-12-18T00:14:28+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "Get to Know Broadway’s ‘Paranormal Activity’ Stars Cher Álvarez & Travis A. Knight with These 10 Fun Facts (Exclusive)",
    "source": "Just Jared",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZy1wZHozTVZzNEtnMlBJZ056NGRZdlloLW9JVExELU9zLVF2QWk4VkRuR0lIb2VSYU1xU2trdUZZWlowVjIwcHFHd29kT0h4S3NUT21Jb3c4bG5Gbl9MNTVGMVBBSXZybmFaQkp2dFJvTnJMMm8wOEhwc0c4amZBWGtYSlUxdFVDNHotODk5dVpYamxFVzQ3NXBSRUJHdVlCakRFWU5Kai01Q3Y0S2tPSGtnN0YxdnVCRlV2Qmw0YUg4THE0NWt6ZlNSYTd5Y1c3R3ZhTHNwaXRHaEp1M2FybEJn?oc=5",
@@ -1212,6 +1276,15 @@
    "kind": "ufo",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "The Stanford scientist fighting for access to the government’s UFO files",
+   "source": "Big Think",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Qb0VuZk1Bb0lvaGxVMHB3N2JiSzBJU0s5OG85LWM4U1J6MkJaaXhSaGxfdzkyaFdhS3VtSExuN2ZBLXhJZHQtVlllb1NGTFoyZE9USTZhR2tmVHJvNlFoaktseDgtbDZ2VGdLVzFaRQ?oc=5",
+   "date": "2026-12-16T17:00:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
   },
   {
    "title": "UFO mystery in County Roscommon to feature in RTÉ programme tonight",
