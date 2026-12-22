@@ -1,7 +1,60 @@
 {
- "updated": "2026-12-22T13:19:42.253848+00:00",
+ "updated": "2026-12-22T19:11:22.697561+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "‘Anything But Ghosts’ First Poster Arrives Ahead of Tomorrow’s Trailer for Curry Barker’s ‘Obsession’ Follow-Up",
+   "source": "Dread Central",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYVBBa0ptMGpPYzRYbWlsa1pZOUFTeXhZZ1FhdGtSVmdCTWlWT0ZqalBHaGx0cWthYUwtSXo2MV81anV6VnFuaU5kSW1ERlRIbVN3RThIS0VtODV2dERzMVN5aVZ1MmxhTnM5akx5c0YxeDNrVFo5WFdDeE5USDF6dHZB?oc=5",
+   "date": "2026-12-22T16:03:10+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "How the Pentagon Checks Pilot UFO Reports for Starlink Flares",
+   "source": "Curiosmos",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNS0MyblkyUFdhN3B0V1RXMzVtSW5lbXU3bGRGa1hReEtFSEFkUm9xNGVHcGFYZU1qckdpY3k5bU5Ib2dGc25ENmFpRjdESV96TXpPbWNRMGh3alJCS0haOGkteVFXR0k?oc=5",
+   "date": "2026-12-22T14:00:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Mysterious Creature Caught on Video in Mexico - ua-stena.info",
+   "source": "ua-stena.info",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EelMwRXFJTG13UmtSTlczMHhONEZDaW1nMk9XMXl2SXdmeXBQT3hTVFlUTXMzLVlVcDByc0c3XzQwekxTZzJ6dkxtbkl0cDRTZzh4dVNYY3d2ekNpUThGQm9WZFpPN010YmlpNUhVUkYzckxZazdr?oc=5",
+   "date": "2026-12-22T13:36:00+00:00",
+   "creatures": [],
+   "kind": "creature",
+   "label": "Reported, unverified",
+   "place": "Ciudad de México, México",
+   "lat": 19.43,
+   "lon": -99.13
+  },
+  {
+   "title": "UFO Chronicles on Blaze: full details and when it's on",
+   "source": "TVGuide.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV2lINjBURlRNb053bFpIUnJxTXNrZ3QyZHEydkNOaVRxWWtRUjhKU012VzlJMGFXcThYWXN0dFFEbHNxc1IyWDFpZUZ1RDZ4dG5rTjFoXzVsUVNIYmU4SDg4M3o3TWZzdGhYcF81TXRQYjhMMVBOS1lmUlV0aTFyS0FRV2ZjQjAzMkRJdW1NVQ?oc=5",
+   "date": "2026-12-22T13:13:34+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Explore the Myths and Legends of the PNW in Sasquatch Factor: Wild Country",
+   "source": "Bloody Flicks",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUDNvMzJTakdPdG8xaEtBVERkVURNTXllWHFtRjg0d2pkRS05eU1pRXJyYnJHalh0NU9tbEFnejhQb281TVMxWERkY0YtX3lqTGRCLS0tb0RHb2RNajZ1VS16N1JSZGFTcl85dEFNT1dkOE53NUIyZVFFTGFVcC0yajlINm9fazFfMDdycmFLeXhwN0twOHBYR3BoYXNMcXRsTlhHeThuc2o4UDRVZzM4UjdDbnlyUQ?oc=5",
+   "date": "2026-12-22T11:00:00+00:00",
+   "creatures": [
+    {
+     "slug": "bigfoot-sasquatch",
+     "name": "Bigfoot (Sasquatch)"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
   {
    "title": "12 Witnesses Across Two Massachusetts Towns Filed NUFORC Reports Describing a Silent Black Triangle UFO",
    "source": "International Business Times UK",
@@ -9,7 +62,8 @@
    "date": "2026-12-22T10:45:02+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Trucker Reports 10-second Bigfoot Sighting Near Oscoda Drywall Plant",
@@ -23,7 +77,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Florida Dems rehire adviser who resigned over ties to dark money, ghost candidates",
@@ -32,7 +87,8 @@
    "date": "2026-12-22T09:34:56+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "The haunted hospital of Cáceres (Cáceres)",
@@ -41,7 +97,8 @@
    "date": "2026-12-22T07:38:03+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "The haunted house of Badajoz (Badajoz)",
@@ -50,7 +107,8 @@
    "date": "2026-12-22T07:23:39+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "'Santa doing a recce' or E.T - Speculation after strange lights spotted over Bexley",
@@ -276,6 +334,29 @@
    "geoTried": true
   },
   {
+   "title": "The Loch Ness Monster: Is It REAL? – Infinite Rabbit Hole",
+   "source": "JoBlo",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aOW8wNGxkZmdyTzR2d3dzRjNBeFZiWkE0M0ttSE1jbFREVVU2SURJczBzbGNXQ2pOcU94bFpZcDB3dDJxMkZoZ0FFcDd1eUc1UUdwaklCN21FNUEydXZhdWRVYzhvb1dBR2lQSDB30gFzQVVfeXFMTWt4MktUd2ZxLVJNNDBZdDdNX2Q3S1c2MnRUZkpJQ0IyT2FadW1CamJ0c0xiTnZhTEMxNmIwUVdQVFBqT0xNZWdRMjRldUEyQWpKM0tlMnhvVXNwYzBIbFNLbkRkN050c0lxTUVIUXQzdndjcw?oc=5",
+   "date": "2026-12-21T03:43:00+00:00",
+   "creatures": [
+    {
+     "slug": "loch-ness-monster",
+     "name": "Loch Ness Monster"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Mysterious object appears near the Sun, sparking speculation about UFOs.",
+   "source": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZC0tSlNaY3g3Q0xlaWZyYjZ4ZW0xVm4wYjVwdXVIb1ZsZmFWdkd4V3E0b3JINXlEd2tXRFo4bDZ1YTE2THRBYWYxeWhGbXFzRzl6MmY0cTg2WlJTS2pPLUJpNE01TXE5QmNHbU5lOVBCTFdrTTNnbGhQZHlwSFpTcFVTT3E0cXFJaks5enUtcw?oc=5",
+   "date": "2026-12-21T03:02:36+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "Ghost Soldier Sets December 26 Digital Release",
    "source": "BeritaJejaring.co.id",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5DVzBKcW5UQjBaSU1mdmtGMGZxU3dSN1lBa25nVVFlWXMxTlhrbnZXVkVuVmFHeXQ5eFRpODZVZmpVRVRUOEQ2dmwwOTBEZmxwVW1UZUxZR1IyTHpwQ1F3cDBzb0pyeWIxZ29ZUDJZWUpMdEZTUTFUbHA0bFo4QQ?oc=5",
@@ -384,6 +465,15 @@
    "kind": "ufo",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "Video: UFO Makes Baffling Appearance Near the Sun in NASA Images",
+   "source": "Coast to Coast AM",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORElBVXJJQ3dqUGNESWVpcmpfX0FMWU14MHFCbFZEQUtpS3JOS09TVmFGTmE3WTJvMmZ6UzJmaTBlVWEzN0d3TGVieU9UMnA3WUFRQkpDWldfQ0ZjRW13WjIxSjBBQXA5S0dyOENXamM0NWU5YWpxX29jVFRuUGt0cE5mMEhXZF96OWE1cnJ4MTNWOW5hX1hlaThhb0ZvYU1oV1Fjc3dR?oc=5",
+   "date": "2026-12-20T20:23:23+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
   },
   {
    "title": "Congress Set a 25-Year Deadline for UFO Files. Which Date Starts the Clock?",
@@ -571,6 +661,15 @@
    "geoTried": true
   },
   {
+   "title": "After the Chinese Balloon, Three UFO Shootdowns Yielded No Debris",
+   "source": "Curiosmos",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5sWC1xTDZfZHJyN1gwM0h6ZHdqT244Z05CRmF1VDBuSHBNZU53SzVUODRWTlZVUHJKclBMQ0RpcU9oTGFnVTgxd1l6eXRKbWpwQjU3OE5VUVlyVzRnTF9pby1xTGwzcy1OZEZPX0xpelBETmot?oc=5",
+   "date": "2026-12-19T11:00:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "Little Known Cryptids",
    "source": "Atlas Obscura",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbC11SU5lSV80RlhMYlNhNW1rY05lR2hnY21CTTJweWxSY1FKRURleXNuZnUwYy1NajNfbU96cmk1VHg3b3ptN1dGSWwxLWpwOHYwNXQ4bmNtN00yYUtOR3R4dEdPSzVqX0I4ZXdZMHFLXzZ6b0MxX1o4bVRYYUhOTVRXSXRnZw?oc=5",
@@ -694,6 +793,20 @@
    "label": "Reported, unverified",
    "kind": "creature",
    "geoTried": true
+  },
+  {
+   "title": "Video: Truck Driver Reports Bigfoot Sighting in Michigan | 94.5 WPTI | Coast to Coast AM with George Noory",
+   "source": "94.5 WPTI",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeDJwUk1IT0JabHVQeTZvRkFMeUhaRHFBaFlXYTRXYWtLTWtYN21Za0w2MDRRNUsxejNpZkRVRGdsd2dWcXZWQkREa3Bjd2xjT3Foczg2R0V0QW5uVWpBM1VuRTB2ZVNsY01BMTQtUjZmUENNN1VuTlNiUk9DbDdnTF9zQm5veEtmbFdRWFlaTUtyc3c3NnIzWEZYTDBoMGg0cHlhc1Jncl9Wd0NqZkk0SjN3dkNFVzRuc2JvdVMyUjhxNnZ2UDVDTQ?oc=5",
+   "date": "2026-12-18T19:05:00+00:00",
+   "creatures": [
+    {
+     "slug": "bigfoot-sasquatch",
+     "name": "Bigfoot (Sasquatch)"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
   },
   {
    "title": "Missouri Residents Report Strange Lights Near Lake Winnebago",
@@ -822,7 +935,8 @@
    "date": "2026-12-18T00:14:28+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Get to Know Broadway’s ‘Paranormal Activity’ Stars Cher Álvarez & Travis A. Knight with These 10 Fun Facts (Exclusive)",
@@ -1228,6 +1342,15 @@
    "geoTried": true
   },
   {
+   "title": "Who Is Anna Paulina Luna? Her Request for 46 UFO Videos, Explained",
+   "source": "Curiosmos",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kMHR2ZWUzVldoaHdSaGM3c3VPLVFPbzBpMDc1LVJWY0tFc1g3UWdvcGNhN21GNDM3U0V3c254Y094SlBpTzVSa2M1cXU1SFlxcEE?oc=5",
+   "date": "2026-12-16T20:00:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "Witness Reports White Bigfoot Sighting in Ohio",
    "source": "Newsradio WOOD 1300 and 106.9 FM",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU0pFUm5fYklFNWNpM2lDTEFIZ01iaDZFQm1zNjZ2T1htSVQ3aVZkeGJIWjhQN28ydm9PZWN5VW5vUlNTdWpCWGFEalZhYXNzVENscTRWaFh2bU9abDhKWEFQcFQ3Z0lkN1ZhTWJMME9WSGdTaUVsQktCZWZEeVVxektQMExpYUp5Qzl5UFJzdGJIUEV3ZW44T3UwU0hjQ3dLRkdoU3RlWXZycWhhSUxYaWwzWnREM0tQZDg1Z1pjWQ?oc=5",
@@ -1278,13 +1401,26 @@
    "geoTried": true
   },
   {
+   "title": "Day 8 of the Appalachian Rabbit Hole ✨⛰️ Long before modern UFO sightings, people in Burke County, North Carolina were watching mysterious glowing orbs dance above Brown Mountain. Even after the 1916 floods destroyed every trai...",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxPbGk3VFpsV252ZHRLVDJhZXg0cVFLSWs4YUhwYU16ZEtQR2NYbnAwTlhyLVlrYjlmMDh0RkFhTXFnelJBZ1VsOTc3ZTNVbXBrOVFla1BCd2dMbmk4a0VXQU1OeXpDWTVTd29ORHIyUGtzZG1BNGh6ZXktRzhVbTNONlM4V241dnVxck1oM09kSDdqZlVmek84cS1IN3hXM1ZHdkc4MVhjWVgzLU5zb2lkc0dfbHVLLUV5WDJ1QTFjb2pnOEJVWm1VQ0tDU0djakp6Yng0Y0tnLVR6OGhwMk1aR3lzbjZBTEczTXNZTm1oeWRFX0ZVc1BHOUtnTTRNNzdHNkVuMkVnTUNtUUlURjhENUZ4dmRaZ2JEdHc5RkhPSUN3eE03SmhyNEJRYi05UktjbnpRemhoV3hYRERfVmIwOUhEYXd0NXVrR3NtSlEtQXUtMkttX28zSTNfTnhjN3ROUzlaNGdlLUNsV2JnWUtHWFVGSlZBZUV5NnpzeWRMM0otdzh4QXA0dksxakhqdXJfekpNblBTYmM?oc=5",
+   "date": "2026-12-16T17:04:05+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified",
+   "place": "Burke County, United States",
+   "lat": 35.73,
+   "lon": -81.66
+  },
+  {
    "title": "The Stanford scientist fighting for access to the government’s UFO files",
    "source": "Big Think",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Qb0VuZk1Bb0lvaGxVMHB3N2JiSzBJU0s5OG85LWM4U1J6MkJaaXhSaGxfdzkyaFdhS3VtSExuN2ZBLXhJZHQtVlllb1NGTFoyZE9USTZhR2tmVHJvNlFoaktseDgtbDZ2VGdLVzFaRQ?oc=5",
    "date": "2026-12-16T17:00:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "UFO mystery in County Roscommon to feature in RTÉ programme tonight",

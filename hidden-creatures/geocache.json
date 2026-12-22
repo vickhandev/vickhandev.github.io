@@ -5,6 +5,11 @@
 "place": "Bexley, United Kingdom"
 },
 "boyle": null,
+"burke county, north carolina": {
+"lat": 35.73,
+"lon": -81.66,
+"place": "Burke County, United States"
+},
 "connecticut": null,
 "county roscommon": {
 "lat": 53.7,
@@ -19,14 +24,21 @@
 "place": "Iosco County, United States"
 },
 "magic kingdom": null,
+"mexico": {
+"lat": 19.43,
+"lon": -99.13,
+"place": "Ciudad de México, México"
+},
 "mexico's toluca airport": null,
 "michigan": null,
 "midlands": null,
+"nasa images": null,
 "ohio": null,
 "pachaug state forest": null,
 "released atc audio": null,
 "roscommon": null,
 "sasquatch factor": null,
+"sasquatch factor|gb": null,
 "strange patterns": null,
 "sussex": {
 "lat": 45.72,
