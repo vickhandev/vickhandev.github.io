@@ -1,7 +1,60 @@
 {
- "updated": "2026-12-22T01:24:20.781797+00:00",
+ "updated": "2026-12-22T07:28:50.467831+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "'Santa doing a recce' or E.T - Speculation after strange lights spotted over Bexley",
+   "source": "News Shopper",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0hwUnRLX2hWeFhaS21GX05DYzRkdEx4alljUjNkU0lDaTRQemVBRlpfejNSaGJ4d21kYkJxWDM1OWdWdU40Nk1EX1hDQWhaeGZkWFVMWjJJRUtrSmNScVBEc0pQN3E1bTltbVM0UUNZZW5HTTVUVGVidjBraU1UYkJvLVQwemxLVENBLTYzUEdZYUEtendYTG1aYlZOdjVtbUxQNXNXeF9IaEV3OXJ2WVZPRkhBZlMx?oc=5",
+   "date": "2026-12-22T05:00:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified",
+   "place": "Bexley, United Kingdom",
+   "lat": 51.44,
+   "lon": 0.15
+  },
+  {
+   "title": "White House-style 'ghost capital' in the Pacific gains online fame",
+   "source": "The Star",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcXhmV3BTdUlvRXRFTmYweERTWjA3RVpVQkZGUzlnRS1TM3RsOWRwQzN5RE5MQ0duVFA5WEVIUXM3MmxRTXRva3FiWEQ1N0szZUQ4OG5GcUZQRzJQLXY2QldKdE9LTkJmcFlBTXp0dHp5QkRMc0xraXhJcjVLMzFXRHJiazJ1cHdLVGo2a3cxSTlOTl9teWROOWlyLWJhMW1JQ3RmWE9ibmdBeXAxWVZaMEE3Z0NwRmxxdXl0X2Z2cEJEZkJVeHVIcjd4a09TUQ?oc=5",
+   "date": "2026-12-22T04:31:00+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "A holly, haunted Christmas on the Mississippi Gulf Coast",
+   "source": "Press Register",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdWctMGcyTDg2V21MNzNDSjJ3aG5sR1FsSDg0b2I5d1BEa0JiVkExeEgwOFcwV2hyeURuVldVZlFOTXZETjc5XzVzSW1Ebk93enV1dkRSY3NTY2xwenNDQi1NelNZYkxqMjJlT180dGlkdmJXa0wzZWMyZGMxOVdxYml2RVBteG50ckhrOEk5amNyQVNpTGNOVXc5a3Q2QU1NTWxXQlE4V01qUQ?oc=5",
+   "date": "2026-12-22T02:04:56+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Ryan Gosling’s Ghost Rider MCU Debut Reportedly Set Ahead Of 2028 Reboot",
+   "source": "ScreenRant",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORTgwOXhhNlhzUmRTM0lHZnVqeVV1NExwR0toLVRWaHZhakF3MlNKZXJSMVhJS2NYcmRSeHFTc2tCb0tLQXE1bWtWSTBxbnZCRmN0aV94Z3hneVRYX2hQb3RQazJSS0xyeWd3T0JnVXFxVjR6ZmRIQmsyUXMzNmFkYmRzOTQ4XzRQTUt1b0h2Zw?oc=5",
+   "date": "2026-12-22T02:01:00+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Bigfoot Hunter's Decaying Remains Claim Draws Cornell Denial Amid New Sighting",
+   "source": "Hoodline",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmpQdEpiWXFiZkFldlpwV3ZndzZwLU11SjdQQ1g1enR3THJEV09SOGdjUVhLbkpkeTQtalZhbTVqOWhIN3FLWk96MHllZmNidElNNm5uNnRWSll6LVpFWk94YU9oZkZQTEFYcTZRM3JUVTBFaXpnZW93VktZUndPNGZKNk1scHBSQ192am9wN21GNFFZZ3RNNk9MRkZoZnRuOXU5LTJQNmZabWxv?oc=5",
+   "date": "2026-12-22T00:16:22+00:00",
+   "creatures": [
+    {
+     "slug": "bigfoot-sasquatch",
+     "name": "Bigfoot (Sasquatch)"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
   {
    "title": "A holly, haunted Christmas on the Mississippi Gulf Coast - Charleston Sun-Sentinel",
    "source": "Charleston Sun-Sentinel",
@@ -9,7 +62,8 @@
    "date": "2026-12-21T23:30:05+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Paranormal researcher who studied under the Warrens to host library program",
@@ -18,7 +72,8 @@
    "date": "2026-12-21T23:00:00+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "The Pentagon Counted 11 UFO Near-Miss Reports. How Close Did Pilots Get?",
@@ -27,7 +82,8 @@
    "date": "2026-12-21T21:30:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Haunted Mansion Carriage House Building Painted Blue and Yellow at Magic Kingdom",
@@ -36,7 +92,8 @@
    "date": "2026-12-21T20:42:35+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Mat Miller Turns Familiar Animals Into Mythical Beings With Botanical Patterns",
@@ -50,7 +107,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "How Commercial Pilots Changed the Pentagon’s UFO Map",
@@ -59,7 +117,8 @@
    "date": "2026-12-21T18:30:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Mysterious 'black triangle' UFO caught on camera as witnesses describe giant 'hologram' that vanished in seconds",
@@ -216,6 +275,20 @@
    "label": "Reported, unverified",
    "kind": "creature",
    "geoTried": true
+  },
+  {
+   "title": "Michigan Truck Driver Reports Possible Bigfoot Sighting Near Supply Facility",
+   "source": "gadget.qoo10.co.id",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnlna0czMDNCeXFkNGxUcVY1NGdvcVQ0TzlDZW9IQWZBMVBrZDBrcm9QZ3ZpSi1NaHUwSmREWTRYN2Y0SkdvNHlHWGFkYUVHTkpqa0ZsZG5tX3hHSG52THJERDZSdVNjM0pJVDFCRlJGQ3ZOSDdXOGJSbmNzWnF1NHZTcDhHb0NaY2JObmJtWUN0RVR3RFE?oc=5",
+   "date": "2026-12-20T21:51:40+00:00",
+   "creatures": [
+    {
+     "slug": "bigfoot-sasquatch",
+     "name": "Bigfoot (Sasquatch)"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
   },
   {
    "title": "Michigan Truck Driver Reports Bigfoot Sighting Near Facility",
@@ -389,7 +462,8 @@
    "date": "2026-12-19T18:35:29+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Sam Winchester Finally Faces Off Against A Cult Classic Cryptid In All-New Story",
