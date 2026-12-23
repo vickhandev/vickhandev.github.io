@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-23T01:25:32.386089+00:00",
+ "updated": "2026-12-23T07:28:13.307993+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "Ward Clark Is Right About One Bigfoot Sighting. What About the Rest?",
+   "source": "PJ Media",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZWNja1hVNGZXM1Vyak40V1FMb0hLdFRfRVdXN21rRm0yWjRYNWd4cTcySnRoLUxJemhGYWRzdmZaSUZhTWEyLWZEdTJwaHhBWmlMMHdvM3hjZENnTnBOYnQzNTZfeENPcW4zaUtSeUdLYzV2WGR3bnJraUtzWGI5bTV6anlXczZJRWVBYzdJQVF2dnh5b1JERGdrdTc0VlVTX3N0WE9rNEUtYlU5cEdQR0ZOTXV1Z29LcWJZ?oc=5",
+   "date": "2026-12-23T03:17:00+00:00",
+   "creatures": [
+    {
+     "slug": "bigfoot-sasquatch",
+     "name": "Bigfoot (Sasquatch)"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Video: Pilots Report \"Rather Large\" UFO Near Chicago | Newsradio 92.7 WBEX | Coast to Coast AM with George Noory",
+   "source": "iHeart",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM25VUUZVeUhBWXNBcUlWeVlkRFJvSGwta2FHQzhoWW5UcS1YT1U2NHpTTW9VOEltYWFsZTZfY2pRNXBHd0RoamlNU2d4Smp4WTFXc2lpWUxLM1Y4Z2JJaXBPNEtmaWNxcDB6MVlwR0pBN0RtSm5Ca0pHNjhXOUZGS1QtMlB5SmttcUxHQ2FnX2FGSnBFbnRjMUhadnV5cTVtTC1ac0E4QmE4U2hUSEM1LV9vWGFrVUxhb0JnRg?oc=5",
+   "date": "2026-12-23T01:40:24+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "GTA 6 ghost cats and pet cemetery Easter egg guide",
+   "source": "destroy all fanboys!",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZT2JQOHVGVkZKUFVkNFUzREtyQzVzakRRam01STNSUzVEMVNuMmw2VDB4NVBjejBtUTZEbjE5ZnQyQW1yUXZmYW1nOE9RcHRGQ0JPdXY2Y1NHVlZCQlloUnM3R21Hd0ZBS3U1YTBYVElsd3g1VFZ2UUNEM3ZHQQ?oc=5",
+   "date": "2026-12-23T01:28:24+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
   {
    "title": "Possible Sasquatch Sighting Terrifies Colorado Driver",
    "source": "newsradio 1040 who",
@@ -14,7 +46,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Who Can Release a Classified UFO Video? The Pentagon’s Rules for AARO",
@@ -23,7 +56,8 @@
    "date": "2026-12-22T21:30:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Michigan Truck Driver Explains Why He's Convinced The Nearly 9-Foot-Tall Creature He Saw Was Bigfoot",
@@ -37,7 +71,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Video: Pilots Report \"Rather Large\" UFO Near Chicago",
@@ -46,7 +81,8 @@
    "date": "2026-12-22T20:06:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "The Galileo Project Observatory Does Not Confirm UFOs Above Arlington & Winchester, Massachusetts…",
@@ -55,7 +91,8 @@
    "date": "2026-12-22T18:39:04+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "‘Anything But Ghosts’ First Poster Arrives Ahead of Tomorrow’s Trailer for Curry Barker’s ‘Obsession’ Follow-Up",
@@ -131,7 +168,8 @@
    "date": "2026-12-22T10:45:00+00:00",
    "creatures": [],
    "kind": "unexplained",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Trucker Reports 10-second Bigfoot Sighting Near Oscoda Drywall Plant",
@@ -346,6 +384,20 @@
    "geoTried": true
   },
   {
+   "title": "\"Monday\" is just a ghost you're chasing. 👻 I built an AI Wendigo coach and he does not accept start dates. 20 AI coaches, one 90-day reset — money, body, mind, discipline. Comment RESET for free Week 1, or grab the full 90 days: https://reset90formen.gumr",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxPUlhvUWlfMk55bWhZLTZ1QTFzc3loQ0tUVlJCOE5QUVZTY2FqbXloZ0xoTHVReV9kVTNqTGxlclJNQkoxaWhjMUdsSnVCejN3WkxBUlFTRWFwYmt2LU5iNXpxd2cwTDE1WGNvWkVPLVhEaDd4T2RtdHNBOUZaNlMtY2FnTDk2MDZoRXJGdU1TdG1iSWJNeW1MUzdpM1R3dXlNRllCZUF0NmJ0WlZzVEROLUMyaUNYUWJDV2ZBR01XNjlPeFlFSTZ3ZklPM1UtMUZwTkxqQ252OWotSGNEaFBjZUZlM0JsYTVreWpMZklZMWxPNDJ3cl9rc1owYkR4MXhtLTRFbTllZFYtVzVJSHM5VTM0MmU5eUxvTGtEZllDMVhMbjlJc2NUbXZEMnZqZ0lGMDVfTk1BRHVoajZlYlpNQllubUZfN2d5czFGM0ttMHNfSFlSVVpxMVRfMGlZUUdxU2V6Y2luaXA2all3aUJkcTY2RW5RVm8zeDVJR1Zudmw5eTVwbWNVcnctOUtBNDN2M29NUmxTbmxzSjBSTjRVdGNnS1pxN2x5SXpGRw?oc=5",
+   "date": "2026-12-21T11:52:41+00:00",
+   "creatures": [
+    {
+     "slug": "wendigo",
+     "name": "Wendigo"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "I Investigated Britain’s Most Terrifying Cryptid Sighting",
    "source": "YouTube",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yTlZsSENlanFQM25VbnB1ZXE3MWdyT0tPcG1mYkdGbDhpQnREU1Bhc25IU20wVTkyVkJNMkw3NHY5anNDYnRfcXo3Vm1ya1Rad0UxQlg4R0tDOVpi?oc=5",
@@ -367,6 +419,15 @@
    "geoTried": true
   },
   {
+   "title": "Paranormal investigators say a chatty spirit roams Bay County museum",
+   "source": "Panama City News Herald",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd3dOTDllS0pvdWVZME40MHdvTUtrY0xORzV5RzNBQ05CcUFWU2V5clJCZnJOV0c1VldMV0ZEejBHb20yUkR6bGZRN2NHQVZSS1pOZnpBbVpjbXhOT1o1NjJDN2pUaHMtYkNWQWVaX05iWHZOMWVZZ3Vad2tNclNkOXFTTGRnTTJ2Y0ZaTGFHQW5iNTJTTGUxTC1OckRISTE5UjkzNjMtNkNyTy1vWlJJdVhFQW5wMDBMYUN5VXhROE1QNjBFTHRfb2pOZG5YTTQ?oc=5",
+   "date": "2026-12-21T10:03:00+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "Australia's 30-year-old UFO decision under scrutiny as Trump's secret files emerge",
    "source": "Yahoo News Australia",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOVhxQ3VXeU5aZ0V2SG1Mck11UGo2NXV1WEFWSlM1Y1AyQVJHNHF4WWhuOEdWTTJoaG5HbGsxX2lueFFrbm9SbjRzY1JFMVZnR0M5WFVoNDZzcFg3dDhEUXp5ZjNCQlZSZTdSbU9VeFZnZlhBRHFObHRQUl9Ra01pMVcyZVFWRGFidG5DSjBzMVcyejlqWEdWWjdQQ0plRllkN2FYZldmUU1tVnVPYTczbzNfVEx2QlRtek41SF93?oc=5",
@@ -385,6 +446,15 @@
    "kind": "ghost",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "Pentagon releases declassified UFO files from various federal agencies - ABC News",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbHVBS3VqSGpNSmgxTWtIa2c3aDI2WE5vS2pfVXRFNjNZd3BlWUdILWh6b245RDMtOXk3Yk91UXktV3k4ckR1dTh1R1lVbFR4MFpLRnhXVmFMMGNsaWs3SXpaTHdzekxQNmRUQkktTHMwTjU3d3V2Z2R4akdIeEM4VGlnNFFzTVVzTXprS1AyT2l3MWdGaDJxUEFiWjBMc3BwMVHSAacBQVVfeXFMUGJvM2xwYk1mVU9OYW1haDlYZlhfaF83ekszcWZrbXRWTzMtZXNOOXNYR1loRThfWElkd3NiVllpX1ZuOGV1eDQ2NHQ5aDR2M1FKZDJmb0Y5TDYzTE53T0lNQ0FvUXQ3QmtYb09QVlRRRGV2eWFjOVJFcUVCVkF1YUlkSkRGclM0eUJVV0VLSl9UZmtBb1ZKUVRtTFhoUUFXWnFiQ1hqSzQ?oc=5",
+   "date": "2026-12-21T05:57:14+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
   },
   {
    "title": "Parents say frightening demon-like Krampus marchers crashed Texas Christmas parade",
@@ -928,7 +998,8 @@
    "date": "2026-12-18T14:39:46+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "The Robertson Panel Saw Gulls and Jets in Two Famous UFO Films",
