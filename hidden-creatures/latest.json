@@ -1,7 +1,62 @@
 {
- "updated": "2026-12-22T19:11:22.697561+00:00",
+ "updated": "2026-12-23T01:25:32.386089+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "Possible Sasquatch Sighting Terrifies Colorado Driver",
+   "source": "newsradio 1040 who",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY3VzUGRZZHlORGZ0U201NVZLLVA3VURGOHZMWXhrN1BIdUxpZUIyOHFjMEIyNS1lV1h1c1lBRTFLRU1xMzRqOFBZNTFLOGFwTUF2bTl6Y1lGa0hYb3FnMVFLU20wZU5lSUpyTUhydWRqLWk3MTNWMHczNVVISTBSNVhYakQ5a3dfanBtbFc3dXFHZFh3NmQ4YnoxSmNvUnFVRjhwWFlkQ1gzdnVFcm1uNnZZclQ3NlR3QW0zYW1MYkl3Y1dDZk9J?oc=5",
+   "date": "2026-12-22T22:14:00+00:00",
+   "creatures": [
+    {
+     "slug": "bigfoot-sasquatch",
+     "name": "Bigfoot (Sasquatch)"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Who Can Release a Classified UFO Video? The Pentagon’s Rules for AARO",
+   "source": "Curiosmos",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHOXZRbTJLZWFSODd0OVRtenVSZFBGSlJmdmRYZnJSMGNyRE9HV2R3SVl6X0ZWRzdPMWNQcHRtRVBHSlpmSjlLaDFvck9EcGVTOTdWYVZ4NWxjNklTSmtCN2JDaktqLW9Z?oc=5",
+   "date": "2026-12-22T21:30:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Michigan Truck Driver Explains Why He's Convinced The Nearly 9-Foot-Tall Creature He Saw Was Bigfoot",
+   "source": "BroBible",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRjhEZzNERDZSTF9Ha2NRX245emRTWXM0N2JITWZIQzZ5YnFfUnB5NGpKWnZYYjA4ZnAxblBpU3NSSEdKMkdRQVdEYmVzMldDYXdGSGMydGM2c2tvd0lmRjZtUEhKU3d3M2FwSUw4WGREOWRtLVItSE04UHRYRF9ZeGNlNUphNzRnTjZ1eDI1QQ?oc=5",
+   "date": "2026-12-22T20:51:46+00:00",
+   "creatures": [
+    {
+     "slug": "bigfoot-sasquatch",
+     "name": "Bigfoot (Sasquatch)"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Video: Pilots Report \"Rather Large\" UFO Near Chicago",
+   "source": "KLVI AM 560",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXFDZkJUZzQ4VWs0em1BMTFQNUhtc0MxSkdNVnMyRUU2aENEUkJkd0FLTk1zWHgwQURTX1Z4NDZDajhNQ1ZDV0ZBODRGa201WHFVNGRTZVVzZW16dGxST0x5OEtEY0MxaFVpZGl3WUJfQlRRclJMc3pxYnM0RDN4ckRraThwckZERUl0RVRSSW9xNGlSdFV6eTl1R0tkSGpaWEROSjcyelV4bzl1MDZFX1RqcFZtV0JXSFNTMA?oc=5",
+   "date": "2026-12-22T20:06:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "The Galileo Project Observatory Does Not Confirm UFOs Above Arlington & Winchester, Massachusetts…",
+   "source": "Avi Loeb – Medium",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTjRmUGRuSmlwSHVNZ1ZDNDV4MHctaFpPUEVncTB3OFZ5TGEwcjEyVG13NnozZU1fOElXWm5td1dCTjhBbjhJRmItXzlmX1BteWlUUEkyNGRtSjFZalVVYUJoVWVQOGVxYmV0a0w0bkZybFhEUzFRdGdIbHByc2dPVkF4ZHg4YWUtY05UOUp6X3N2cTlGTFdOaklvTmRSQ29kSE0wSV9ZbTF5aGI2TUlTT0dQYWFCdkZSWHdDcXI4LUpqSV9uVUJXaTZhQTJYRzdo?oc=5",
+   "date": "2026-12-22T18:39:04+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
   {
    "title": "‘Anything But Ghosts’ First Poster Arrives Ahead of Tomorrow’s Trailer for Curry Barker’s ‘Obsession’ Follow-Up",
    "source": "Dread Central",
@@ -9,7 +64,8 @@
    "date": "2026-12-22T16:03:10+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "How the Pentagon Checks Pilot UFO Reports for Starlink Flares",
@@ -18,7 +74,8 @@
    "date": "2026-12-22T14:00:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Mysterious Creature Caught on Video in Mexico - ua-stena.info",
@@ -39,7 +96,8 @@
    "date": "2026-12-22T13:13:34+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Explore the Myths and Legends of the PNW in Sasquatch Factor: Wild Country",
@@ -53,7 +111,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "12 Witnesses Across Two Massachusetts Towns Filed NUFORC Reports Describing a Silent Black Triangle UFO",
@@ -64,6 +123,15 @@
    "kind": "ufo",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "What Are Frost Quakes? Why Cold Nights Cause Mysterious Booms",
+   "source": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQei05eS0zMmFjYXNwVm04TnBDZW1oWVVtWF85a25CZ3EtakwtcXZsbTVnM3MzM3F6QVpDb25HclRYbW5TTFJta1RISl9mSDZJWkZmVkE3akczZ2J1b3RvMUh4TVF4ZUhhMXV6eTJvU19BbDRGaG1td04xUHczLV83ZmljNEpXTHJFbGMyOVZpX20tLTdGMDc3dXBtcw?oc=5",
+   "date": "2026-12-22T10:45:00+00:00",
+   "creatures": [],
+   "kind": "unexplained",
+   "label": "Reported, unverified"
   },
   {
    "title": "Trucker Reports 10-second Bigfoot Sighting Near Oscoda Drywall Plant",
@@ -345,7 +413,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Mysterious object appears near the Sun, sparking speculation about UFOs.",
@@ -354,7 +423,8 @@
    "date": "2026-12-21T03:02:36+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Ghost Soldier Sets December 26 Digital Release",
@@ -473,7 +543,8 @@
    "date": "2026-12-20T20:23:23+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Congress Set a 25-Year Deadline for UFO Files. Which Date Starts the Clock?",
@@ -667,7 +738,8 @@
    "date": "2026-12-19T11:00:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Little Known Cryptids",
@@ -806,7 +878,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Missouri Residents Report Strange Lights Near Lake Winnebago",
@@ -847,6 +920,15 @@
    "kind": "ufo",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "‘UFOs Undisclosed: A Vice News Investigation’ Takes On the UFO Debate in a Six-Part Series",
+   "source": "Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBwS0pUazFuWjM2MHlvMER2Zmk1UkRVMXFvQjctUTdvZTJmUzF4S2hWZGxKOXVKc2RpQVJr?oc=5",
+   "date": "2026-12-18T14:39:46+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
   },
   {
    "title": "The Robertson Panel Saw Gulls and Jets in Two Famous UFO Films",
@@ -1348,7 +1430,8 @@
    "date": "2026-12-16T20:00:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Witness Reports White Bigfoot Sighting in Ohio",
