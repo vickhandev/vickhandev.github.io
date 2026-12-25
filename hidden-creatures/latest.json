@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-25T07:28:03.320381+00:00",
+ "updated": "2026-12-25T13:10:03.485758+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "The Ghost of the Adriatic: Mediterranean Monk Seal",
+   "source": "The Region",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtczQtZHEtdkV2MXRILWV6dUQ5UmRkd0ROWFVtQmNDd2J5Y0c0b3hjRTFtVTdCZTlXb29vSUxhMm5sYmZNMXpndDJrZE5MMXh5OXhaZ0N2c21ld2l6S1dlUWdlSDc1OWkzOFpaTGJDdklLbGd5UVE?oc=5",
+   "date": "2026-12-25T10:50:43+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
   {
    "title": "UFO Sighting? Canadian Police Investigate Reports Of Mysterious Flying Object",
    "source": "NDTV Profit",
@@ -9,7 +18,8 @@
    "date": "2026-12-25T04:57:58+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "“Haunted Carnival” lead stars Julia Barretto and James Reid visited a ticket booth at a Quezon City mall to greet moviegoers lining up to buy tickets for MMFF films.\n\nThe horror-slasher film has already reported sold-out screenings across Metro Manila, with tickets selling fast. | via Anna Cerezo, ABS-CBN News",
@@ -18,7 +28,8 @@
    "date": "2026-12-25T03:36:05+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
@@ -412,7 +423,8 @@
    "date": "2026-12-23T13:00:11+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Meet the ghost haunting a historic Alabama store | Exclusive",
@@ -774,6 +786,15 @@
    "geoTried": true
   },
   {
+   "title": "Paranormal Activity at the Hotel del Coronado – Have You Seen Kate Morgan?",
+   "source": "Coronado Times",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS2dIU1NEa0xNZzEyaHNtb09kYUlJZ1VINHV2cmt4SGFoT3FKNmVpZFplWUFnTkkyNkJ2Rmxpc1BJQVhucS1xaW92SFp6azNBVEozQURHNXIxT0owTlVTbE1zb0xMLXBoUGU0Q3NwY3F5S3YwMURMa1NVUWdPMXpSVGtKYXU1LVRkTEtjUFlkTS1oRnpJbmQtZW9DNmRXZ1VpakE?oc=5",
+   "date": "2026-12-22T01:21:39+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "Bigfoot Hunter's Decaying Remains Claim Draws Cornell Denial Amid New Sighting",
    "source": "Hoodline",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmpQdEpiWXFiZkFldlpwV3ZndzZwLU11SjdQQ1g1enR3THJEV09SOGdjUVhLbkpkeTQtalZhbTVqOWhIN3FLWk96MHllZmNidElNNm5uNnRWSll6LVpFWk94YU9oZkZQTEFYcTZRM3JUVTBFaXpnZW93VktZUndPNGZKNk1scHBSQ192am9wN21GNFFZZ3RNNk9MRkZoZnRuOXU5LTJQNmZabWxv?oc=5",
@@ -998,6 +1019,20 @@
    "kind": "ufo",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "Mothman Festival draws thousands of cryptid lovers to Point Pleasant, Mason County - Charleston Gazette-Mail",
+   "source": "Charleston Gazette-Mail",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPU3JhT1NfLUFwd3JiVlpqTzVCaEJTOVU5VlRsM3FMd1VFOFBrcFU4dUJha1A2NWZNYVp4UDNCYWd1Q0ZRSlFDbkV0elZSWGhFcmpXUGdFanpQQVg3M3Q1Ym8wLXM1Y0ttOWEyYS1KaE16NmlnVmVRZmFzbTVnaVM0ekgtU2dhTGNsUkV3Y0RYdnlIdWFaWllnNUUyTGtDUjEwWlhhM3B1Sk5FOGkxQ3Bvb3hqZWQ2NzRPQnBRMkQ4Nl9uSXVOLTFYNFZhbDBCOUtxc19hMzROSGV2eEtDSVNOLWl1cm5PVXdVZXh0bU5rWnhodTRibFB3bFhLb1k5dnB1U0FWX3BtY2dxaW5vYUE?oc=5",
+   "date": "2026-12-21T08:00:00+00:00",
+   "creatures": [
+    {
+     "slug": "mothman",
+     "name": "Mothman"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
   },
   {
    "title": "2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct",
@@ -1390,6 +1425,15 @@
    "geoTried": true
   },
   {
+   "title": "Franchise: Paranormal Activity (Bolivia)",
+   "source": "Box Office Mojo",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT3R5cXNBT2NGRXJTTmpmaFkwV2VZMmxpSTBPUG5JZXpTbkdlMF9wQ1lQcWpqSmZYVmw0WGcwaXRSUWtNQUZnSWFQSk9DZUhXSmwzZmNqVk9DdjNIZUZZZEttM1VodFAtbmRGUUs3NDB5WVhtUXRLYXlIQUtsTG5fQ28xWXRRSEFVVHBfNkpET3ptODFMVmNISElmTWJ2U3A0dDNqcHNkcTd5eHl4WUllSDBB?oc=5",
+   "date": "2026-12-19T12:53:53+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "Paranormal Activity 4",
    "source": "Box Office Mojo",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4WjB3Tmk5YzVyLXRRT1kyVmdNMWZQOXhKdl9fdGp3Z202U3JESFF5NkFXMEdmM1JDNVJ5X1VBNEVRZnMzQlJqSXZXVnJiU1lzOHRybzNQSl9CNFBiOHJjV1Fjbnk0WnBiYjhITmQ5cTh5cjl6UWtiT1Zn?oc=5",
@@ -1588,6 +1632,15 @@
    "kind": "ufo",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "Former Blue Peter host Yvette Fielding to release new book series The Ghost Hunter Chronicles",
+   "source": "rollercoaster.ie",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZy1SZzUxTll2ZTl2Z3h5Mm5RR1RFamVGSjk0NkNlX1I2RnFtZk1yekNWV0duMndCaExyQnE3RDMtdUZmZDZnNno2bEpreHV2TnctbVQ3ZVE1SXpmNVNXVFNnc1FRT3lXNlNVN256NDN3QkJibnMyT2pTUUpBSnNDWGNiMjRJS010LWN0X2JoekhETzlvRVhtSWRFazJ5V2haV1lvakcxLTVhSUhuS0huVnBHd2xSVGd5R0VsYjBPbzJjNHp1Zkxmb1lDMEdWNTdTTkRkMy1hOG1CSU0?oc=5",
+   "date": "2026-12-18T14:43:29+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
   },
   {
    "title": "‘UFOs Undisclosed: A Vice News Investigation’ Takes On the UFO Debate in a Six-Part Series",
