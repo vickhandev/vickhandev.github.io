@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-25T01:24:34.664640+00:00",
+ "updated": "2026-12-25T07:28:03.320381+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "UFO Sighting? Canadian Police Investigate Reports Of Mysterious Flying Object",
+   "source": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQckp4UkpYZGpudE1WT3ZOS2R4dWFHY1VSaXVUX0pnX1lTaGxzdGt1QjNWbEpoUFQxOGhDYl83XzFFR091bW5zYTNkRnJ3b3hNUzJGV2gza1lwdVR2clptemtVdnp0VEVYVmFJQ0wwZndGcU9sajRhSjM5Mnp3WGdQdndtMWxVSWRVeFJIRnBTeFZFbk5BNVk2V1VGYU5vSVhEdzRGZmZuYTNuaEYzbllEZzYtWDEyRnB2Mmc?oc=5",
+   "date": "2026-12-25T04:57:58+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "“Haunted Carnival” lead stars Julia Barretto and James Reid visited a ticket booth at a Quezon City mall to greet moviegoers lining up to buy tickets for MMFF films.\n\nThe horror-slasher film has already reported sold-out screenings across Metro Manila, with tickets selling fast. | via Anna Cerezo, ABS-CBN News",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTzJsNW1Ld1VJaEd0czhYZ1NOeDY4TEx4eGdfenlfRHBoQTA2aTZEVFE2ZXZ2T2laQVRlT1YxbXBuVV9nQzZmMTgyOEE5dkFvSHkxc1AwZElQMUV3bUVLMTNBNFo1dzAycGhrTjVGQVMyNWRldHBuT0ttTTNVSF9aUGw5WFJQVkV2Q2VubHFPM21iYzVHM2s4N0pwd1dCY1FfV2tjZkhSLUNmVVB5bjRnUjl0Y1RBMkd2dDhrUVJvbGRCTENQcm9rSXBzS1JlWHpmNjhwVkthWQ?oc=5",
+   "date": "2026-12-25T03:36:05+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
   {
    "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
    "source": "Al Jazeera",
@@ -9,7 +27,8 @@
    "date": "2026-12-24T19:23:59+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Former combat soldier working for Colorado defense contractor left shaken by Bigfoot sighting",
@@ -23,7 +42,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Curry Barker releases first trailer for horror comedy Anything but Ghosts",
@@ -142,7 +162,8 @@
    "date": "2026-12-24T05:55:43+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Warwickshire's ghosts of Christmas: The spooky sightings that will send a chill up your spine",
@@ -383,6 +404,15 @@
    "kind": "ghost",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "He Opened the Door at Night… and That Figure Was Still Waiting😱👹 #horror #paranormal #ghost #creepy #scary #haunted #ghosts #paranormalactivity #ghosthunting #hauntedhouse #ghoststories #penampakan #hantu #misteri",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNX2JzemF3MXU2TlR6OTkwcVFwQ1JRdERLazNmSm1zVGpLbFFKQVp6clBIX3pWcXR4SnJERm9JTkMwbmR2T2RVM1hHTE16aGlSa0dzZVdCb0pnczZMVjZJT1RsSzNVSFZ3Rld2SmJ2UGZLR2NxdTdiaGNwV1dGZTR4bEdsamdIMG1vLW1qeEVMUG1NcVY3YkFsZFRyZXNnUm9mSS1sQXZQVDQ0NmF6b2I3X1d6YXZ6TlNaeHZsbHFKd0JHM3JuYTZmMzhXc0Nmd0tGLVJERUtjN2NnZWU5QnhHWE1WckJ4RnBnc1NjbDd4Rm9DUjRRWTc0WkswaGNWT3dvaDZRMV8yYnotQ1R1THdmdTBwWGVNZlpUcGhpd0hNT1lEMVhsLWlQOVJiYUpRVG9tYnNCZTBwWjZVQUJLYndBalRybWNhR3RYR0lsSS00bWtHM01DSjFjbHF0Z0pxS3VKRnhtOXFxRFhuVDU0eUU2ODNyeU4?oc=5",
+   "date": "2026-12-23T13:00:11+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
   },
   {
    "title": "Meet the ghost haunting a historic Alabama store | Exclusive",
