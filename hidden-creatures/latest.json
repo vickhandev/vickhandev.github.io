@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-25T13:10:03.485758+00:00",
+ "updated": "2026-12-25T19:00:49.105074+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "Pennsylvania’s weeping squonk set to adorn USPS ‘mythical creatures’ stamp",
+   "source": "The Pennsylvania Independent",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOEFCb1o1WFI0MlQyMjNyWTY4dF9EMGtkX296Ul9qVTk2N2FaN1ZHM2VGSDlLMjJlbm1hY2lsOVBpVkZRSk9pMlZ0YjdXNGRxZjdVckx5eE5wM0RWeHg1cThTMTFLZ2ZYUFlZWkVNcGczTy1mM0gtMHp1NS1zek4xOEE3Zk1wWElsbUlnYXE1eE5lWE9Ua2xVSVNjWlBNMHRMY1pnc3VzeExkdXluMVhpb05ycW85ZTBR?oc=5",
+   "date": "2026-12-25T16:00:00+00:00",
+   "creatures": [
+    {
+     "slug": "squonk",
+     "name": "Squonk"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Alien UFO Sightings (@alienufosightings): \"Video\"",
+   "source": "Substack",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBReDVZcmRCS2xSVXVEZmV2bTRUVkstMzczbWhLbV9EU0RFU3F3bXJZaGdrOGV4Ykw5eTlpSmF6RWFkLUFOeWlEX2V3MG1BWFVSazRjR3ppc201d3Vlb2JSSDZBUXdxYjA?oc=5",
+   "date": "2026-12-25T15:48:56+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Pentagon's biggest 2026 UFO file releases: From silent black triangles to glowing orbs",
+   "source": "Fox News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQTZNQ0VhVmJMQzNzbUF0alRMRktwb0hqYWk0UVlYaXFvc3RheWx1WjY5M21MSXhJTjd4N1FLajlCei15YzVIVUlHSVRFbmNkOVBScVV4eGlIekUtZDc2MnFveDBzd1BxNkhBQVdYT3VUWmRtc3k0RFo1QXkxOGswTXJqWGM0aTVWUjlDTkttZ0s2THlUajhxMkZTTUc4anA3aW0zOVZ30gGrAUFVX3lxTE9qMFhFdDNUX2VvcVJRdGpIcHZMMGhhamFUNWpRMmZsa19CWW9EZzZkcGNub0hTY2VPUWQtZEtmSUJXbm1YUS1ydlotVURfMUJYT3lFYkJhbVN6bHVrUldocW1icFl2dDdXVXB6TTFsQ3h6Q0NBek5kRkUtWGc3SWdhYkFDSDU5c2dfTUhYNW4wN1lLU0ZSVFJVUmgzMWtzWDNzTzItR2UyVnJmUQ?oc=5",
+   "date": "2026-12-25T12:00:18+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
   {
    "title": "The Ghost of the Adriatic: Mediterranean Monk Seal",
    "source": "The Region",
@@ -9,7 +41,8 @@
    "date": "2026-12-25T10:50:43+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "UFO Sighting? Canadian Police Investigate Reports Of Mysterious Flying Object",
@@ -222,6 +255,15 @@
    "geoTried": true
   },
   {
+   "title": "Franchise: Paranormal Activity (Slovakia)",
+   "source": "Box Office Mojo",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNEhabUthYm1jdmxaZUY4VWlaRGFBenhYWjZ2dTJJcnRSa0V3QmY5Wl9TNlFsX2U0THJ4VnFEOXlibHdNSXBRZzdtZnVQd3BfZHRFT29uM0hkOXZrb1YzLWdaRzByT3FWcVlvb3BNd3oycWQyWGRJQ3JUUW9OSmRaUnlzLUhRb1FwVkpVYmI3VE9EQTJlanc5OEYwVUl6dTA?oc=5",
+   "date": "2026-12-23T23:11:16+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "Did You Catch the Interactive Easter Egg in the ‘Anything but Ghosts’ Trailer?",
    "source": "Horror Fuel",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS19mVVFhQ0pBRHNZYVNrVUstV2xWVlRRUWhMcVRXbm9sZkQyWVJPcnAxcDVtdkR5N2o3WmkwQW85eUFVNTYxRF84bXZESDdJTEs2YzBfMnI5ZkdfSVpNSTBzQzkxS192ajlqZlg4X0oydFV4cTR3RHA3M2VVUjdMUmJ2VzF4cVA0elBMaHowYktSejJfQTk0cjhKZWliQzlhbEJpTC1SSm91YWtucTNn?oc=5",
@@ -300,6 +342,15 @@
    "kind": "creature",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "Keeping Up with the Cryptids in 2026 | Talk Radio 105.9 - KNRS | Coast to Coast AM with George Noory",
+   "source": "KNRS",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVZ6TUVReXhwN2JaM3l3eG1EUHd1TThnUkdDcXBEanlaa2FzMTdvdDIwazNVTm1vdkREZWJ5N2lnbzRQdlhKQjAwWmRFTGQwZGRJNXFCcVE1WTNGMlp1REczTlJkOThNTHZyeS1TdmRMNzlWeFA4WExsYklkYUhENGhUd0QwUFIyOWs0MWJnOXNSVGRGWHQ3ZWlna1lyS09vVjE5bFZOc2k4elU?oc=5",
+   "date": "2026-12-23T19:51:00+00:00",
+   "creatures": [],
+   "kind": "creature",
+   "label": "Reported, unverified"
   },
   {
    "title": "GTA 6 ghost girl location: How to find the ghost girl explained",
@@ -792,7 +843,8 @@
    "date": "2026-12-22T01:21:39+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Bigfoot Hunter's Decaying Remains Claim Draws Cornell Denial Amid New Sighting",
@@ -1032,7 +1084,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "2027: Governorship candidates dogged by corruption cases, haunted by alleged past misconduct",
@@ -1431,7 +1484,8 @@
    "date": "2026-12-19T12:53:53+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Paranormal Activity 4",
@@ -1640,7 +1694,8 @@
    "date": "2026-12-18T14:43:29+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "‘UFOs Undisclosed: A Vice News Investigation’ Takes On the UFO Debate in a Six-Part Series",
