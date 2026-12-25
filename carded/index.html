@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carded: ID and document wallet for iPhone</title>
+<meta name="description" content="Keep photos of your driver's license, passport, insurance cards and papers encrypted on your iPhone. No account, no ads, no subscription.">
+<link rel="canonical" href="https://vickhandev.github.io/carded/">
+<meta name="apple-itunes-app" content="app-id=6847883083">
+<meta property="og:title" content="Carded: ID and document wallet for iPhone">
+<meta property="og:description" content="Your license, passport and insurance cards, encrypted on your iPhone and ready when someone asks.">
+<meta property="og:image" content="https://vickhandev.github.io/carded/icon.png">
+<meta property="og:url" content="https://vickhandev.github.io/carded/">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Overpass;src:url(overpass.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--navy:#14213a;--gold:#f2b84b;--white:#fff;--slate:#4a5872;--blue:#23508c;--c:#b0413e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--navy);font:1.125rem/1.55 Overpass,system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:24px}
+h1,h2{font-weight:850;letter-spacing:-.025em;margin:0;text-wrap:balance}
+h1{font-size:clamp(3.2rem,10vw,6.4rem);line-height:.94}
+h2{font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1.08}
+p{margin:0}
+.hero{background:var(--gold);padding-block:20px 64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem}
+.brand img{width:40px;height:40px;border-radius:9px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:44px}
+.lead{font-size:1.25rem;max-width:34ch;margin:20px 0 28px}
+.get{display:inline-block;background:var(--navy);color:var(--white);font-weight:700;text-decoration:none;padding:15px 24px 13px;border-radius:12px}
+.fine{font-size:1rem;margin-top:12px}
+.grid{display:grid;gap:48px}
+.asks{border:0;margin:0;padding:0;display:grid;gap:4px}
+.asks legend{padding:0;margin-bottom:8px;font-weight:700}
+.asks button{font:inherit;font-weight:600;text-align:left;color:var(--navy);background:none;border:0;border-left:5px solid rgba(20,33,58,.22);padding:9px 14px 7px;min-height:44px;cursor:pointer}
+.asks button[aria-pressed=true]{border-left-color:var(--navy);background:rgba(255,255,255,.38)}
+.card{background:var(--white);border-radius:16px;overflow:hidden;transform:rotate(-2.5deg);margin-bottom:28px;max-width:440px}
+.card.deal{animation:deal .32s cubic-bezier(.2,.9,.3,1)}
+@keyframes deal{from{transform:translateY(38px) rotate(5deg)}}
+.band{background:var(--c);color:var(--white);font-weight:800;font-size:1.3rem;padding:13px 20px 10px}
+.body{display:flex;gap:18px;padding:20px}
+.pic{flex:0 0 88px;height:112px;border-radius:8px;background:var(--navy);display:grid;place-items:center}
+.pic svg{width:46px}
+.body strong{display:block;font-size:1.3rem;line-height:1.2}
+.body span{display:block;color:var(--slate);font-size:1rem}
+.sample{padding:0 20px 14px;font-size:.95rem;font-weight:700;color:var(--c)}
+section{padding-block:72px}
+.does{display:grid;gap:28px;margin:36px 0 0;padding:0;list-style:none}
+.does strong{display:block;font-size:1.25rem;line-height:1.3;margin-bottom:2px}
+.does li{color:var(--slate);max-width:44ch}.does strong{color:var(--navy)}
+.lock{background:var(--navy);color:var(--white)}
+.lock :focus-visible,.lock a:focus-visible{outline-color:var(--gold)}
+.lock p{max-width:58ch;margin-top:20px}
+.lock .key{color:var(--gold);font-weight:700}
+.price p{max-width:52ch;margin:16px 0 28px}
+footer{border-top:2px solid var(--navy);padding-block:28px 48px;font-size:1rem}
+footer p{max-width:62ch;margin-bottom:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+footer nav a{padding-block:6px}
+@media(min-width:800px){.grid{grid-template-columns:1.08fr .92fr;align-items:center}.does{grid-template-columns:1fr 1fr;gap:36px 56px}.hero{padding-bottom:88px}}
+@media(prefers-reduced-motion:reduce){.card.deal{animation:none}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="top"><div class="brand"><img src="icon.png" alt="">Carded</div><a href="../docit/#support">Support</a></div>
+<div class="grid">
+<div>
+<h1>Go ahead, card me.</h1>
+<p class="lead">Carded keeps photos of your license, passport, insurance cards and papers encrypted on your iPhone, ready when someone asks.</p>
+<a class="get" href="https://apps.apple.com/app/id6847883083">Download on the App Store</a>
+<p class="fine">Free for 3 documents. For iPhone with iOS 16 or later.</p>
+</div>
+<div>
+<div class="card" id="card" aria-live="polite">
+<div class="band" id="kind">Insurance card</div>
+<div class="body"><div class="pic"><svg viewBox="0 0 46 60" fill="#f2b84b" aria-hidden="true"><circle cx="23" cy="17" r="15"/><path d="M16 26h14l10 32H6z"/></svg></div>
+<div><strong id="who">Sam Sample</strong><span id="num">Member 0000 0000</span><span id="exp">Expires Jul 16, 2027</span></div></div>
+<div class="sample">Sample, not a real document</div>
+</div>
+<fieldset class="asks"><legend>Pick a question you've been asked</legend>
+<button aria-pressed="true" data-k="0">Do you have your insurance card?</button>
+<button aria-pressed="false" data-k="1">What's your passport number?</button>
+<button aria-pressed="false" data-k="2">Can I get your license number?</button>
+<button aria-pressed="false" data-k="3">Is the dog up to date on shots?</button>
+</fieldset>
+</div>
+</div></div></header>
+<main>
+<section><div class="wrap">
+<h2>Quick to add, quicker to show</h2>
+<ul class="does">
+<li><strong>Scan it once</strong>Carded finds the edges, straightens the picture, and reads the number and expiry date for you.</li>
+<li><strong>Show it full screen</strong>Your favorites come first. Or tell Siri, "Show my insurance card in Carded."</li>
+<li><strong>Keep the whole family's</strong>Filter by person or type, like everyone's passports before a flight.</li>
+<li><strong>Renew on time</strong>Get a reminder before a license or passport expires.</li>
+<li><strong>Bring what you already have</strong>Import photos and PDFs, or share them to Carded from Mail and Files.</li>
+<li><strong>Pack for a trip</strong>Put the documents you need in one encrypted file, or a PDF with a password.</li>
+</ul>
+</div></section>
+<section class="lock"><div class="wrap">
+<h2>We can't see your documents. Nobody else can either.</h2>
+<p>Everything is encrypted on your iPhone before it's saved, and opens only with Face ID, Touch ID or your passcode. There's no account, no ads and no tracking.</p>
+<p>iCloud sync is optional. If you turn it on, your documents are encrypted before they leave your iPhone, so not even Apple can read them.</p>
+<p class="key">Keep your recovery code somewhere safe. It's the only way back in if your iPhone loses its key, and we can't reset it for you.</p>
+<p><a href="../docit/#privacy">Read the privacy policy</a></p>
+</div></section>
+<section class="price"><div class="wrap">
+<h2>Pay once, or not at all</h2>
+<p>Your first 3 documents are free. Unlimited documents is a single $4.99 purchase in the U.S., and Family Sharing is included. There's no subscription.</p>
+<a class="get" href="https://apps.apple.com/app/id6847883083">Download on the App Store</a>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>A photo of an ID is a handy copy. It doesn't replace the original, and some places will still ask for the real one.</p>
+<p>Carded used to be called DocIT. It's the same app, with the same documents and purchases.</p>
+<nav aria-label="More"><a href="../docit/#support">Support</a><a href="../docit/#privacy">Privacy policy</a><a href="mailto:vickhandev@gmail.com">Email us</a></nav>
+</div></footer>
+<script>
+const cards=[["Insurance card","#b0413e","Sam Sample","Member 0000 0000","Expires Jul 16, 2027"],["Passport","#23508c","Sam Sample","No. 000000000","Expires Mar 2, 2031"],["Driver's license","#2e6a57","Sam Sample","No. 0000 0000","Expires in 41 days"],["Pet record","#6b6a1f","Biscuit","Rabies vaccine","Due Sep 9, 2027"]];
+const $=id=>document.getElementById(id),card=$("card"),buttons=document.querySelectorAll(".asks button");
+buttons.forEach(b=>b.addEventListener("click",()=>{
+  const [kind,color,who,num,exp]=cards[b.dataset.k];
+  buttons.forEach(x=>x.setAttribute("aria-pressed",x===b));
+  $("kind").textContent=kind;$("who").textContent=who;$("num").textContent=num;$("exp").textContent=exp;
+  card.style.setProperty("--c",color);
+  card.classList.remove("deal");void card.offsetWidth;card.classList.add("deal");
+}));
+</script>
+</body>
+</html>
