@@ -1,4 +1,5 @@
 {
+"america": null,
 "avengers": null,
 "bexley|gb": {
 "lat": 51.44,
@@ -18,6 +19,7 @@
 "place": "County Roscommon, Éire / Ireland"
 },
 "gov. spencer cox. is": null,
+"gta": null,
 "incredible speeds": null,
 "iosco county": {
 "lat": 44.35,
@@ -38,6 +40,11 @@
 "michigan, says encounter": null,
 "midlands": null,
 "nasa images": null,
+"north wales": {
+"lat": 40.21,
+"lon": -75.28,
+"place": "North Wales, United States"
+},
 "north wales|gb": null,
 "ohio": null,
 "pachaug state forest": null,

@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-26T07:17:31.302053+00:00",
+ "updated": "2026-12-26T13:04:52.715963+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "Video: Scaring Is Caring for the Cast of PARANORMAL ACTIVITY",
+   "source": "BroadwayWorld",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlgxZ1paWENQZFRJNjZHUFNzcDlka09NWEFKNGFoWURlZ2ZrUTVZZkpld1diWjdWb0hTdGItMEU4TFhwbmRlRHlDVmtLUGlFcDExYWFVZDRKU3BhR2Z1d1NuTmVsTHp3QVJiVUNpZTdnNUN4UFZucExjOGw2d2VJUnZFZTlEVk1RTjRxZnlfRXdCV2U1aUZyUnJHNFpXdWFKYjMwZmI3QUdmQQ?oc=5",
+   "date": "2026-12-26T13:00:24+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "JAL 1628 UFO: Three Crew Members Saw Lights, but Only the Captain Saw a Mothership",
+   "source": "Curiosmos",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qMGdFT2hMUjBZdVR3blh6UkM4X2Zyay1CbThVYmZMdFBNdEtrOGczZHRsWkNWLTFpaWJ6QjJFcHowT0ZNWXBGbTliNXdMalpXRm5tcHNzenFRRTZaZjFJRw?oc=5",
+   "date": "2026-12-26T11:00:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
   {
    "title": "From an Anglesey 'disc' to a Llandudno 'orb' - the UFOs spotted over North Wales skies",
    "source": "North Wales Live",
@@ -9,7 +27,11 @@
    "date": "2026-12-26T07:06:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true,
+   "place": "North Wales, United States",
+   "lat": 40.21,
+   "lon": -75.28
   },
   {
    "title": "Congressional UFO investigation: Lawmakers weigh foreign espionage, secret U.S. tech and non-human claims",
@@ -18,7 +40,8 @@
    "date": "2026-12-26T03:53:35+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Searching for the truth about UFO sightings",
@@ -27,7 +50,8 @@
    "date": "2026-12-26T03:49:26+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Loud unexplained booms reported on Yale Avenue, Madison OH",
@@ -36,7 +60,8 @@
    "date": "2026-12-26T02:13:37+00:00",
    "creatures": [],
    "kind": "unexplained",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Paranormal prison: Ebensburg’s Old Stone Jail attracts ghost hunters, history buffs",
@@ -100,7 +125,8 @@
    "date": "2026-12-25T11:00:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "The Ghost of the Adriatic: Mediterranean Monk Seal",
@@ -294,7 +320,8 @@
    "date": "2026-12-24T05:00:35+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "First ever film of the Loch Ness monster",
@@ -310,6 +337,15 @@
    "kind": "creature",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "How to Solve the Grayson Ghost Cat and Missing Pets Mystery in GTA 6",
+   "source": "VULKK",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnJ4WUFjNTM1d25LdFZiczJsTWVMX0FmaWZWYVNXc1NfN243TTdCRWtPVUVnbTFZb0R3aFl6MGkzcVJkSk5vYWJ5N3YycGwxN01DNVhHNUJQdzJiX1pncjduOUFzM21XSm1SVE5RaUJPWmRWYUlfaUg4UnFOeXY0b2xWQTgzR05VRV80TjFTdXl6aXJkYkFIX2xkVGFmczQ?oc=5",
+   "date": "2026-12-24T01:33:52+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
   },
   {
    "title": "Southern Idaho UFO Witness Describes Ordeal As 'Life Changing'",
@@ -360,6 +396,15 @@
    "kind": "creature",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "Curry Barker Returns With First Trailer for ‘Anything But Ghosts’",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1JQSi1ZSUZPZHdBbWRmdmZiZFF1MkxuV1dwU0xHTFk4M3I2eTNlRy1vWFVJUmdhTzQwd3RjcUdOS1MyMFRYT1gyT3lQQzNaUW9EUEhGYzJEb1lFdDlQYzltQ0ZQOWFmVjQ5VmhKcXpzSGdENjQ0UU8yVEMwZkM3SlA1YngtRjlaZHFobVhoaEhld0MydzhxR3F2RUs0bzhIRFZVNmNCTFNUZ0dQbGF6X2kyN2szZjY4dzBMSXNSUUlMdzh3azNJ?oc=5",
+   "date": "2026-12-23T21:03:29+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
   },
   {
    "title": "Blue and Yellow Paint Welcomes Magic Kingdom Guests Back to Haunted Mansion’s Carriage House",
@@ -487,6 +532,15 @@
    "geoTried": true
   },
   {
+   "title": "8 haunted hotels in America",
+   "source": "Britannica",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SX2ZSSkdYMVl2amJjR1k3dFpPUjlLNU9uTThLbTFsQkhpOU5kbl85dk9UM0luSHhDU2VqWFBTbzhMWVBfYmZHNlREMHpIbzdLMjlMUVdHeGp3N1h0dTI1TExrU251a2hsZGc?oc=5",
+   "date": "2026-12-23T15:21:50+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "“2:22 – A Ghost Story” Keeps Time, but Does It Keep You Up at Night?",
    "source": "front mezz junkies",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNHJqY3FuOGJra2szRjVkeVh1RjY4bjkwN3FaM1ljZlBSendOMzJHa243UWVDWVl1ZTcweWhiRjI2R25oTXhGZFJYTWVWWnF0VE14VzdTU1NIYWtpUjU3ZHlRODVIYkFHZnZwX1cxSEVhOFhPWWxiNkwtejVZXy1KelU3QVJrX0Y5YW5HaW5LOURGOVdfczR4YnplM0p2NmZhZ1plVQ?oc=5",
@@ -553,7 +607,8 @@
    "date": "2026-12-23T14:00:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "looks like UFO'S to me . #aliensighting #ufosightings #ohio #sky #nightsky",
@@ -562,7 +617,8 @@
    "date": "2026-12-23T13:11:02+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "He Opened the Door at Night… and That Figure Was Still Waiting😱👹 #horror #paranormal #ghost #creepy #scary #haunted #ghosts #paranormalactivity #ghosthunting #hauntedhouse #ghoststories #penampakan #hantu #misteri",
@@ -616,7 +672,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Ward Clark Is Right About One Bigfoot Sighting. What About the Rest?",
@@ -682,6 +739,20 @@
    "kind": "creature",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "Possible Sasquatch Sighting Terrifies Colorado Driver | NewsRadio WIOD | Coast to Coast AM with George Noory",
+   "source": "WIOD",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaC00TWsyamFmWWllQVlMeTY3djdJSG1KQVNQaGctZGl5UHlYWU04eUl0SkRhUjVJMDR4eDZNSmtsSGI4bURUMGduelU1Zm9aRTVWQkNMOXRLeUJ4ZzRlYmoySkstUXYweGYtbkhVaG9zNnRGWUhjVEliMWFBWVR5OWljbXA3VU9wWEp2SGJqdWtXT210c3BRajMzNDN0S21ZT3NLOE1NcWZzaVdKS19ITHpoZ0ZBaXV5ZG1qenFKUFpmZw?oc=5",
+   "date": "2026-12-22T22:14:00+00:00",
+   "creatures": [
+    {
+     "slug": "bigfoot-sasquatch",
+     "name": "Bigfoot (Sasquatch)"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
   },
   {
    "title": "Who Can Release a Classified UFO Video? The Pentagon’s Rules for AARO",
@@ -1019,7 +1090,8 @@
    "date": "2026-12-21T19:50:20+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Michigan Truck Driver Reports Possible Bigfoot Encounter",
@@ -1289,7 +1361,8 @@
    "date": "2026-12-21T01:10:30+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Ghost Soldier Sets December 26 Digital Release",
