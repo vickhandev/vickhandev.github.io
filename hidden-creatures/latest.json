@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-25T19:00:49.105074+00:00",
+ "updated": "2026-12-26T01:20:33.794577+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "Paranormal prison: Ebensburg’s Old Stone Jail attracts ghost hunters, history buffs",
+   "source": "Altoona Mirror",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPajZpc2poTllpNXFQNnpJWjI0M21aZjMtSTI5RWQ1WnFaZGdsQWFfSUdIcHliNEtOMGJvTFFOTDBpUFJJQVdEc3hiZnlYOVoyWS1Ka25Wck1XbmhGaHNrcncxc1dGNElVNE9rVEg3d2taUzBVa2dyVkYxZjBqSVNGTm1SRW9TeU5Qai01UkZ6OThuWjh1NFFFWVV1WkxOOUd0cFphR3BtWjVLQjgzem1ENU4xcHVnSGg2eTczcVZmNFh1dGNOejBYdEtLbi1Od1lO?oc=5",
+   "date": "2026-12-26T01:09:27+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Pentagon UFO Files Reveal 10 Bizarre Encounters, From Silent Black Triangles To Glowing Orbs",
+   "source": "TVC News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbVhydlNlT3R1QXlqTHgxOUVkZkJ1YlV1STJvVmNWdHNtc3pxYVM4Mzl0MUxKMFVhU2lacjJvR1NKMUg3UjFSX3lzaEJpZmVTeFZMcFZTdTVqemNNMVFzM3BBM2dMQm05RFYtOUZ5eldZWUE2dFJOOHZ5WnZnalBKQ1dWMmFsbXYzamJ4OXZHeFlZbjUtTDBWTzlZUER0M1Nkb0VXODV4RHBCeFhUMURjWXRLcFd3Zw?oc=5",
+   "date": "2026-12-25T23:30:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
   {
    "title": "Pennsylvania’s weeping squonk set to adorn USPS ‘mythical creatures’ stamp",
    "source": "The Pennsylvania Independent",
@@ -14,7 +32,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Alien UFO Sightings (@alienufosightings): \"Video\"",
@@ -23,7 +42,8 @@
    "date": "2026-12-25T15:48:56+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Pentagon's biggest 2026 UFO file releases: From silent black triangles to glowing orbs",
@@ -32,7 +52,8 @@
    "date": "2026-12-25T12:00:18+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "The Ghost of the Adriatic: Mediterranean Monk Seal",
@@ -261,7 +282,8 @@
    "date": "2026-12-23T23:11:16+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Did You Catch the Interactive Easter Egg in the ‘Anything but Ghosts’ Trailer?",
@@ -350,7 +372,8 @@
    "date": "2026-12-23T19:51:00+00:00",
    "creatures": [],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "GTA 6 ghost girl location: How to find the ghost girl explained",
@@ -1346,6 +1369,15 @@
    "label": "Reported, unverified",
    "kind": "creature",
    "geoTried": true
+  },
+  {
+   "title": "Gilbert Arizona UFO Sighting Friday 12/18/2026 #ufo #ufoキャッチャー - #aliens #arizona #breakingnews",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNjJiN1AyY0NNMllOR28tWl91SERwQTdPaWhMTmJzbXh5NFRxd01xTUlRYUVPaWtNTFRFQURpWEh4ZlQzWHYyNk1OZnQtVEJiLVljenlzeHgtQUZrSzN0UXRNaW82WHlBS1JEQXFoVlpiMHNaSVo4eWNDTThRT0lLUUhrMWJsZ3pVQjc3NEFWNzY3NjZSaTRCT1dmNlp0bFVwVVN5NkhhcGc2MlJRQ3pPSVV4X0tXSkNTYWNwbW5qbXJSdnE0WU9fS2pzTG1ITENQb0IzdFVuRHdyZ0U?oc=5",
+   "date": "2026-12-20T13:02:33+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
   },
   {
    "title": "Utah’s famous UFO ranch got a visit from Gov. Spencer Cox. Is he a believer?",
