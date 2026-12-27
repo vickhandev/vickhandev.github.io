@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-27T07:16:49.218014+00:00",
+ "updated": "2026-12-27T13:07:51.427682+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "Would You Spend the Night in a Haunted Clown Motel?",
+   "source": "Vocal",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMGFzRVJLQ0liamxScVNtSC1DZ0NESGF5SjFrb0lLeUZMYllfMHZleXVHSG5YbXNKNzB0RDc4ellpZzhEbndwSmVwVEpBOGw2NnBMSnB5ZzhCMEp0a0hEV1I2ZWxRcVZQLTNFa0xjWkFLQ1VlMFJubVp0b2VYOVgwUGh6UQ?oc=5",
+   "date": "2026-12-27T07:51:05+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "‘Obsession’ director returns with spooky new thriller ‘Anything But Ghosts’",
+   "source": "OUTinPerth",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlRjSFI4dHhtWkZuTnBScnZ3WjFMM2k5WkRHNTluaGJtbWE3cVFncDZzdUpBMVFqT1RGYUd5eXhEc0J0MWRucUFoeGlIQW9uRDA5SXdGQUNvcGVRTWFENVUyNXpPM1NyWHZNLXVfV0lESTdkbHprUW5YdC1RN3J5ZVU4YWQ4RV92OHYtT3JteU1CXzZ2eFZaZHpUbjFvdmgy?oc=5",
+   "date": "2026-12-27T05:13:00+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
   {
    "title": "The ghosts of Putrajaya: A woman in white, a headless figure and a few unexplained knocks",
    "source": "The Sun Malaysia",
@@ -9,7 +27,8 @@
    "date": "2026-12-27T04:25:52+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Michigan haunted house offers 'Nightmare After Christmas'",
@@ -18,7 +37,8 @@
    "date": "2026-12-27T03:59:24+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Indonesia’s ‘Ghosts’ Take A Pickup Truck Ride, Giving Traditional Folklore A Funny Twist",
@@ -27,7 +47,8 @@
    "date": "2026-12-27T02:00:33+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "In 2005, Discovery Channel featured a Connecticut family's alleged encounters with ghosts inside their Sey",
@@ -71,6 +92,15 @@
    "place": "North Wales, United States",
    "lat": 40.21,
    "lon": -75.28
+  },
+  {
+   "title": "Amandaland’s Ghost of Christmas Past Traps Amanda in a Party Lie",
+   "source": "JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ1pMZjdUdUpYcE9VMTk5OGk5UTJjWkVRRDI3cTl2NHRRaWp6c2JHdnA0ZWZyelJsa2lIRjdRTU5VQnh4QnI2YVBmdDMxbHl2aDZBaVFlRnp5SzRqRGZLVWMwOEsxN1F6UkZDRDNucDVIRFM3SDI5Wkh5T19ULXN6Ql9UbXpWdDhBaHJB?oc=5",
+   "date": "2026-12-26T06:30:04+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
   },
   {
    "title": "Congressional UFO investigation: Lawmakers weigh foreign espionage, secret U.S. tech and non-human claims",
@@ -383,6 +413,15 @@
    "geoTried": true
   },
   {
+   "title": "South Idaho UFO Witness Describes Ordeal As ‘Life-Changing’",
+   "source": "95.7 KEZJ",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xSXR5ZE5MOXdsaEhQaFlIdzdiX0o1NnFfckdSTFJmeDZYSHFSRHpoSHFUUGtJM0RwdDJCeDI2NE9QVnhseUlzYXlZLTlrY0pyZlVvQzdKNmUzVTNhRzBfTQ?oc=5",
+   "date": "2026-12-24T05:44:36+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "Warwickshire's ghosts of Christmas: The spooky sightings that will send a chill up your spine",
    "source": "Coventry Telegraph",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNnUtZWV4V2hYX19wMURwNmhfMFNxSEVmbk5DNnZvZER0RG1ObENqNzAtbWhBYlBVUjhQNFBCeVF3NUtYbGEtaFB5YTIwQlljMkxjRGV1R1E1SzhkUnZNRE9QdkVKQ1Y3czZTWXlEdHIxaGt5WUlXamZiNkM3UjhNVVJaQ1dHb2VVek4wMlVIRVdHVkdMMTdpWmp1UTcyY0Jkd3FCQkFMMlFDUWNyaGc?oc=5",
@@ -619,7 +658,8 @@
    "date": "2026-12-23T16:09:11+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "‘Anything but Ghosts’ Puts Curry Barker and Cooper Tomlinson Up Against Real Spirits",
@@ -630,6 +670,15 @@
    "kind": "ghost",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "First Trailer Released for Anything But Ghosts From Obsession Director Curry Barker",
+   "source": "se7en.ws",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd3pISTlJU3NXdV9xcEdSZEJNeUZfVUo4ajhPMEEzYjZmWkoxVDhBZ3JhOE5PUFJEcnVoMGVkbzNVS0FLX0lvY29CTWhVOEZRbDRlUE9fVmFWclJYTGR6NTVqRFktT1pLMW1tSWJiQUVkcEZzRGxzMVFBNTZtSDczWnhFaFl6Tjd2QUJ2V2Nvb0R5dDlrbDN2dkZWb3NnRkszS0t0eWtkMXBrTTJnYkE?oc=5",
+   "date": "2026-12-23T15:32:37+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
   },
   {
    "title": "8 haunted hotels in America",
