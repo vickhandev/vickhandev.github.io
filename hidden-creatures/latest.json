@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-27T01:21:12.224930+00:00",
+ "updated": "2026-12-27T07:16:49.218014+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "The ghosts of Putrajaya: A woman in white, a headless figure and a few unexplained knocks",
+   "source": "The Sun Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUDM1X1V0aTdzUGxLQmRvTzNuQ0kzcnBnR2lhVWE1cnRZblpKX3VjTmxZNmJMLWYzWFlSNkhacUNJMkY0S0FHNjg5c1ZOWVNRa2d1ei1iTnhRLVR1SHFiYUxUNkV6Mjh2OG9EdE85ZnRKMGJBdUFmU1NRbjJuQ21nRzZ2Nng5MjFIZmVPRXBMWkNVOTZVcWRnMFBGMFY1MzVEQUJqUWJURmprZC1xaVV3Z1pYZXI0LU0?oc=5",
+   "date": "2026-12-27T04:25:52+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Michigan haunted house offers 'Nightmare After Christmas'",
+   "source": "FOX 2 Detroit",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SQzZ4RlB4NHBwcHZLd3c1VVZDQjlvcnlvZmthY2x1aUo5QjdXX1dUdnQ2dVcxeGlNWExTVV9VLUEtRnZmUk5Nak4zakxlYXczanFvaWVRX2RYMGtId3FfRGQ4cGrSAWpBVV95cUxPOUw4aW9XdXNRbjJ0b18xV1Rld01TNlhwX05aNVh4YnZ6MmxFaDFlX2lBZmlBLWRPZENfZi1RazQ1NmhfY1JmdVptSjVEZWh6NjA0c2E0Uk5OdU8tTGhPVkdQZHRpaUZqbEln?oc=5",
+   "date": "2026-12-27T03:59:24+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Indonesia’s ‘Ghosts’ Take A Pickup Truck Ride, Giving Traditional Folklore A Funny Twist",
+   "source": "Wake Up Singapore",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RaXdJQVpLQ0FqZ0FaUzRoNktXMXBzYmc1SmEtU3l5dXpWaFdCOVBINTlGX3pxTGppZG9vcWZ5aER6U3ZBbFZ0NHFOYkpQcy00NDFSTUlQbUp2N3JVRGxVTnN3enhaSkVfM3lCRjZ2aw?oc=5",
+   "date": "2026-12-27T02:00:33+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
   {
    "title": "In 2005, Discovery Channel featured a Connecticut family's alleged encounters with ghosts inside their Sey",
    "source": "The Economic Times",
@@ -9,7 +36,8 @@
    "date": "2026-12-26T19:41:30+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Video: Scaring Is Caring for the Cast of PARANORMAL ACTIVITY",
@@ -585,6 +613,15 @@
    "geoTried": true
   },
   {
+   "title": "Deadline Hollywood. . The trailer for ‘Anything But Ghosts’, Curry Barker’s next film after ‘Obsession,’ has dropped ahead of its May 7 launch in theaters. See more details at the link in bio.",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZGhEc3lqcjNiX0w2LXFaVlczYVU5MllOaG1ja21hUi13X3lRSDdSNGxBU29WOXNfLWl6WC16dEVhVVkwMl9sYWdOV0RBanZicXhfNnRNUnRRX0tHS1VfVHR4dHl4VGlPREtvM2pfY2VKaDA5N0tjRDJvNWNCVGcyVEcxbU5kRHRTNExkdTFhMkprWVFtWGVkS19IcFFpYzZzODJlakZBT3Z0bE9hT0RDN0NoanBQaHRncElneS14MHo2eXgzRWlrYUxYZW1WSnpMTmZIWQ?oc=5",
+   "date": "2026-12-23T16:09:11+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "‘Anything but Ghosts’ Puts Curry Barker and Cooper Tomlinson Up Against Real Spirits",
    "source": "IMDb",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Pb3ctOWF6SC1xWEJWQlg3Yjg0V25NVTNza3haZVJmemx5dHZXS0VnTDNSMTVfSjl0Qnc1eU9wLWFRNHh6dG43dVpUdmpZNGJmWVhkSGsxck9tZEhiUk9HNjF6a2NweU0?oc=5",
@@ -746,7 +783,8 @@
    "date": "2026-12-23T05:00:19+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Ward Clark Is Right About One Bigfoot Sighting. What About the Rest?",
