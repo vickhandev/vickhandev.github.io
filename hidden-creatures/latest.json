@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-28T13:25:14.955295+00:00",
+ "updated": "2026-12-28T19:09:21.676416+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "A Mysterious Boom Rattled an Alabama Town With No Confirmed Cause",
+   "source": "Parade Magazine",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVG1yTmljSDRSdDNzTWFwQ3FxQ2x1RHZTY2VBZmpialVjbUJpSlZJUVY4WkJXRUgxLUhmLVo4YUdRbnZZMXVDRGVYRkZNMnlWVzUxaWNTM1NCQXBSYmZfYmczNGZIaVViTDE1amZvLVBqTDI0am1nTkRmcUZJNVlya1RqTzZGUnlPM242OTZhWHRjMkE?oc=5",
+   "date": "2026-12-28T15:24:00+00:00",
+   "creatures": [],
+   "kind": "unexplained",
+   "label": "Reported, unverified"
+  },
   {
    "title": "French Military Told Britain Some UFOs Were Not the Result of Human Technology, Declassified Files Show",
    "source": "International Business Times UK",
@@ -99,7 +108,8 @@
    "date": "2026-12-26T13:03:40+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Video: Scaring Is Caring for the Cast of PARANORMAL ACTIVITY",
@@ -1285,7 +1295,8 @@
    "date": "2026-12-21T23:42:26+00:00",
    "creatures": [],
    "kind": "unexplained",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "A holly, haunted Christmas on the Mississippi Gulf Coast - Charleston Sun-Sentinel",
