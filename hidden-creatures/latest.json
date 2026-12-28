@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:47:19.104776+00:00",
+ "updated": "2026-12-28T13:25:14.955295+00:00",
  "label": "Reported, unverified",
  "items": [
   {
@@ -19,7 +19,8 @@
    "date": "2026-12-27T17:30:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Fort William Henry’s announces Fort Fright haunted house experience",
@@ -90,6 +91,15 @@
    "kind": "ghost",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "This is definitely not your typical UFO sighting. A mysterious cube-shaped object was captured on camera seemingly floating above a mountainous landscape, displaying an unusual geometric structure with a bright, reflective sect...",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxNd2JUOS1CdEt0dUdmN1Z1T210bWJsTm82SEJoNndVREZlTTBOOHNRcmZPN0IyNEZ2SFRFeE5YbFpRb1hhSGxVQ2JjeHo3U00tT3ZIaEJkMmtNcURZTmY2Z09lRnNnTVc0ZXl1Rmx2b29oYnJkVUYwd2lyVlp3R3FsTjFyd0lIRE9fQllQaFhVdUhPV0Q4TXBZd180UWs0ZDRHN2pNa0dIZVBKMEFNekZUSGl1SGJSMWVqME1EN21Uc3VVUlBzUlZBYXU1aUcyd2JYLTE5TXU3cW9ScHlwSm9RS0RVbWtFWDBaam1sc1VYLXFVWnc2Y0pNYTg2RjY3WmRLdXpXa2ZobExQV0t0MjFBVXZsZi1DMGNzTUhGQWpvZXJ2NUVKek9EamhONmFCdXRYRHVsNS1oZ081dDVZR3Bjc1FTaG9jSTE1Umh4OS1WOWh1X0t4ZTdNUklBVG1UeFc2UHNhZHlqNEp5clNJZi1QRk1leTBVR0F1bUFFcFpFRDBQMXFhdUJmalJmMVF0bXNGelltSmRmMkM0LUlfYmc?oc=5",
+   "date": "2026-12-26T13:03:40+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
   },
   {
    "title": "Video: Scaring Is Caring for the Cast of PARANORMAL ACTIVITY",
@@ -656,7 +666,8 @@
    "date": "2026-12-23T19:51:00+00:00",
    "creatures": [],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "GTA 6 ghost girl location: How to find the ghost girl explained",
@@ -760,7 +771,8 @@
    "date": "2026-12-23T15:14:05+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Carriage House Reopens for Haunted Mansion Extended Queue at Magic Kingdom",
@@ -1265,6 +1277,15 @@
    "kind": "creature",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "Resident reports unexplained noise in living room, Shubuta MS",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGUtUHlSZVU1RTV0WW5qOC1PUjd0N1Qwbzk3b0VWVVEwamRvRDM2ckdQaU8xd2tKTlFOMEJUWGVKdXFQaEk0RFhmRUNNaGNFbEhPZVN1NjhCYzA4T0IyWlBfT3BYM3VaZjBPSVVDTWhsaThDb1phZ2dVS3VLU1RsWnZESjhhS24zZjl5a1czMEpYU1dkanZmNlNBcEJYS19UcE54enR2ckZTdjFwSTJQeWh4dVVRd2VTZHc?oc=5",
+   "date": "2026-12-21T23:42:26+00:00",
+   "creatures": [],
+   "kind": "unexplained",
+   "label": "Reported, unverified"
   },
   {
    "title": "A holly, haunted Christmas on the Mississippi Gulf Coast - Charleston Sun-Sentinel",
