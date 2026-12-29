@@ -1,7 +1,25 @@
 {
- "updated": "2026-12-29T13:18:34.161080+00:00",
+ "updated": "2026-12-29T19:12:58.057321+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "Next year you can send a letter with a cryptid stamp designed by this Austin artist",
+   "source": "KERA News Breakthroughs",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUtwYmJ6Z3F6VU5GLTBmWDRSRDkxLWZtNXRyeFZRS21oV3AzdHVVdXI3QzBwUXVOX25RT2RWcUlEVFRPSHdXUEZtTVRySWdrWXdqVDA3cVVhWkZJX0FFclFLN3hNd05xUkhPd2FNUVExYUdyVm9zbEtkakJYMGlzZHh2MGplT2hsR1h4b0RhOFZxMnFjU2F3LUo3aGd6TGlHaHZLdjVPVnZScm5ZdHJpejdGX2tkUms?oc=5",
+   "date": "2026-12-29T16:36:01+00:00",
+   "creatures": [],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Mysterious lights and fiery objects: Shetland's UFO sightings of 1992",
+   "source": "Shetland Times",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVgtVnRFMW1wRU5aOWdQY0NDMzFNMlk4OHAtUlJLbmR6MDU3ZnJXZTFZbk1rTXdFWlpYbWNLdVh4aURGOXJzQzFwMFlnUEphMjlIZWtJQmwyQXZRRzlqZlBpemVNRTFTNDhOTnJad1I4MWlQcng2UFo3ZnN0LVkyNjY1MTFsSkNrQll4YWNzMTRFblktRnpUb2JvOUJLT1o4R2xUNXRB?oc=5",
+   "date": "2026-12-29T15:27:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
   {
    "title": "BBC show investigates 'haunted' Redditch hotel with chilling past",
    "source": "redditchadvertiser.co.uk",
@@ -9,7 +27,8 @@
    "date": "2026-12-29T12:13:14+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Will 2027 be year we find Loch Ness Monster? Sightings hit record high",
@@ -23,7 +42,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "French Air Force UFO Report Called ‘Secret’ Was a 1976 Magazine Article",
@@ -652,7 +672,8 @@
    "date": "2026-12-24T02:42:28+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "How to Solve the Grayson Ghost Cat and Missing Pets Mystery in GTA 6",
@@ -1018,6 +1039,15 @@
    "kind": "ghost",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "HAUNTED SCARY [HORROR] 4022-9290-1172 — Fortnite Map Code & Live Player Count",
+   "source": "Fortnite Tracker",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xaE5FdGNUMmkzcEY1Z3RDTTBPY1dSTUhmY3B3c3hDNWwtNU1WS3RQMUM0ZjB2RldjMmVwb1dYa2xBUGI2dTRlYk0xSDl2Zm9QaGhTcGgxeV80dS16RWUyRzdBbzMyd3FET282cDctR2RhTkZzZHc?oc=5",
+   "date": "2026-12-23T08:00:00+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
   },
   {
    "title": "Haunted Mansion’s carriage house is getting a blue and yellow look",
@@ -3299,41 +3329,6 @@
    "creatures": [],
    "kind": "ufo",
    "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "Roscommon UFO mystery to feature in new RTÉ documentary",
-   "source": "Roscommon People",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2lNSm1Ub0JtZGhWbFFrQVFOeXk2cEptRk5USzNJczR3RGNILTZQa2N2Wkg1ODNHWVMzb1pyeEJQOS1yT3ViYzZoZzVocl9aUUdpSmJYY1ZZMm1YdnppNFZQRGV4WWJLR09BdWZCdE9vTExMN1I0OTZZaV9vTlhaTTJFMEJxS1c1blBJ?oc=5",
-   "date": "2026-12-15T11:39:44+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "New Springfield, Missouri UFO Report Looked Like Stealth Bomber",
-   "source": "NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWVMV2dpZDBQRVRPUXhlMjlKenNEYUhLR3VjVkpldzF2NVV5MUxmVXRFbllobmR1eGE4eWxiR0dCM3hkbl9EYzBsOWM4MnU3M25tMTVucklMcXVBdmw1T1NDZHZvd3JjLTZkT3lSYkJoSHQ2WTNBU3NhYVMwN1pqU2RCN0NNcHc0SlozUjlVa1VxR1RCQVdUSGpLT2paMkhHQm9ZbEJ3TUZRb0FubV92ZWdJTzZJaU52aC0td0Z5WDdqY3Awd0Zz?oc=5",
-   "date": "2026-12-15T10:49:16+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "China’s Wutong Mountain Sees 'Red-Clad Female Ghost' Sighting; Police Rush Up to Catch Man Pretending as Ghost",
-   "source": "联合日报",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0WlM0WDUwdFQ3Z3liRTZxNjhoOUhySWt0LUJhVERGUE9pWVZIQnpnb2lQQ0ZRb242WVdTRUNyZ08zaXFSZXRHS2hpdS02UDdmYWY2M1VPZHVzRGdDVFRzYXg0UERJTG1mTDhncTlhQQ?oc=5",
-   "date": "2026-12-15T09:03:41+00:00",
-   "creatures": [
-    {
-     "slug": "ghost",
-     "name": "Ghost"
-    }
-   ],
-   "label": "Reported, unverified",
-   "kind": "creature",
    "geoTried": true
   }
  ]
