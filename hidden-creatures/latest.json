@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-29T07:38:49.115785+00:00",
+ "updated": "2026-12-29T13:18:34.161080+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "BBC show investigates 'haunted' Redditch hotel with chilling past",
+   "source": "redditchadvertiser.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajVMSDA5TUhUVVZ1cW9hTlJiT192eFotQVZuV2FId184aENZajF0a0MwRUxzY0RlTTBfalVmQ0pTamY1MUlxQTJWNlpva0drX1Z2OGpfR2ZEQjRKU054OFV1Wkh2NlpIYUtlVjdJZmxCVnpNeDJhV1RDME1RZU1iNkxlYmE0MzNKZkZyUWZwUG5qZGNubHdBZVphRC10Y3JGb09XTm9Sd1FORFF1Mk90bw?oc=5",
+   "date": "2026-12-29T12:13:14+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Will 2027 be year we find Loch Ness Monster? Sightings hit record high",
+   "source": "Daily Mail",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzA4Ni04SWhHQ3FRaTczeHZ3UWtqSjk5ZHVobG13dFFnZHhCc2hJTjZ6VFJuWUdFSXdwd2YtdUhVNHQ4VUhxTTBmekNhVTZBSDZXamppdEtqVHYydVhlUzZxelNKb21ZaDN2M081ZDk5c1hscjdBZGVRVGNYbERLNkZQeWViQjQ4Rzl6UXJSQ2FaeHpXREpVUXhLbzhkOUpz?oc=5",
+   "date": "2026-12-29T11:05:02+00:00",
+   "creatures": [
+    {
+     "slug": "loch-ness-monster",
+     "name": "Loch Ness Monster"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
   {
    "title": "French Air Force UFO Report Called ‘Secret’ Was a 1976 Magazine Article",
    "source": "Curiosmos",
@@ -623,6 +646,15 @@
    "geoTried": true
   },
   {
+   "title": "‘Anything but Ghosts’ trailer turns a fame-seeking ghost hunt into a nightmare ahead of its release",
+   "source": "MEAWW",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPaExzQVlLZm5HdE9FSFlwUzBzal9zOHQ1MjVra2pBZHF0YkJQLUR3Q3cyZjh2cnJLZE96cVlnNzNFMTRlQ0JKdTh2YkxNME5hbUVPREdFcHdMNGt2UVRmd0JsUW5qaVJWWENKckxVeHhnVmZQdEtvSkN6UWlaeFlpUGlHUzZLbEwzdWFQVTFVdXhCdGtqdVhUVnE4dWdiNnFQcEY1eHRQTFlaak5pOW5JbWR4UlVmVWJMU3VUQTdGT0FXYzZEV3lham96RnMyMUlKTDFmS2kwUm1QSEJQUEtXOTB0cWN5LWhMUUoyUVQzTEE3NnhOOUpLWFZSTkhNel9tNFdidDJ0WXhXQTRzWWh3a1JsQ1E5NTB1eDJZY3pIVU45a3oz?oc=5",
+   "date": "2026-12-24T02:42:28+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "How to Solve the Grayson Ghost Cat and Missing Pets Mystery in GTA 6",
    "source": "VULKK",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnJ4WUFjNTM1d25LdFZiczJsTWVMX0FmaWZWYVNXc1NfN243TTdCRWtPVUVnbTFZb0R3aFl6MGkzcVJkSk5vYWJ5N3YycGwxN01DNVhHNUJQdzJiX1pncjduOUFzM21XSm1SVE5RaUJPWmRWYUlfaUg4UnFOeXY0b2xWQTgzR05VRV80TjFTdXl6aXJkYkFIX2xkVGFmczQ?oc=5",
@@ -834,7 +866,8 @@
    "date": "2026-12-23T17:00:25+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Deadline Hollywood. . The trailer for ‘Anything But Ghosts’, Curry Barker’s next film after ‘Obsession,’ has dropped ahead of its May 7 launch in theaters. See more details at the link in bio.",
@@ -3302,44 +3335,6 @@
    "label": "Reported, unverified",
    "kind": "creature",
    "geoTried": true
-  },
-  {
-   "title": "How a Roscommon town became one of Europe's UFO hotspots",
-   "source": "RTE.ie",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVVBURkZyNzZTakI2MFZSTS1mXzZZNWlyRkVzMWQyUkZUeUZ5dC0yc3hoRnowUWdBM25lY2VtdGZCYjVDQUM3MngwOUF0eFJnNnFhSTU2eXhFb0R5dlpVTXpJUExBTm9WMHJaYmd0aHQxd01IV2xUZVdBX3QtTG9uTXFtd1MxV2R2R3djb0U0MmxTMUJQTzJJSTZFY21HVGpiVHc0azd3?oc=5",
-   "date": "2026-12-15T08:00:00+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "Cryptozoology course at home in heart of bigfoot country - Tillamook Headlight-Herald",
-   "source": "Tillamook Headlight-Herald",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRDJuX0llWlNrbF84dW93blNDU2RIZnVYZXhhLTF2STRjckVXZ1hIU05EazVxSXlUY09oX3QzVnExT3pIRTA5LVNiSFNxWG1MSnZTVG1KQThFaV85RV9VQ0dwRnRwLS1YUWdoZHFhdnpMNG1pZUIwaktIV0phbHEwZFdPNDJNZ2xoRUliLWotd3VjbHZGYnN1dmVDUGhhQ25zVzNrRGJmWUFvYnhQeTRzQW5FOXZoOHJIV1o4VWdNUG9zWU5tNC1NRnpYOTZMT3J3U21NTGs2ZEZ1SmdCWlQyOTJaajJXWFdmQnFXMGlB?oc=5",
-   "date": "2026-12-15T06:07:42+00:00",
-   "creatures": [
-    {
-     "slug": "bigfoot-sasquatch",
-     "name": "Bigfoot (Sasquatch)"
-    }
-   ],
-   "label": "Reported, unverified",
-   "kind": "creature",
-   "geoTried": true
-  },
-  {
-   "title": "Can someone explain this UFO sighting in Sussex #ufosighting #aliensighting #alien",
-   "source": "NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanQ0OWw4OFJ5TFAtMGtOMk53MG9ram9xaUlkSGZqNVF2THk3Yy1UejUzSWhjSmxKR2l1YXhuSzNVS1NhUUFlZVU3LWkxRWZVemVnRkgxVEtxUzRWd1ZRd1FlbUppUUNpSHdRalNtaWdCanYtTTdUTjlqMHlvMVdHVzd5WEVyMjRQYmpfcWJUNVV4a1llcVZDN1JqczFxbGRrMmhjUUhoZ3VOSUdkeVplNi1IUEx0WXJMMy02aDFrTTRSOUE2ZjRnenlMSVBjWG9kVmVXU3RJUQ?oc=5",
-   "date": "2026-12-15T05:02:24+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true,
-   "place": "Town of Sussex, Canada",
-   "lat": 45.72,
-   "lon": -65.51
   }
  ]
 }
