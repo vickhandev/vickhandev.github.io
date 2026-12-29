@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:05:56.649836+00:00",
+ "updated": "2026-12-29T07:38:49.115785+00:00",
  "label": "Reported, unverified",
  "items": [
   {
@@ -9,7 +9,8 @@
    "date": "2026-12-28T20:00:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "A Mysterious Boom Rattled an Alabama Town With No Confirmed Cause",
@@ -28,7 +29,8 @@
    "date": "2026-12-28T13:22:57+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "French Military Told Britain Some UFOs Were Not the Result of Human Technology, Declassified Files Show",
@@ -57,7 +59,8 @@
    "date": "2026-12-27T16:59:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "‘Unknown physical phenomena’: The chilling warning buried in Britain’s newly opened UFO files",
@@ -66,7 +69,8 @@
    "date": "2026-12-27T12:43:08+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "UFOs ‘real and beyond human technology’, French defence officials told UK in secret documents",
@@ -75,7 +79,8 @@
    "date": "2026-12-27T11:48:52+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Fort William Henry’s announces Fort Fright haunted house experience",
@@ -134,7 +139,8 @@
    "date": "2026-12-27T03:01:29+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Indonesia’s ‘Ghosts’ Take A Pickup Truck Ride, Giving Traditional Folklore A Funny Twist",
@@ -153,7 +159,8 @@
    "date": "2026-12-26T21:30:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "In 2005, Discovery Channel featured a Connecticut family's alleged encounters with ghosts inside their Sey",
@@ -235,7 +242,8 @@
    "date": "2026-12-26T03:49:28+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Searching for the truth about UFO sightings",
@@ -314,7 +322,8 @@
    "date": "2026-12-25T18:08:58+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Remain: M. Night Shyamalan's Ghost Romance Hits Feb. 2027",
@@ -380,6 +389,18 @@
    "kind": "ghost",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "5 Haunted Hotels in San Diego to Stay In Now for Those Who Dare",
+   "source": "La Jolla Mom",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyZmZCa3ZxLV9VLWl4WnBBQVIyWUNSeTl4R1ZPUmw0NG5hd2ZhRWtJR0V4NUUzSEJ5VmM3RGRvSmxIZjBnVkwtcHE1VkxkbEdwX0VuSU9QN2xOeUxXQ1N1VQ?oc=5",
+   "date": "2026-12-25T08:00:00+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified",
+   "place": "San Diego, United States",
+   "lat": 32.72,
+   "lon": -117.16
   },
   {
    "title": "UFO Sighting? Canadian Police Investigate Reports Of Mysterious Flying Object",
@@ -805,6 +826,15 @@
    "kind": "ghost",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "Black triangles spotted racing over secret US military bases at 1,800 mph, UFO files reveal",
+   "source": "TRT World",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXaFZMUE9QU2JXOTQxalpzYlQ3cVJxcmVfdlo4VlUtaXlfMmhpUUhuZzNvSGRFRXlGUW5KTHphTXJZT3RINnUxZWFueTlvVWV3VGtkLU5IZWg?oc=5",
+   "date": "2026-12-23T17:00:25+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
   },
   {
    "title": "Deadline Hollywood. . The trailer for ‘Anything But Ghosts’, Curry Barker’s next film after ‘Obsession,’ has dropped ahead of its May 7 launch in theaters. See more details at the link in bio.",
@@ -3310,31 +3340,6 @@
    "place": "Town of Sussex, Canada",
    "lat": 45.72,
    "lon": -65.51
-  },
-  {
-   "title": "Bigfoot ‘sighting’ in Connecticut sparks debate as group of hikers describe ‘dark figure & loud knocks in woods’",
-   "source": "The Sun",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mSEJmSWZFUm03ckVjWC1fZnZ5a0kyV184WUFhb1dMUXZfM3FXWEJZR21YYnA5aXRNLVRNT2hRLUZZVGRROGhGN0IzSDlqUi15ZFpSbW5SYXkzUU5xbFpBdkhEZTVOTmJPbEszTHMtM3pfSjJHWlpFSzZ0c3lmMG8?oc=5",
-   "date": "2026-12-15T00:21:58+00:00",
-   "creatures": [
-    {
-     "slug": "bigfoot-sasquatch",
-     "name": "Bigfoot (Sasquatch)"
-    }
-   ],
-   "label": "Reported, unverified",
-   "kind": "creature",
-   "geoTried": true
-  },
-  {
-   "title": "15 glowing UFOs spotted near Mexico's Toluca Airport - ua-stena.info",
-   "source": "ua-stena.info",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WeXcycUkzQl8tbDBYMzBSWGVwLWpJaVFVMVhESkFVbVZxS0VVMm5wVUJzblFhNWE2SEcwSWV5YkZwU0syRXhmUEhjQWRBTlgtblBzSGlsTnZFbmhSb3hydXUxR3pWR3owbEFaOWZrM1lNdFFxdmg2RHp1dzNhQXc?oc=5",
-   "date": "2026-12-14T23:01:22+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
   }
  ]
 }

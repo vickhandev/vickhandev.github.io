@@ -52,6 +52,11 @@
 "pachaug state forest": null,
 "released atc audio": null,
 "roscommon": null,
+"san diego": {
+"lat": 32.72,
+"lon": -117.16,
+"place": "San Diego, United States"
+},
 "sasquatch factor": null,
 "sasquatch factor|gb": null,
 "strange patterns": null,
