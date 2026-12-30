@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-30T01:21:44.348220+00:00",
+ "updated": "2026-12-30T07:28:20.283456+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "Ghost hunters to spend night in Colchester landmark with a haunted past",
+   "source": "Colchester Gazette",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSl9EdmFLTFpYdENGaHNKWXhmSWRISy1qVVBpS2pQMVhFeEdIN3M0djlkajJURXU3ekRPX3FSVVRpYXdOLWhsSG9oY29HbmNvbUJ0V2I3NTRpaEY3RmxER3lTbGxlaHVKeURBTnlyUm5PTWVkbEptYm9xVWhrdFREUTcwWGhjVGUxZjNzd2RmOFlBSDQ3OFRWYmxQMnBhNmM?oc=5",
+   "date": "2026-12-30T05:00:00+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified",
+   "place": "Colchester, United Kingdom",
+   "lat": 51.89,
+   "lon": 0.9
+  },
+  {
+   "title": "Mount Shasta: Mysterious lights, lost cities and volcano science",
+   "source": "Daily Observer",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1tVUt4cUxEcnlkeVktcFFLOHF5S2NZYXF3LUpwOWFCSlhCdzFOeWlUMG1OMHVGbTA0UkppVUtXbEVMb2t2YWVOVmpn?oc=5",
+   "date": "2026-12-30T02:50:52+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Five Silent White UFO Orbs Spotted Above a Hotel in Seoul - ua-stena.info",
+   "source": "ua-stena.info",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTFJpR3VkT1JPU0ZESV9iWmVaaXhReUNpRG0zWnU0Rm5fWlh1Snc0VUVKMVZJTUhhMXlwNEhUeTBobDZ6Sy1QSEY3dlZtbmY5RFg5b21ocXFIZHZ2WFJ6Ul9GN2FpRDRoV055QXEweWNwRGdBV1NTckhFa2hDTl9CeGM0NTBxSU0?oc=5",
+   "date": "2026-12-30T02:01:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
   {
    "title": "This House Is Totally Haunted - Jennie Kermode - 20692",
    "source": "IMDb",
@@ -9,7 +39,8 @@
    "date": "2026-12-29T21:15:01+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Supernatural Strategy Game ‘Ghost Keeper’ Launches on Xbox",
@@ -18,7 +49,8 @@
    "date": "2026-12-29T20:50:29+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Next year you can send a letter with a cryptid stamp designed by this Austin artist",
@@ -66,6 +98,15 @@
    "geoTried": true
   },
   {
+   "title": "The Monkey No Camera Ever Caught: The Ghost Of Goaso",
+   "source": "Modern Ghana",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWjkwaUJmOWpJaUJla2R4SGlhNWlXWFY1R1hEbVM3WnE5MC1fN1pQcHlEQzh1azlvLW94QmdaQlItd1NLV2MxUy1Hdl9XVV9mTHEwNWNONDVpRVViTlRYYmllb0JrRm4xUlhPWE1xS2VNQ2VKVlVqY09SYXVfM2RpUFJLSmVXREJ4R2tuTTBHSll0RnlJMFHSAZQBQVVfeXFMTnNsSTlYcDBWUjFwQTQ3WEJfYWZfQlZFeVlUMHFYNlI5OFJ1VDZOSm9fZkhNVzRvcEh1blpKNnY0NDg3RzRYak1UaE5wZ2p2Sy1QR2g3MkFreGUwYkNkeTJmaGFiMnVETWpWZm1US2kxYVVwU1B4cUxRSlc4d3RYbV8waDhQZ1pCd3dHV09YWmpQUUQzMw?oc=5",
+   "date": "2026-12-29T09:42:00+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "French Air Force UFO Report Called ‘Secret’ Was a 1976 Magazine Article",
    "source": "Curiosmos",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGa1RwS1N0MmF0d09vdF9BSlh5Qll1MUhGZ0FyX3FXbGh1cE03SFlVcUlMUW9xTUs2ejNRbEJOeldsdEI2cWdQNDlMYXBhZXQ2UE5LMzRFYlBVejYzN3ZMLVVDb2FpNFZ5OFJjbFcyWWZCUERsR0lvM3pQTVY?oc=5",
@@ -94,6 +135,15 @@
    "kind": "ufo",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "A terrified woman experiences paranormal activity inside a haunted wooden cabin. An invisible entity turns her night into a supernatural nightmare. Cinematic AI horror featuring ghost attacks, mysterious forces and unexplained ...",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOQnNNYmdMNWdJT3M0UzBJNzZIUkJaMHdaVWFyaVN2dVEwT1JDSTNnU2ZnNlgxaWZ0bExTd1dMakY3M3kzcGNFbk5HVmxLanZ4LV9rWUp6WUd2bDlUQ0dGR2VvRUUybVhLdnJDb2xhUEdBZzdTUVhtZGVsdjg0MHBsZHptQ1dWcnlGNGNlN2VYTDktTFExaW01WjlPSWYxRWFMeVB2c2I2cjNoNDdrOWRacXFjRzZNYUNVR2xhUWd2Vk1FOUhxZnZoczFRczJTU3l4WGFoZzJRY2pzODlLUnNaY3BRWnVCSkRPX2l0ZlpxX2RZYUtJcFpGM3VjbkZvWGk5ZEN6bnFyMzVMOWxQaXFzdWJyRDdIUklkQi1lVWlaTXl1SkxHNVNYNmhYOEtxNkdvaWZPQ25fRDRVVW5zcEp4LVduSzBrV0c0MXR2OGF2OUE3NlBtNmRTdllhaENhN1N4WVREUGc2OTVhWXhUTV9jNGhVdjNZMXBDNEJmaHBsZXEwMXppS1k2dmdTbWdHc2d6VFMtM2txcUtfbzQ?oc=5",
+   "date": "2026-12-28T09:01:22+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
   },
   {
    "title": "French Military Told Britain Some UFOs Were Not the Result of Human Technology, Declassified Files Show",
@@ -234,6 +284,15 @@
    "kind": "ghost",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "The Ghost Hunting Footage Revealed Something Elizabeth Never Noticed… 😨👻 #paranormalactivity #scary #Mystery #horror #horrortok",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYzUzUUhDQ3FBLXVEMnhBVS1SNEtpNkwyR21ISHBfUVdmaTh5ZjdrRmROVTk1cHBYemRZdU5xZVBzcnVyUkg1cFJuM0lnaVpIcEVhUS1QX2FYUEhxVUE4UWl0RjZKS09keVZmdG5NdUE0SHljMnhrZW1nOG4zeEpRc2Q2ckRVYWozVHZOZ1RENmF4dGpudEdZampJZmVQTmE5LTViaU5iRTMtUjl4QU15U3pOdDdieGpBemFXNVU1ak5OS014UEZHMUc2ZVhoSXpwV1JaSFVCdU5CS05zUWFhRmFBNzJMWmJvM1E0X0t0blBFZkFFYjltTms1S3ZQeVlqMWxhRTdOUWFET0N2R2c?oc=5",
+   "date": "2026-12-26T17:05:17+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
   },
   {
    "title": "This is definitely not your typical UFO sighting. A mysterious cube-shaped object was captured on camera seemingly floating above a mountainous landscape, displaying an unusual geometric structure with a bright, reflective sect...",
@@ -452,6 +511,15 @@
    "kind": "ghost",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "creatorsearchinsights #🚨👽 AMAZING REAL UFO FOOTAGE? MYSTERIOUS CRAFT HOVERS SILENTLY ABOVE A REMOTE ROCKY MOUNTAIN! An astonishing sighting captures what appears to be an unidentified flying object (UFO) suspended silently abo",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNTmxXMWdVbFlPbk1YcVNTSjdDZUs5YllqSTRKLTA1Z0lKRjIzNkdYRHBTSWtBeHBvSnc1ZFlnNFRna1hKTnp0d2hxcnAwUTRjZ3poYXYzNDhIVXlMNWRuSWxRVzA5Q1BnYUVGMDJzZlJaNGs2clRXaUhyREhHcHg5SFdKUkwwTTFSaGlpRGR4ekJEbGV1ZmtHdElOMmVaYVZWcE1ZeV9vNTlCRXBQU0dzWmdRX2I2RUZURF9hS1hiT1RTaDl1UUdRYXJlazhOUHpnLTEzNHl6MW1ZenVfVGstQzBUZVY4R0kwMlpVTXJ1TVE5UUstdV9DNFJLMF9MLWZhc1FMNnJEakxQZDJwMFgzTXNGN2ZPU0xTZXdhQVRacXdmbFU2dFdEYVZOUkVDSmh4Z2VNNDcxMkJKOVBUYUgwcVE2ck1ZS0ZsRGhTQ1VRVFBwOWFHQ0lQUUY3N0V1eEFEYWpnYmFaSjFDQXRqbDYwSUNVNlgwczNjbHlNWGh0MFlzcjZZLVdEMXlPNnlzbUY5SHpj?oc=5",
+   "date": "2026-12-25T08:50:12+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
   },
   {
    "title": "5 Haunted Hotels in San Diego to Stay In Now for Those Who Dare",
@@ -702,7 +770,8 @@
    "date": "2026-12-24T02:05:45+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "How to Solve the Grayson Ghost Cat and Missing Pets Mystery in GTA 6",
@@ -3254,81 +3323,6 @@
    ],
    "label": "Reported, unverified",
    "kind": "creature",
-   "geoTried": true
-  },
-  {
-   "title": "‘UFOs Undisclosed’ Takes Aim at the Government’s UFO Secrets",
-   "source": "AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdjVvSkhaYVFsdUNzS2JpQVJTR3QteWtPR2JZNjAyRy1QSGR5bjlHN0JTTVJmRExpVFJZSTRVZnVrWVcxV0RON1NuNnI0N0VPOWFnWjNzWlJmeko4VWxpN05TTzRDN1hlN3JSZ2N0ZUx0RzBxRWdTeHBqMjdJczkzcDR4azFQMGV5?oc=5",
-   "date": "2026-12-15T19:51:42+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "A couple purchases an abandoned Gothic mansion, but then discovers its haunted history after experiencing strange encounters",
-   "source": "Operation Sports",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZzJpVzJWd2tJbzREWEkwU0NqUmJ3UzVfZ0JncTIxY09ZTlVyTTFEaXMySjRXWFFxMkxyei1nR19SYVM3UWY2TXpyTmZQajBXWEcySUxtU2VJV1RwaHBvTnNGQkFJalYzLXFxb01lNG5GUEdYQjVTakhPYl9uWE5ZQnJyY0FLdGZDbDdxV3U1bUx3NHFHZVZjVk5LV3FZTkhpTDBoVlRVTWFkdDlVekdXemtvSTZrZDFrS0x0UXJtRzlNaVBVVGdsRHFvX1NkemR3QWlsMHdtN2VpTUItMzhXWUlkRDZCa3RvZDkyXw?oc=5",
-   "date": "2026-12-15T19:45:00+00:00",
-   "creatures": [],
-   "kind": "ghost",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "New UFO TV Show Will Examine Government Secrecy Surrounding Alien Sightings & Visitations",
-   "source": "ComingSoon.net",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWU14SWFWVGZTZ3VaY2k2bzJQMS00eEw0VDczblFEZHVrc3hrTE82TE4xS2pMeHA5UTNKT2ZVRmtUbjY2bUNxaGtmOUpYak9KUm1rc1ZuaUhOVDlrbGk2RkZ6WG9EWm1lWVFZa2FTN2ZKN2YtV2hLWkYzRkZtenI1Si02TFlQcktobXIyYkZoR3FHQUdLa2FnY3drUXV1NHVKazRrYnpPLUM5UGpvM3pzT0FFSdIBuAFBVV95cUxNdjFSZTRJcnlQUlJIck0xdTVRMDdTVkVoa3loc1M5Tl9TTDdPYUpsVTBGZ21uV0lpQ2ZncUgxZEZua01GRHF3MkYyaUlIR3NFT1ZGeUNPQ05rNnd1T2xHal9pRHQwOFU3b0YwZnktX0tCZnZBN3p1RlNjQThUSXZzX3luQ2NMdHFrSVFxbW5wWDNKdXV5c2pKNnV1NmNNTFp4WjdWN0Fid1NBQjVJZHJpYzJaY0ZucUV4?oc=5",
-   "date": "2026-12-15T19:03:54+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "Newly released 2006 UFO email to White House official contains jaw-dropping ‘alien body’ claim",
-   "source": "New York Post",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFJBUUlWLXkzWXRubUdvdHVVQXY5WHlyOUo5Q195dm5FaWpFemllRUVCZlVrc1B2Z0FrT1lDc0pnVHJMR0lXY0E4TmJvRmJYYWFOVzFOOWpSdWRSTnl3V0ozOGZkYTJQRUJral9HSHJUREFPQlhNbjZFWGxJTUR0algxVVJRMXNvTVM1eTNsZWh0SWlBZmlMM3dnbHF1anFBRmhySGZjbkk2YTAtYkVPZ19PSU82Sjk2?oc=5",
-   "date": "2026-12-15T17:00:00+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "Alan Bradley’s UFO documentary The Lights Above the Lake comes to RTÉ One",
-   "source": "Scannain",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1ZzJxSXUzUFlvTFUyRFJrR011dUo5bklVTGtnR0hBZXg2ZVFfRGJ2bVpLZjdpX2I3OU4wYWVtaVB4ZGpWYWdOSDNxUV8xS21yUGEtZnJwTUVZWlNvVW92eFd4Xzh5QjJLUmlCVA?oc=5",
-   "date": "2026-12-15T16:44:05+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "Explore the Myths and Legends of the PNW in SASQUATCH FACTOR: WILD COUNTRY on VOD December 24th",
-   "source": "Horror Society",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSlZZanFUd0w5TW00bDJkc0NIMnNDZVhNcXRhM0R4X21JRWt1SDN4UE05Z2pIVEhibnhsWGhJbVhnam1VUXk3MjA0RVZZbFNmTjh1VU4zekpVQ0pkb0c4eDYtMDJqOHRNS0JFNGdUQXRhUms0MlRTdlJxVkozS3BSOEdQYlI2eVhtY1pfR193V0dGT3FnLWhvY0tLa2t3QnMtSlRhcXF3QkhzVy1vQ0NoLVN6QnJqNnR1bXhYSDdUSG0tT0FWVUJJQWxmbHlkWmtibkNQUQ?oc=5",
-   "date": "2026-12-15T14:00:58+00:00",
-   "creatures": [
-    {
-     "slug": "bigfoot-sasquatch",
-     "name": "Bigfoot (Sasquatch)"
-    }
-   ],
-   "label": "Reported, unverified",
-   "kind": "creature",
-   "geoTried": true
-  },
-  {
-   "title": "Cavan director to release new documentary on UFOs",
-   "source": "Northern Sound",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN05EdmRSb1ZIMDFtYkdGUjRiMkRBRzNrTHhHaTZFZXYxUGxzLUQzTG9ETm1HS3ZYdVo2SjE4RE5tVkg5bHNEZUpCMDJnVFV3dzZSVVVBblRIdl9vS1FrY05naldwNDR2Zk1ySWE2LWxmNE1rLUdKWFhlZnhKdmY5OG5LTDVQSkp1VVg3VVdhSlVXNktC?oc=5",
-   "date": "2026-12-15T13:38:43+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
    "geoTried": true
   }
  ]

@@ -13,6 +13,11 @@
 "lon": -81.66,
 "place": "Burke County, United States"
 },
+"colchester|gb": {
+"lat": 51.89,
+"lon": 0.9,
+"place": "Colchester, United Kingdom"
+},
 "connecticut": null,
 "county roscommon": {
 "lat": 53.7,
@@ -59,6 +64,7 @@
 },
 "sasquatch factor": null,
 "sasquatch factor|gb": null,
+"seoul": null,
 "strange patterns": null,
 "sussex": {
 "lat": 45.72,
