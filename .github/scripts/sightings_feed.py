@@ -26,14 +26,14 @@ MAX_ITEMS = 300
 # commercial use and republishing with a citation and link, which the app shows under Latest Reports.
 # Broad terms catch most stories; the matcher below decides which creature each story is about.
 SEARCHES = [
-    'cryptid OR cryptozoology OR "bigfoot sighting" OR sasquatch OR "loch ness monster"',
-    'chupacabra OR mothman OR yeti OR "dogman sighting" OR "lake monster"',
-    '"sea serpent" OR "thylacine sighting" OR "big cat sighting" OR "jersey devil" OR wendigo',
-    '"folklore creature" OR "mythical creature" OR "monster sighting" OR "mysterious creature"',
-    '"UFO sighting" OR "UAP sighting" OR "strange lights in the sky" OR "mysterious lights"',
-    '"ghost sighting" OR "haunted house" OR "paranormal activity" OR "unexplained noise"',
+    'cryptid OR cryptozoology OR "bigfoot sighting" OR sasquatch OR "loch ness monster" OR chupacabra OR mothman OR yeti '
+    'OR "dogman sighting" OR "lake monster" OR "sea serpent" OR "thylacine sighting" OR "big cat sighting" OR "jersey devil" '
+    'OR wendigo OR "mythical creature" OR "monster sighting" OR "mysterious creature"',
+    '"UFO sighting" OR "UAP sighting" OR "mysterious lights" OR "strange lights" OR "ghost sighting" OR "haunted house" '
+    'OR "paranormal activity" OR "unexplained noise"',
 ]
 GDELT = "https://api.gdeltproject.org/api/v2/doc/doc"
+START = time.time()
 FEEDS = [(q, "GDELT") for q in SEARCHES]
 # Sources the app no longer uses (terms that don't allow commercial use, or fan sites). Old items from them are dropped.
 DROPPED_HOSTS = re.compile(r"news\.google\.com|reddit\.com|phantomsandmonsters\.com", re.I)
@@ -206,9 +206,12 @@ def fetch(query):
     """One GDELT article-list search over the last week, as JSON. GDELT asks for one request every 5 seconds."""
     params = {"query": f"({query}) sourcelang:english", "mode": "artlist", "format": "json",
               "maxrecords": "100", "timespan": "1week", "sort": "datedesc"}
-    for attempt in range(3):
+    # GDELT's shared limit often answers 429 to cloud runners, so wait and try again for a while.
+    for attempt in range(6):
+        if time.time() - START > 12 * 60:
+            break
         try:
-            time.sleep(5)
+            time.sleep(6)
             r = requests.get(GDELT, params=params, headers={"User-Agent": UA}, timeout=60)
             if r.status_code == 200 and r.content.lstrip()[:1] == b"{":
                 return r.content
@@ -217,7 +220,7 @@ def fetch(query):
                 return None
         except requests.RequestException as e:
             print(f"GDELT request failed: {e}", file=sys.stderr)
-        time.sleep(10 * (attempt + 1))
+        time.sleep(20 + 10 * attempt)
     return None
 
 
