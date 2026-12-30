@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-30T13:15:41.590981+00:00",
+ "updated": "2026-12-30T19:10:05.920739+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "UFO sightings reported across Pennsylvania in 2026",
+   "source": "Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONG52OUR3YldxZlZfblh2T3hwaFBRTDdfaW1KTWtqWEdIeHAxWDllMnRyajBDNnJicXQwZGdhckx3cmlMZElISTk0TGlKdjlrZkE4UGNfQ3BESjRWRXVXaXBCVGtaYmJLUi1YWXpsVXRScGdFbUR0WHRueXBOMF82eFNDeS1VYVFjczdDM21hM04yZHYwMnprQmtybTg1SG52YnBr?oc=5",
+   "date": "2026-12-30T17:33:52+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "A Champ Stamp: Postal Service Honoring Lake Champlain Cryptid",
+   "source": "New York Almanack",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kb2t5THhmUEFkanA3N0dWVFJGUk1IaS1RQlRrWDBrUWppQndpTGxZTlVmb2JhWUE3bHBRT2xNNzZpN2IyZzVFSWw3eEFJQ2FQeHEyTTUtc2JBbDNHd2Z5Rm9qdE5JYTlDd3paZ2hmTnBuV3loWFIwVTFrUkw?oc=5",
+   "date": "2026-12-30T17:00:39+00:00",
+   "creatures": [
+    {
+     "slug": "champ",
+     "name": "Champ"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
   {
    "title": "\"Strange invisible force\": UAP hotspot's helicopter experiment uncovers shocking anomalies",
    "source": "Soap Central",
@@ -9,7 +32,8 @@
    "date": "2026-12-30T12:36:26+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "From the archive: the UFO sightings reported over Shepton Mallet and Glastonbury",
@@ -30,7 +54,8 @@
    "date": "2026-12-30T11:27:49+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Loch Ness Monster sightings are at a record high",
@@ -44,7 +69,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Trump’s Escape from Persian Gulf to the Caribbean: Gambler Haunted by Impeachment",
@@ -53,6 +79,16 @@
    "date": "2026-12-30T09:17:59+00:00",
    "creatures": [],
    "kind": "ghost",
+   "label": "Reported, unverified",
+   "geoTried": true
+  },
+  {
+   "title": "Video: UFO caught on video during Vancouver Canadians baseball game",
+   "source": "Vancouver Sun",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWnAwWjExb2ozenpaTUlmOVIxLThXR0VwV2FTSjBPNWVlQk9KQ0tuSW5fWXNZUWxGWHUzeVVqTDNDa1hBeG5lTERrYzBKLW96eGUzdW1vajF1X29nRF9PQTl3Zy1iem8zSzFHYlZvQlM4eWl5aHJnSTNMVjJRVFVLbkZtd05nckNiU2lzNlZrZmtCS1JSQTZTQ2JaazJWdw?oc=5",
+   "date": "2026-12-30T06:30:58+00:00",
+   "creatures": [],
+   "kind": "ufo",
    "label": "Reported, unverified"
   },
   {
@@ -88,6 +124,15 @@
    "geoTried": true
   },
   {
+   "title": "Paranormal & Demonic Appearances",
+   "source": "IMDb",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkODd5S05xZ3BjSE1wb29SUWI2TWxtV0xqUXl6ajN2cGJ0a3hUa2oyTTJtM2IwcEFvOEtNQ1c5VjZnNUtqUV9OZk1LUjVMRGFlbVQzVE9pY2xWeHRIeUVXWDVNU2xEbzJjSnpWU3hZSXNNSzdQ?oc=5",
+   "date": "2026-12-29T22:48:13+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
    "title": "This House Is Totally Haunted - Jennie Kermode - 20692",
    "source": "IMDb",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TUFNKT0ZsN1E0Skp5RnAzeEJVWTBVa0R5QXR6RzhJQk11ZFZzQ0thNGNOVGg2cV9KYkNJV2tMQlpsdjg3WEl5VDNsN0hCeDlFWTJTSFI2NHl6dEV1RVdWLVNn?oc=5",
@@ -106,6 +151,15 @@
    "kind": "ghost",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "Watch: Puzzling UFO Spotted Over Indian City",
+   "source": "Coast to Coast AM",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdU14dWlNZjVpTVgzbng4NVQxU3RZMVBzY1lxTzRqUGtaUFJ5c2pQTDJIaXJBUU5PajI3RDJzcFpZbFctTGZmdnB5YTFfaFhQc0ZlWHdaWGlRM2ZybzF5VTJNWlcteTJXRmJ5bEh0VFNISkdVaEhpSkdhMWx6WHU1VU9XcDhha0xKUXhj?oc=5",
+   "date": "2026-12-29T19:54:16+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
   },
   {
    "title": "Next year you can send a letter with a cryptid stamp designed by this Austin artist",
@@ -181,6 +235,24 @@
    "kind": "unexplained",
    "label": "Reported, unverified",
    "geoTried": true
+  },
+  {
+   "title": "PART 2 📌'd #unexplained #ufosightings #UFO #uap #oklahoma unexplained Black cube UAP sighting over Oklahoma.",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOb01qbGtjVVhkNl9UUVFWa0VZWDlqRTBGbzZNWWtoNnNNR0gyQnA0d3gwUVdjcmJ3Rkp2SDZoZG9WZFlrdTc3MWdBeUVvSE15VDdYd0xUdmI4SWJ4bWVESWYtd2RaTGNTelUxVk9laGx6YUI1T0F1V1ROVHhyZVdKYTE4cnN3TkpOVUlkRk03RjdpOW5mS0ZSU1ZrdEhGMlpnM0hfNkI1WkN5SVl6aUxDUjVqOE5rVTdYWFowam1lLXBfTDR6c3J1aGZ3SWZVVnU5ODQxbnpiV1p4eFV1cWpJa2QyekZzRmY2c3hXbXVXRDZFZ2JkSXpv?oc=5",
+   "date": "2026-12-28T14:51:00+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Wait for the Glowing “Door” in the Sky 🚪✨ #UFO #UAP #StrangeLights #UFOSighting #Mystery #Unexplained #NightSky #RealOrFake #FacebookReels #DarkOrbit #foryoupage #viral",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNLThZS3ltU2JPclVuZEQ0eXZsZE91d2tnNGw5bkM4cGJTcDRqeWR0Y1ptTEFxc201MGpJcjY1VlZrNTZETjN6MDNPVGxfQ0Nmd2lSSjlRVmE2YmlmY3p5aDgtekVFTnduNGJkQU9mUS1kVThib2JGbFVxV2JaV0ZBenJlUmh1LTVHT1VDTzQxTE5hRGVraER3VlFRMlF4eFA5bm5KY21qN0pyNnNVYXR2d0dXQTFubndwc3VZRFd3c2pteEF1UGR4cVR3VzNzOTZMdWQza2ZXMjUwUVRrc3pPVkJaZ1lGSlNIdjJLbFVkM0VmTkxONFgwWDl5bVZpTmQwMFdxazdBNUR3VmFtSk9OUHVQUGRuSHdHRExNNi1PaWdiMjEyMjhHNTFuNUI0TjhnOUZRUFJEOUJDNExp?oc=5",
+   "date": "2026-12-28T14:50:24+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
   },
   {
    "title": "French UFO Report Claimed Some Sightings Were 'Not the Result of Human Technology': What 8% Means",
@@ -3234,81 +3306,6 @@
    "source": "EarthSky",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNejJVWlMtclpsVTJTNVRhQXlrNFpiU3U2WlFpQVQ5YTBVNFd0TElzWnZrUVhfU2tMMktTeXlPNGczNzNaM2pxTGJGRFNsR3NFNlM3WEhjSVFFZU1Vd2tEbTE1bVhGUGpzVXpmOGtJOU9HVmFiMzZTSXV0eUtuRkhtTWNSS3Y?oc=5",
    "date": "2026-12-16T12:41:21+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "‘Fascinating’ UFO documentary shot in Roscommon is on TV tonight",
-   "source": "JOE.ie",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NNUhZd3NyMG5BVjQzekFfQ2FhNTQ5OGtkSjJlTXhMU3pFeXg0QThOdTI3YlBrcUI2eldQVzFTOHZUZldhMnpIOVRWRUs5bnR6MEg3cV82bGVMN3dycWlEQTV6TlBWZEJIaXJQRUJBTGhhdDFOOENzRkRtbnJwZw?oc=5",
-   "date": "2026-12-16T12:16:02+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "RTÉ to show documentary exploring UFO reports in the Midlands",
-   "source": "Offaly Independent",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSkxwa2FlckY4TWhiYXVOSW1RRjVDZ2c4MEFxZmlCMjJHQjgta2c3RWQ1YXoyeDNwSUJscmxuWE9ZYk92emJfYmdTc1lxazdQUlNKaUJkSWQxZ0s3emRpQkNCZmExVVBESHppT0phYnFUTnUzbjhuYkNubzVtMjYwNGV3em1LVlRydDMwRENxY2FPTkRwVTF1OTAxck1zYWhMZnJZbGlONHk3ZTF5?oc=5",
-   "date": "2026-12-16T11:18:43+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "GTA 6: Full Alien UFO questline walkthrough",
-   "source": "Video Games Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPakN2UXF6Z0JXQUFqcThqbjFPZDhRV3hiSVZQOTJvMVZsR0xyZ2RUcHZVX1V6NEIxU2ZWVk52U3ZQOFd4c0lRNG9RTFRaU29Fa3M5dTJrc2lkcGlnbnBJR0d3dzJMUktGODl5bWkxWVpVVnhMXzVPX1ZTMVhWREZ1RDNEUFFnVkdhY19hT3pn?oc=5",
-   "date": "2026-12-16T10:25:15+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "Watch Bigfoot sighting reported in Michigan: Animal Planet expert reacts - FOX LOCAL Detroit",
-   "source": "FOX One",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlhnLXZEeFNfQ3BQVTRvWkEwTmNCNHcyeklrVGgyTUhjSUVjYlJxNDZ2akxma2wyRW1DZW1VSDA5VFl1bXU5YWNVNjJHcVd0ZW9WZnl0UUpzY3NSMWFDUHFLbXJNVGlNcWRSVlBHaEFFSXVYcXhhbDhFLWMzbFNtbmY4NElaM3JiVVZUX3pqd3AzX0FvR3RZTHcweVd3LUpZb1duWXdjN3F5WERMcVVtc0lzaWZlWThr?oc=5",
-   "date": "2026-12-16T08:00:00+00:00",
-   "creatures": [
-    {
-     "slug": "bigfoot-sasquatch",
-     "name": "Bigfoot (Sasquatch)"
-    }
-   ],
-   "label": "Reported, unverified",
-   "kind": "creature",
-   "geoTried": true
-  },
-  {
-   "title": "Paranormal Activity on Broadway: Tickets, Run Time and How Scary It Is",
-   "source": "Haunted Attraction Network",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wSU80c25GOVFqSFRqY2ZiTUotanl5dWt2N0ZrQWJQMnluVkp1Skc2c0xxdkxJSVdxalZvMVJVM0gwYi05ZFREZWpvOEZCdDlfTk13c1llR3VPSHhFdC1CXzBPUEhXQ0dOS0JkWHhiVUk4NGFF?oc=5",
-   "date": "2026-12-16T08:00:00+00:00",
-   "creatures": [],
-   "kind": "ghost",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "PART 2 of the airport Here’s another angle from the same location that night. The view is different, but I still can’t explain what we’re looking at. What do you think these lights are? FYP #Viral #UFO #UFOsighting #Unexplained...",
-   "source": "NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxNMEU1VHZ4dGpkUzFfaUpMMUc4V2hYY2lDMkowYmJadm83ZkFZclZDU3AtejV4U1oxXzBEdUV4TkhmRHhkTF9PNWZmZFZoY0Y1RzBGN1FPeFI2RFp5c0lLdVloVkdyelVGbS1HVWN6OXdVOGVLVmRzc2J0RkhXQVdlYXlFbmwyQVVVT29WdVB3bUd0MU0xQzZyTGhwR0ppU1RiN3hSaE9WRDNtV05pWkhscERvT2ZleXpKV3pzMHEwcGtoS3JfLTlKRjQ4aEpIcU91UmpCbjRWNmoxV1REU1k3cVhmSzg0VFZRdC1kVHFBZ05sWjFZbi1TajF3YTlrSjdUSnBGSndMNHNLU0VqZ3BTMFhXNjNTbHF0Vm9oWk5sY2I2RDZ5RVhiaU04N0FidjJUTmZ3d0lzZEo0M3FEdHNIWW5aRlQwTl9SVWhvaldWWGdKQzdjUldWRDVnZUVKdGJFcTVwVXpZWGJZTVVRNGRBQ0hFaVZCcVdBZ2ZsajRVcVI3YzJZdkViNXh3WGk5NjV0bGdfeA?oc=5",
-   "date": "2026-12-16T01:01:41+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "What do UFOs want? Researcher says 80 years of data reveal a pattern | Reality Check",
-   "source": "NewsNation",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRkdUYUxmVmF3YW9waFU4MXBJVkpfazltZDJBNmJBT0ZBQkN3bWFNOGZsUjY3aXNEREhUNVBtZ3BMYVU1MTAzS3ZEekZGOWpOOGxWajR3T3RtQk56OHBMWGswdDhQNUppUzhpWHVlZXBzNTJlenBhNmVZQzFPZGlGUThlQU1EOGtsSkw2UU9iaVd4eTBrVjg0dE5faDB5ZEFzVmF5MjdOcnIwakswa0lyaldtNkEwZWlQU1cwS1RuTGhQdkVZcnZzNDV6SkVOZ9IB0wFBVV95cUxOY21SajlqeE54Q2xxc2ZKVV9oSS1SZUlOa25oa1VDZUM3TDRPY091ZTJZZjVZV085Ti1Zc1cyODZVTHdkZmREMUhadThFOUttbGVvUG9McGR5MC1VYUV3Y0JVSnF2SVZIeUNHTTdTazZrV1pkTXlJUy02Y1lOLVFXYWJnUkkwZDA1UFNXVEZEdGhja2t2MnY5UmpiZHliOVNhdERvYTNTT0E4QXQ3aTlGMy1CS2RPalJ4ckQ2aDl0X2djUnNCZEsyNWpYY3NZUGlYOHZ3?oc=5",
-   "date": "2026-12-16T00:35:47+00:00",
    "creatures": [],
    "kind": "ufo",
    "label": "Reported, unverified",
