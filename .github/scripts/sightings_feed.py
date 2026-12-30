@@ -25,10 +25,10 @@ MAX_ITEMS = 300
 # Headline searches, run through the GDELT Project's free news index (gdeltproject.org). GDELT's terms allow
 # commercial use and republishing with a citation and link, which the app shows under Latest Reports.
 # Broad terms catch most stories; the matcher below decides which creature each story is about.
-SEARCHES = [
-    'cryptid OR cryptozoology OR "bigfoot sighting" OR sasquatch OR "loch ness monster" OR chupacabra OR mothman OR yeti '
-    'OR "dogman sighting" OR "lake monster" OR "sea serpent" OR "thylacine sighting" OR "big cat sighting" OR "jersey devil" '
-    'OR wendigo OR "mythical creature" OR "monster sighting" OR "mysterious creature"',
+SEARCHES = [   # GDELT refuses long queries, so about six terms each
+    'cryptid OR cryptozoology OR "bigfoot sighting" OR sasquatch OR "loch ness monster" OR chupacabra',
+    'mothman OR yeti OR "dogman sighting" OR "lake monster" OR "sea serpent" OR "jersey devil"',
+    '"thylacine sighting" OR "big cat sighting" OR wendigo OR "mythical creature" OR "monster sighting" OR "mysterious creature"',
     '"UFO sighting" OR "UAP sighting" OR "mysterious lights" OR "strange lights" OR "ghost sighting" OR "haunted house" '
     'OR "paranormal activity" OR "unexplained noise"',
 ]
@@ -36,7 +36,7 @@ GDELT = "https://api.gdeltproject.org/api/v2/doc/doc"
 START = time.time()
 FEEDS = [(q, "GDELT") for q in SEARCHES]
 # Sources the app no longer uses (terms that don't allow commercial use, or fan sites). Old items from them are dropped.
-DROPPED_HOSTS = re.compile(r"news\.google\.com|reddit\.com|phantomsandmonsters\.com", re.I)
+DROPPED_HOSTS = re.compile(r"news\.google\.com|reddit\.com|phantomsandmonsters\.com|ufosightingsdaily\.com", re.I)
 # News roundups that join several stories, and crime or tragedy headlines, never belong in the feed.
 SKIP_HEADLINE = re.compile(r"\||\b(accused|charged|arrest\w*|murder\w*|slay\w*|homicide|rape\w*|sex(ual)?|abuse\w*|"
                            r"assault\w*|shooting|stabb\w*|suicide|overdose|kidnap\w*|molest\w*|indicted|sentenced|"
