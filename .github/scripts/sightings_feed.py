@@ -209,14 +209,15 @@ def fetch(query):
     for attempt in range(3):
         try:
             time.sleep(5)
-            r = requests.get(GDELT, params=params, headers={"User-Agent": UA}, timeout=30)
-            if r.status_code == 200:
+            r = requests.get(GDELT, params=params, headers={"User-Agent": UA}, timeout=60)
+            if r.status_code == 200 and r.content.lstrip()[:1] == b"{":
                 return r.content
+            print(f"GDELT answered {r.status_code}: {r.text[:200]!r}", file=sys.stderr)
             if r.status_code in (403, 404):
                 return None
-        except requests.RequestException:
-            pass
-        time.sleep(3 * (attempt + 1))
+        except requests.RequestException as e:
+            print(f"GDELT request failed: {e}", file=sys.stderr)
+        time.sleep(10 * (attempt + 1))
     return None
 
 
@@ -289,6 +290,8 @@ def main():
     added = 0
     for url, src in FEEDS:
         body = fetch(url)
+        if body:
+            print(f"{len(parse(body, src))} articles for: {url[:60]}", file=sys.stderr)
         if not body:
             print("skip", url, file=sys.stderr)
             continue
