@@ -1,6 +1,6 @@
 """Build the Latest Reports feed for Hidden Creatures.
 
-Reads public news and report feeds (RSS/Atom), keeps items that mention a creature
+Searches recent news headlines through the GDELT Project, keeps items that mention a creature
 from our catalog in a cryptid or folklore context, and writes data/feed/latest.json.
 
 Only the headline, source, date and link are kept. No article text is copied.
@@ -22,23 +22,25 @@ UA = "HiddenCreaturesFeed/1.0 (https://vickhandev.github.io; vickhandev@gmail.co
 KEEP_DAYS = 30
 MAX_ITEMS = 300
 
-# Google News searches (headline + source + link only). Broad terms catch most stories;
-# the matcher below decides which creature each story is about.
+# Headline searches, run through the GDELT Project's free news index (gdeltproject.org). GDELT's terms allow
+# commercial use and republishing with a citation and link, which the app shows under Latest Reports.
+# Broad terms catch most stories; the matcher below decides which creature each story is about.
 SEARCHES = [
-    "cryptid sighting", "cryptozoology", "bigfoot sighting", "sasquatch", "loch ness monster",
-    "chupacabra", "mothman", "yeti", "skinwalker", "dogman sighting", "lake monster",
-    "sea serpent sighting", "thylacine sighting", "big cat sighting", "jersey devil",
-    "wendigo", "folklore creature", "mythical creature", "monster sighting", "UMA 未確認生物",
-    # General strange happenings, pinned by the place the story names.
-    "UFO sighting", "UAP sighting", "strange lights in the sky", "mysterious lights", "ghost sighting",
-    "haunted house report", "paranormal activity", "unexplained noise", "mysterious creature spotted",
+    'cryptid OR cryptozoology OR "bigfoot sighting" OR sasquatch OR "loch ness monster"',
+    'chupacabra OR mothman OR yeti OR "dogman sighting" OR "lake monster"',
+    '"sea serpent" OR "thylacine sighting" OR "big cat sighting" OR "jersey devil" OR wendigo',
+    '"folklore creature" OR "mythical creature" OR "monster sighting" OR "mysterious creature"',
+    '"UFO sighting" OR "UAP sighting" OR "strange lights in the sky" OR "mysterious lights"',
+    '"ghost sighting" OR "haunted house" OR "paranormal activity" OR "unexplained noise"',
 ]
-FEEDS = [("https://news.google.com/rss/search?q=%s+when:7d&hl=en-US&gl=US&ceid=US:en" % quote_plus(q), "Google News") for q in SEARCHES]
-FEEDS += [
-    ("https://www.phantomsandmonsters.com/feeds/posts/default?alt=rss", "Phantoms & Monsters"),
-    ("https://www.reddit.com/r/Cryptozoology/new/.rss", "r/Cryptozoology"),
-    ("https://www.reddit.com/r/bigfoot/new/.rss", "r/bigfoot"),
-]
+GDELT = "https://api.gdeltproject.org/api/v2/doc/doc"
+FEEDS = [(q, "GDELT") for q in SEARCHES]
+# Sources the app no longer uses (terms that don't allow commercial use, or fan sites). Old items from them are dropped.
+DROPPED_HOSTS = re.compile(r"news\.google\.com|reddit\.com|phantomsandmonsters\.com", re.I)
+# News roundups that join several stories, and crime or tragedy headlines, never belong in the feed.
+SKIP_HEADLINE = re.compile(r"\||\b(accused|charged|arrest\w*|murder\w*|slay\w*|homicide|rape\w*|sex(ual)?|abuse\w*|"
+                           r"assault\w*|shooting|stabb\w*|suicide|overdose|kidnap\w*|molest\w*|indicted|sentenced|"
+                           r"convicted|manslaughter|killed in|dies|died|dead body)\b", re.I)
 
 CONTEXT = re.compile(r"\b(cryptid|cryptozoolog\w*|sighting|sighted|spotted|monster|creature|legend\w*|myth\w*|folklore|"
                      r"paranormal|ghost|spirit|demon|encounter|footprints?|beast|haunt\w*|supernatural)\b", re.I)
@@ -200,10 +202,14 @@ def load_names():
     return terms, release
 
 
-def fetch(url):
+def fetch(query):
+    """One GDELT article-list search over the last week, as JSON. GDELT asks for one request every 5 seconds."""
+    params = {"query": f"({query}) sourcelang:english", "mode": "artlist", "format": "json",
+              "maxrecords": "100", "timespan": "1week", "sort": "datedesc"}
     for attempt in range(3):
         try:
-            r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
+            time.sleep(5)
+            r = requests.get(GDELT, params=params, headers={"User-Agent": UA}, timeout=30)
             if r.status_code == 200:
                 return r.content
             if r.status_code in (403, 404):
@@ -214,28 +220,22 @@ def fetch(url):
     return None
 
 
-def parse(xml_bytes, default_source):
+def parse(body, default_source):
+    """(title, link, source, date, " ||" + site) for each article in a GDELT JSON answer."""
     out = []
     try:
-        root = ET.fromstring(xml_bytes)
-    except ET.ParseError:
+        data = json.loads(body.decode("utf-8", "replace"))
+    except ValueError:
         return out
-    ns = {"a": "http://www.w3.org/2005/Atom"}
-    for it in root.iter("item"):
-        title = html.unescape((it.findtext("title") or "").strip())
-        link = (it.findtext("link") or "").strip()
-        src = it.find("source")
-        source = (src.text.strip() if src is not None and src.text else default_source)
-        date = it.findtext("pubDate")
-        desc = re.sub(r"<[^>]+>", " ", html.unescape(it.findtext("description") or ""))
-        site = src.get("url", "") if src is not None else ""
-        out.append((title, link, source, date, desc + " ||" + site))
-    for it in root.iter("{http://www.w3.org/2005/Atom}entry"):
-        title = html.unescape((it.findtext("a:title", namespaces=ns) or "").strip())
-        l = it.find("a:link", ns)
-        link = l.get("href") if l is not None else ""
-        date = it.findtext("a:updated", namespaces=ns) or it.findtext("a:published", namespaces=ns)
-        out.append((title, link, default_source, date, ""))
+    for a in data.get("articles", []):
+        title = html.unescape((a.get("title") or "").strip())
+        link = (a.get("url") or "").strip()
+        site = (a.get("domain") or "").strip()
+        date = a.get("seendate") or ""
+        m = re.fullmatch(r"(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z", date)
+        if m:
+            date = "%s-%s-%sT%s:%s:%s+00:00" % m.groups()
+        out.append((title, link, site or default_source, date, " ||" + site))
     return out
 
 
@@ -273,6 +273,8 @@ def main():
     old = {}
     if os.path.exists(OUT):
         for it in json.load(open(OUT, encoding="utf-8")).get("items", []):
+            if DROPPED_HOSTS.search(it.get("link", "")) or SKIP_HEADLINE.search(it.get("title", "")):
+                continue
             it["creatures"] = match(it["title"], terms)
             if it["creatures"]:
                 it["kind"] = "creature"
@@ -293,8 +295,8 @@ def main():
         for title, link, source, date, desc in parse(body, src):
             if not title or not link or link in old:
                 continue
-            clean = re.sub(r"\s+-\s+[^-]+$", "", title) if src == "Google News" else title
-            if clean.lower() in seen_titles:
+            clean = re.sub(r"\s+", " ", title)
+            if clean.lower() in seen_titles or SKIP_HEADLINE.search(clean) or DROPPED_HOSTS.search(link):
                 continue
             d = to_dt(date) or now
             if now - d > timedelta(days=KEEP_DAYS):
@@ -312,7 +314,6 @@ def main():
             old[link] = item
             seen_titles.add(clean.lower())
             added += 1
-        time.sleep(1)
     for it in old.values():
         if it.pop("relocate", False):
             it["geoTried"] = True
@@ -326,7 +327,9 @@ def main():
     with open(GEOCACHE, "w", encoding="utf-8") as f:
         json.dump(geocache, f, ensure_ascii=False, indent=0, sort_keys=True)
     with open(OUT, "w", encoding="utf-8") as f:
-        json.dump({"updated": now.isoformat(), "label": "Reported, unverified", "items": items}, f, ensure_ascii=False, indent=1)
+        json.dump({"updated": now.isoformat(), "label": "Reported, unverified",
+                   "credit": "Headlines found with the GDELT Project", "creditURL": "https://www.gdeltproject.org/",
+                   "items": items}, f, ensure_ascii=False, indent=1)
     print(f"added {added}, total {len(items)}")
 
 
