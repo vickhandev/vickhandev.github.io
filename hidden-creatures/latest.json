@@ -1,7 +1,60 @@
 {
- "updated": "2026-12-30T07:28:20.283456+00:00",
+ "updated": "2026-12-30T13:15:41.590981+00:00",
  "label": "Reported, unverified",
  "items": [
+  {
+   "title": "\"Strange invisible force\": UAP hotspot's helicopter experiment uncovers shocking anomalies",
+   "source": "Soap Central",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOF9vTGhCZTNNMUFheUVZcjlKbmJ1ZEp1eWltUUFudU9ZZndBbFVUQWhXU1Zha3ktZ2V5MjM2N3VSLWY2QnRBTmY4NkFIdTR4ZU5vcy1ZUnVKa2FTZV9Namw2S0gteERCUlo5NHliNnpBd0lGdDFfd0Uyc3o2QXNSXzZLaEdUcjMtZWF3ak5OVHUzTWl1cXk5RjB6S1VWa1Y5VnhRWk5oRUs4UGNubzlQMWxFMWxMaGhYS3FyMWYyek50czFQaGlYSg?oc=5",
+   "date": "2026-12-30T12:36:26+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "From the archive: the UFO sightings reported over Shepton Mallet and Glastonbury",
+   "source": "Shepton Mallet Nub News",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnVRX2ZOempZRDJCMWhzaHB6dXV3SW4wa3VwcnVQWUdsdG0tR3k2dWxqUWxvUXVEbjdCd1JFcEFnOVNucGUtLUV2NjRJb0FyNjBOazh2dVZzWUt1NGZlZjNQWXUxTFFfcHBIeS1sMEZEeDdBRnVWYzAySTRvZS1qSGttVjNsVVpNdV9BbnMzV2xYNmI5OUxEclpQRXRiU0FXd29fVmlsemxFSWtUamZGR1FZb1k2dTA3Ni14X0lOZnVqTDR6dWVMQnRBdEtmZw?oc=5",
+   "date": "2026-12-30T12:31:29+00:00",
+   "creatures": [],
+   "kind": "ufo",
+   "label": "Reported, unverified",
+   "place": "Shepton Mallet, United Kingdom",
+   "lat": 51.19,
+   "lon": -2.55
+  },
+  {
+   "title": "Caught on CCTV: Are Ghosts Real? Camera Captures Mysterious Swing Moving Violently in Empty Park at Night – But What the Footage Revealed Has Left Everyone Spooked!",
+   "source": "The Sunday Guardian",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPZUtvNDhKYUNNdkNqcUQxaUlmbFVqV3NyMXRkeFVGTFRTT3pFaDJNYjhUMkF3bVhtLWo3QnlzUVY1N21RaDh4OHJrMUhYQ2xxaDZyWE5sc1pCX01DRXRScVhlaF82bUZvT0Z2bGlMYVN3cVhUUEltVy1ENVNxNnNMVkhsWVZyOTZXRjRrRzU2RC1MdUxoeFZpdjI5UXJfdjg5U1I2OXllMUx3ekFpdUFwOWNnNHZNc1FSWjg4SFRVc0I4dC1fS1BuWUY1bTVBMWdkUFo2WmtNSGNjdXR4dlp0MHhFSG13enlkckxrM1FndnZxdFozaV9vRGRaRWJtWTBGOXFsMml2ZTItclFuSnZoSGotX0xnX010bEttRVFYQi1GLVBrNEo2cUZIcTg3ZEN6?oc=5",
+   "date": "2026-12-30T11:27:49+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Loch Ness Monster sightings are at a record high",
+   "source": "Coast to Coast AM",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMDQ0aF9jUlRJUmdCaVJEVHJRNzJwTm9UeC1CRnRKVzBIYVJQazZkOGNjS0RuUVZGU2NCVUtWNmZMYjNXcXg5ZDQweWoyQ01fNUt5UkxhZ2xGQVF4RGlBYm1WWW1UWHdzdFZFSFRQRHhCMUpWOHhycW5MZlpJLWVROVZEMUtqTVNuSHBNUUxlR1JOUQ?oc=5",
+   "date": "2026-12-30T10:03:46+00:00",
+   "creatures": [
+    {
+     "slug": "loch-ness-monster",
+     "name": "Loch Ness Monster"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
+  {
+   "title": "Trump’s Escape from Persian Gulf to the Caribbean: Gambler Haunted by Impeachment",
+   "source": "اسلام تايمز",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLU1jaU9IV3NkY1JBbHBrb2FwZm5rR3pCN215VnktTnA3aG5FMWkwLU5QWTZCS29BdF9Uai1aU1oySGY3ZU1fczFXeVFuWnktMVlCT1JvaU42Q1hWRk9YSlFmWGFSaDk4MWktR0VhLUZTT3JFamYzTWFyNU9xU01LcWlvUGh0clg4NzdhQVAtand6RVpSaWRUMl9HTDNnQXlycHBxSjhNNG5rZDhuRzNCb2MwTGNCYnJBUFJzajRkOWxlTmVp?oc=5",
+   "date": "2026-12-30T09:17:59+00:00",
+   "creatures": [],
+   "kind": "ghost",
+   "label": "Reported, unverified"
+  },
   {
    "title": "Ghost hunters to spend night in Colchester landmark with a haunted past",
    "source": "Colchester Gazette",
@@ -21,7 +74,8 @@
    "date": "2026-12-30T02:50:52+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "Five Silent White UFO Orbs Spotted Above a Hotel in Seoul - ua-stena.info",
@@ -30,7 +84,8 @@
    "date": "2026-12-30T02:01:00+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "This House Is Totally Haunted - Jennie Kermode - 20692",
@@ -104,7 +159,8 @@
    "date": "2026-12-29T09:42:00+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "French Air Force UFO Report Called ‘Secret’ Was a 1976 Magazine Article",
@@ -143,7 +199,8 @@
    "date": "2026-12-28T09:01:22+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "French Military Told Britain Some UFOs Were Not the Result of Human Technology, Declassified Files Show",
@@ -292,7 +349,8 @@
    "date": "2026-12-26T17:05:17+00:00",
    "creatures": [],
    "kind": "ghost",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "This is definitely not your typical UFO sighting. A mysterious cube-shaped object was captured on camera seemingly floating above a mountainous landscape, displaying an unusual geometric structure with a bright, reflective sect...",
@@ -519,7 +577,8 @@
    "date": "2026-12-25T08:50:12+00:00",
    "creatures": [],
    "kind": "ufo",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "5 Haunted Hotels in San Diego to Stay In Now for Those Who Dare",
@@ -3253,76 +3312,6 @@
    "creatures": [],
    "kind": "ufo",
    "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "UFO reports deliberately ‘dimmed down?’",
-   "source": "NewsNation",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGdQY3pLRVh0bk5VclI2RW1aVDFsMEIwRWgxbVEzanJIOXZDSTBoLVNDV25Rd3hNX21MOU8zQWxiUjZrR3lGbHhIMVNsT2Y4Tk8tT1RnN1NaekVKRktjTE5PMU1kM2t5NGdKOUZoQ1NtN29GdVl6SHJwVU1XTFIxSGdHOUtqUWpOM1ZfaFdfVFVmSGlRRUZN0gGcAUFVX3lxTE1DMVNPZUU5ZGNzVFY3Z0tEMWI0Q2FLSWNNT0ZMS1JHc3VNbG9fbVEyOUkxdVlvNnVhX0tzdE1keTVNejVkNWxvOW8xRU1TX0ZLMVBHcmM5TG5wSktrNkNRbEExZWhkTjF5aEpodENBdzRzSVdTQXNqM1NVbGtENnU3bC1WMlRRM3ZEMVRUbUhzRkZEUmdDWWRZcUpPbA?oc=5",
-   "date": "2026-12-15T23:00:02+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified",
-   "geoTried": true
-  },
-  {
-   "title": "Eyewitness News Unscripted: Hikers report possible bigfoot sighting",
-   "source": "WFSB",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTVMZDQza00yZXN5RVBjeHZnZ2czWkNCVllLQkh1bWlzcUpXdkR4VDhpUmdMLTU0U0NkYzJoS2JEZVB3RjV2Z0NPNVdmNVRtLUd1QW5FZGg3RU9xelRWblg3ZlI0MHFkUDZXaTNaR1A4RFhQTlpPcmlYOVl4R1VDb2V5aVAxNFF1RFE3cWowYlhlZ1NJVGN0QTJrMnNSTnNxUmk3ZUZ5dnE?oc=5",
-   "date": "2026-12-15T22:55:00+00:00",
-   "creatures": [
-    {
-     "slug": "bigfoot-sasquatch",
-     "name": "Bigfoot (Sasquatch)"
-    }
-   ],
-   "label": "Reported, unverified",
-   "kind": "creature",
-   "geoTried": true
-  },
-  {
-   "title": "Connecticut hikers believe they saw Bigfoot — months after another sighting in same forest",
-   "source": "New York Post",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWhXQWFMSXVNRDdGaWlQdzZUT0ZYSlN6TDFXZV9zWjQxR0RIZnBEbjJLSmZhWkZaUFNOVy1tLWd1UmlidmhGbjR2NkprTUJwcnlkd0lsbXN0QVRJNHptb2ZPdU9jbHpaQzFGUC1aTkVIMnd4TmlkNThnZXFCTThaMkl2cWI5TS12WmpqcXNXMENjQ05SSDd2dnJRdnNxQ1o4OUcxT0Z4c2YzdDZITWYwMUZFOFBnN1VsRXVmZQ?oc=5",
-   "date": "2026-12-15T22:15:00+00:00",
-   "creatures": [
-    {
-     "slug": "bigfoot-sasquatch",
-     "name": "Bigfoot (Sasquatch)"
-    }
-   ],
-   "label": "Reported, unverified",
-   "kind": "creature",
-   "geoTried": true
-  },
-  {
-   "title": "Bigfoot and his pal Santa have been sighted in this Sonoma County town",
-   "source": "NBC Los Angeles",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU2VpcUo3MENNc1Q5Sll5VU5VODRfd3NGNGFYRFlLTU55OEtoeTlUNkxpRTVQZWNTZl9UZmRndjc4a0tkRE9HQkI1UnBCT2dSY2M3UUhlNEdTa0d5MXNiTnpLSVEySHp3NF9EXzl2eEJmaG5zNm1aako3QWdpVkM4OVVJdTFEOGpaTXFGV21FblY5cUZlTTlYTEFJeEVqSExMRXY2LUlHS2Z0YVI2amROWnZ3b3FqcWdrdEZXS1J6ODUyZ9IBygFBVV95cUxQdVNHZXh1NlFLSk1jYjBocC1OZVowejc2bU5Ib3lGS0t1UEtHSDZraHBQaUJKaXVxZ1ZhSnM4VHA2TGpSWWd0bTFRTklTREM4YjBjQ0RVUTUyaGtBaU1HaWpfYXE4bnM4d3NSeWkxTU9kaXdQaXJ5a0s2QndWMnVOay10V1ViVldNV29QMnA1UDZDNUdNdkg3anRkcEFUT3U0d19ySGs3WFI1UWIwMllVdVBaUVhYb0RsY3NBVkRid1YzMnJwaHRKUjNB?oc=5",
-   "date": "2026-12-15T21:49:09+00:00",
-   "creatures": [
-    {
-     "slug": "bigfoot-sasquatch",
-     "name": "Bigfoot (Sasquatch)"
-    }
-   ],
-   "label": "Reported, unverified",
-   "kind": "creature",
-   "geoTried": true
-  },
-  {
-   "title": "CT Bigfoot Sighting? Hikers Report Spotting Creature In Pachaug State Forest",
-   "source": "Patch",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRV9mSEVZZTRfVzFESmY3cG90ZnhjcUVXREd4Z19tcF9XT2RieXFUSmcwWmlWZFhGQm1pSGR3eXpaWWdTYmxuUlB2NjlybHNJbkw2RU5FUDNLTkZmeS11dGRLMUcxdmNHMm5YTThkenk0UUZUeG96b0VJUHluOHVCNkt1NjFLc2RvVjA3ajFHbDExTVhhUXFIX1BSTlNvcEMtbDFWRGJDbGxwNW94Q1RtZ3d30gHHAUFVX3lxTFAzWkZNU2VTNmhrcE01Nmk1QjhHS3RlMGt0UnQtc1d0aUE2UkN3WjJSUmlJemQ3V2J5bEtham82d3V3S0ZBZFJYczRhV3o2bzZEYWNiSlM4U0lkblRKeW9CMnJsaHdnZ3l5QjA4aENDWm9rZ1phbWFjQzlUZnpRMWVwdlVwRnI2TVR5NTJrOFNfd2NKQ2tFWmVBSGVRRG1IYWlQMzVWWkRLVDY3OE1feXc2VGlXWlB4N1ZxaHNoQ2VmWmdUZ1NRMVU?oc=5",
-   "date": "2026-12-15T20:02:57+00:00",
-   "creatures": [
-    {
-     "slug": "bigfoot-sasquatch",
-     "name": "Bigfoot (Sasquatch)"
-    }
-   ],
-   "label": "Reported, unverified",
-   "kind": "creature",
    "geoTried": true
   }
  ]
