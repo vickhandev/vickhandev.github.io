@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-30T22:35:23.481983+00:00",
+ "updated": "2026-12-30T22:43:32.234213+00:00",
  "label": "Reported, unverified",
  "credit": "Headlines found with the GDELT Project",
  "creditURL": "https://www.gdeltproject.org/",
  "items": [
-  {
-   "title": "UFO Sightings Daily : Alien Crop Circle Shaped Like A Computer Chip Is A Warning About AI , Chualar , California , Dec 30 , 2013 UAP Sighting News .",
-   "source": "ufosightingsdaily.com",
-   "link": "https://www.ufosightingsdaily.com/2026/12/alien-crop-circle-shaped-like-computer.html",
-   "date": "2026-12-30T19:00:00+00:00",
-   "creatures": [],
-   "kind": "ufo",
-   "label": "Reported, unverified"
-  },
   {
    "title": "BBC show investigates haunted Redditch hotel with chilling past",
    "source": "redditchadvertiser.co.uk",
@@ -20,15 +11,30 @@
    "date": "2026-12-29T14:45:00+00:00",
    "creatures": [],
    "kind": "ghost",
+   "label": "Reported, unverified",
+   "geoTried": true
+  },
+  {
+   "title": "U . S . Forest Service Memos Show Why Bigfoot Legends Endure",
+   "source": "popularmechanics.com",
+   "link": "https://www.popularmechanics.com/science/a74722235/bigfoot-season-never-really-ends/",
+   "date": "2026-12-28T14:45:00+00:00",
+   "creatures": [
+    {
+     "slug": "bigfoot-sasquatch",
+     "name": "Bigfoot (Sasquatch)"
+    }
+   ],
+   "kind": "creature",
    "label": "Reported, unverified"
   },
   {
-   "title": "UFO Sightings Daily : White UFO Caught In NASA Photo , Where Astronaut States He Saw White Objects Near His Module ! UAP Sighting News .",
-   "source": "ufosightingsdaily.com",
-   "link": "https://www.ufosightingsdaily.com/2026/12/white-ufo-caught-in-nasa-photo-where.html",
-   "date": "2026-12-27T18:45:00+00:00",
+   "title": "DNA Finally Reveals The Identity of an African Cryptid With a Lion Mane And a Leopard Spots",
+   "source": "sciencealert.com",
+   "link": "https://www.sciencealert.com/dna-finally-reveals-the-identity-of-an-african-cryptid-with-a-lions-mane-and-a-leopards-spots",
+   "date": "2026-12-27T14:30:00+00:00",
    "creatures": [],
-   "kind": "ufo",
+   "kind": "creature",
    "label": "Reported, unverified"
   }
  ]
