@@ -40,16 +40,20 @@ def get(url, **params):
 
 
 def resolve(titles):
-    """Follow renames, because views are counted under an article's current title."""
+    """Follow renames: {title: current title}. A title that now leads to a "which one did you mean?" page is kept."""
     final = {t: t for t in titles}
     for i in range(0, len(titles), 50):
         chunk = titles[i:i + 50]
-        r = get("https://en.wikipedia.org/w/api.php", action="query", format="json", redirects=1, titles="|".join(chunk))
+        r = get("https://en.wikipedia.org/w/api.php", action="query", format="json", redirects=1,
+                prop="pageprops", ppprop="disambiguation", titles="|".join(chunk))
         if r is None or r.status_code != 200: continue
         q = r.json().get("query", {})
         step = {n["from"]: n["to"] for k in ("normalized", "redirects") for n in q.get(k, [])}
+        unclear = {p["title"] for p in q.get("pages", {}).values() if "disambiguation" in p.get("pageprops", {})}
         for t in chunk:
-            for _ in range(3): final[t] = step.get(final[t], final[t])
+            new = t
+            for _ in range(3): new = step.get(new, new)
+            if new not in unclear: final[t] = new
     return final
 
 
@@ -99,16 +103,26 @@ def main():
     final = resolve(sorted({a for _, a in rows}))
     for a, b in final.items():
         if a != b: print(f"renamed: {a} -> {b}")
+    # Views are counted under the title a page had that day, so a renamed page needs its old and new title added up.
+    old_titles = {}
+    for a, b in final.items():
+        if a != b: old_titles.setdefault(b, []).append(a)
     rows = [(cid, final[a]) for cid, a in rows]
     end = datetime.datetime.now(datetime.timezone.utc).date() - DAY
     start = end - 370 * DAY
-    titles = sorted({a for _, a in rows})
+    current = sorted({a for _, a in rows})
+    titles = current + sorted(o for olds in old_titles.values() for o in olds)
     with ThreadPoolExecutor(3) as pool:
         got = dict(zip(titles, pool.map(lambda t: daily_views(t, start, end), titles)))
-    failed = [t for t, v in got.items() if not v]
-    print(f"{len(titles) - len(failed)} of {len(titles)} articles counted")
+    for new, olds in old_titles.items():
+        both = {}
+        for t in [new] + olds:
+            for d, n in (got.pop(t, None) or {}).items(): both[d] = both.get(d, 0) + n
+        got[new] = both
+    failed = [t for t in current if not got[t]]
+    print(f"{len(current) - len(failed)} of {len(current)} articles counted")
     if failed: print("no counts:", ", ".join(failed[:20]))
-    if len(failed) > 0.02 * len(titles): sys.exit("Too many failed; keeping the old list")
+    if len(failed) > 0.02 * len(current): sys.exit("Too many failed; keeping the old list")
     days = {t: v for t, v in got.items() if v}
     last = last_full_day(days, end)
     if not last: sys.exit("No recent day with counts; keeping the old list")
