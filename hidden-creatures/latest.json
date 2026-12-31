@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:14:29.908101+00:00",
+ "updated": "2026-12-31T19:00:57.111951+00:00",
  "label": "Reported, unverified",
  "credit": "Headlines found with the GDELT Project",
  "creditURL": "https://www.gdeltproject.org/",
@@ -16,7 +16,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "BBC show investigates haunted Redditch hotel with chilling past",
