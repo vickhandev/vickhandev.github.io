@@ -1,0 +1,544 @@
+id,article
+lilith,Lilith
+medusa,Medusa
+nephilim,Nephilim
+ouroboros,Ouroboros
+vampire-upir,Vampire
+leviathan,Leviathan
+bigfoot-sasquatch,Bigfoot
+loch-ness-monster,Loch Ness Monster
+wendigo,Wendigo
+djinn,Jinn
+sun-wukong,Sun Wukong
+reptilian-humanoids,Reptilian humanoid
+baba-yaga,Baba Yaga
+minotaur,Minotaur
+succubus,Succubus
+chupacabra,Chupacabra
+asmodeus,Asmodeus
+skinwalker,Skin-walker
+nymph,Nymph
+mothman,Mothman
+golem,Golem
+homunculus,Homunculus
+werewolf,Werewolf
+seraph,Seraph
+kraken,Kraken
+scylla,Scylla
+kitsune,Kitsune
+phoenix,Phoenix (mythology)
+doppelganger,Doppelgänger
+fairy,Fairy
+slender-man,Slender Man
+drop-bear,Drop bear
+mermaid,Mermaid
+ghost,Ghost
+siren,Siren (mythology)
+unicorn,Unicorn
+la-llorona,La Llorona
+yeti,Yeti
+paul-bunyan,Paul Bunyan
+valkyrie,Valkyrie
+cerberus,Cerberus
+will-o-the-wisp,Will-o'-the-wisp
+typhon,Typhon
+banshee,Banshee
+selkie,Selkie
+ghost-ship-flying-dutchman,Flying Dutchman
+griffin,Griffin
+jormungandr,Jörmungandr
+qilin,Qilin
+sphinx,Sphinx
+incubus,Incubus
+jotunn,Jötunn
+zombie-zombi,Zombie
+garuda,Garuda
+satyr,Satyr
+phaya-naga,Nāga
+cherub,Cherub
+chinese-dragon,Chinese dragon
+pegasus,Pegasus
+charybdis,Charybdis
+chimera,Chimera (mythology)
+oni,Oni
+tiamat,Tiamat
+kappa,Kappa (folklore)
+jersey-devil,Jersey Devil
+basilisk,Basilisk
+sandman,Sandman
+erinyes-furies,Erinyes
+fenrir,Fenrir
+behemoth,Behemoth
+cyclops,Cyclopes
+changeling,Changeling
+krampus,Krampus
+beast-of-gevaudan,Beast of Gévaudan
+jackalope,Jackalope
+bogeyman,Bogeyman
+roc,Roc (mythology)
+quetzalcoatl-feathered-serpent,Quetzalcōātl
+kelpie,Kelpie
+kuchisake-onna,Kuchisake-onna
+leprechaun,Leprechaun
+laestrygonians,Laestrygonians
+wild-hunt,Wild Hunt
+tengu,Tengu
+asura,Asura
+pazuzu,Pazuzu
+naga,Nāga
+alfar,Elf
+centaur,Centaur
+onryo,Onryō
+echidna,Echidna (mythology)
+gargoyle,Gargoyle
+gremlin,Gremlin
+manticore,Manticore
+anansi,Anansi
+goblin,Goblin
+ophanim,Ophanim
+grey-alien,Grey alien
+golden-fleece-ram-chrysomallos,Golden Fleece
+bloody-mary,Bloody Mary (folklore)
+troll,Troll
+gorgons-stheno-and-euryale,Gorgons
+lamia,Lamia
+green-children-of-woolpit,Green children of Woolpit
+dhampir,Dhampir
+ghoul,Ghoul
+revenant,Revenant
+harpy,Harpy
+wyvern,Wyvern
+jiangshi,Jiangshi
+hydra,Lernaean Hydra
+rakshasa,Rakshasa
+apep,Apophis
+jade-rabbit,Moon rabbit
+gnome,Gnome
+grim-reaper,Grim Reaper
+shadow-people,Shadow person
+puca,Púca
+manananggal,Manananggal
+yamata-no-orochi,Yamata no Orochi
+dybbuk,Dybbuk
+naiad,Naiad
+nidhoggr,Nidhogg
+headless-horseman,Headless Horseman
+nordic-aliens,Nordic aliens
+brownie,Brownie (folklore)
+arachne,Arachne
+rusalka,Rusalka
+draugr,Draugr
+flatwoods-monster,Flatwoods monster
+leshy,Leshy
+dullahan,Dullahan
+ogre,Ogre
+bunyip,Bunyip
+bell-witch,Bell Witch
+huginn-and-muninn,Huginn and Muninn
+kobold,Kobold
+faun,Faun
+ifrit,Ifrit
+yaksha,Yaksha
+nereid,Nereids
+varginha-creature,Varginha UFO incident
+fenghuang,Fenghuang
+poltergeist,Poltergeist
+nokk-nacken,Nixie (folklore)
+azure-dragon-qinglong,Azure Dragon
+hecatoncheires,Hecatoncheires
+talos,Talos
+melusine,Melusine
+yuki-onna,Yuki-onna
+lorelei,Lorelei
+thunderbird,Thunderbird (mythology)
+lamassu,Lamassu
+spring-heeled-jack,Spring-heeled Jack
+imp,Imp
+simurgh,Simurgh
+mongolian-death-worm,Mongolian death worm
+wolpertinger,Wolpertinger
+krasue,Krasue
+coco-el-cuco,Coco (folklore)
+yurei,Yūrei
+cockatrice,Cockatrice
+aswang,Aswang
+rougarou,Rougarou
+triton,Triton (mythology)
+befana,Befana
+duende,Duende
+fomorians,Fomorians
+fresno-nightcrawlers,Fresno nightcrawler
+jiuweihu-nine-tailed-fox,Nine-tailed fox
+dryad,Dryad
+raijin,Raijin
+hannya,Hannya
+nuwa,Nüwa
+mokele-mbembe,Mokele-mbembe
+shesha,Shesha
+squonk,Squonk
+cat-sith,Cat-sìth
+ammit,Ammit
+argus-panoptes,Argus Panoptes
+gigantes,Giants (Greek mythology)
+apsara,Apsara
+dvergr,Dwarf (folklore)
+giant,Giant
+nekomata,Nekomata
+nemean-lion,Nemean lion
+kikimora,Kikimora
+bunny-man,Bunny Man
+tsukumogami,Tsukumogami
+pixie,Pixie
+world-turtle,World Turtle
+hopkinsville-goblins,Kelly–Hopkinsville encounter
+sleipnir,Sleipnir
+lindworm,Lindworm
+black-dog,Black dog (folklore)
+humbaba,Humbaba
+bahamut,Bahamut
+wild-man-wodewose,Wild man
+dokkaebi,Dokkaebi
+bakeneko,Bakeneko
+ogopogo,Ogopogo
+lamashtu,Lamashtu
+strigoi,Strigoi
+hippocampus,Hippocampus (mythology)
+sylph,Sylph
+zhu-bajie,Zhu Bajie
+geryon,Geryon
+cynocephaly-dog-headed-men,Cynocephaly
+skunk-ape,Skunk ape
+nuckelavee,Nuckelavee
+cetus,Cetus (mythology)
+yowie,Yowie
+y-ddraig-goch-welsh-dragon,Welsh Dragon
+sha-set-animal,Set animal
+hanako-san,Hanako-san
+undine,Undine
+ratatoskr,Ratatoskr
+vermilion-bird-zhuque,Vermilion Bird
+bakunawa,Bakunawa
+fafnir,Fáfnir
+loveland-frog,Loveland frog
+hobgoblin,Hobgoblin
+e-gui-hungry-ghost,Hungry ghost
+european-dragon,European dragon
+vasuki,Vasuki
+hippogriff,Hippogriff
+jorogumo,Jorōgumo
+montauk-monster,Montauk Monster
+dragon-king-longwang,Dragon King
+koschei-the-deathless,Koshchei
+medjed,Medjed
+fiji-mermaid,Fiji mermaid
+pixiu,Pixiu
+mami-wata,Mami Wata
+mara,Mare (folklore)
+hellhound,Hellhound
+yakshini,Yakshini
+black-shuck,Black Shuck
+tamamo-no-mae,Tamamo-no-Mae
+teke-teke,Teke Teke
+sheyd-shedim,Shedim
+graeae,Graeae
+pocong,Pocong
+kintaro,Kintarō
+sea-serpent,Sea serpent
+jack-o-lantern-folk-spirit,Jack-o'-lantern
+silenus,Silenus
+apkallu,Apkallu
+baku,Baku (mythology)
+yali,Yali (mythology)
+hodag,Hodag
+zahhak,Zahhak
+white-tiger-baihu,White Tiger (mythology)
+nahual,Nagual
+umibozu,Umibōzu
+bake-danuki,Bake-danuki
+garmr,Garmr
+yatagarasu,Yatagarasu
+gashadokuro,Gashadokuro
+deer-woman,Deer Woman
+ziz,Ziz
+buraq,Buraq
+taotie,Taotie
+tsuchinoko,Tsuchinoko
+rainbow-serpent,Rainbow Serpent
+dakini,Dakini
+oceanid,Oceanids
+snipe,Snipe hunt
+shikigami,Shikigami
+jatayu,Jatayu
+merman,Merman
+michigan-dogman,Michigan Dogman
+champ,Champ (folklore)
+hundun,Hundun
+huldra,Hulder
+shuten-doji,Shuten-dōji
+tarasque,Tarasque
+chrysaor,Chrysaor
+mushussu,Mušḫuššu
+black-tortoise-xuanwu,Black Turtle-Snake
+ladon,Ladon (mythology)
+gandharva,Gandharva
+nue,Nue
+wampus-cat,Wampus cat
+domovoy,Domovoy
+camazotz,Camazotz
+black-eyed-children,Black-eyed children
+raiju,Raijū
+komainu,Komainu
+skoll-and-hati,Sköll
+redcap,Redcap
+boggart,Boggart
+spriggan,Spriggan
+goatman,Goatman (urban legend)
+erlking,Erlking
+herne-the-hunter,Herne the Hunter
+nisse-tomte,Nisse (folklore)
+vrykolakas,Vrykolakas
+lambton-worm,Lambton Worm
+hob,Hob (folklore)
+keres,Keres
+rokurokubi,Rokurokubi
+anzu,Anzû
+bennu,Bennu
+ryujin,Ryūjin
+dover-demon,Dover Demon
+vila,Vila (fairy)
+barghest,Barghest
+beast-of-bodmin-moor,British big cats
+strzyga,Strzyga
+snallygaster,Snallygaster
+sanzuwu-three-legged-crow,Three-legged crow
+vegetable-lamb-of-tartary,Vegetable Lamb of Tartary
+mishipeshu-underwater-panther,Underwater panther
+bull-of-heaven,Bull of Heaven
+cretan-bull,Cretan Bull
+werecat,Werecat
+little-green-men,Little green men
+kamadhenu,Kamadhenu
+empusa,Empusa
+salamander-elemental,Salamanders in folklore
+kuntilanak,Kuntilanak
+nure-onna,Nure-onna
+pascagoula-beings,Pascagoula incident
+abhartach,Abhartach
+vodyanoy,Vodyanoy
+stymphalian-birds,Stymphalian birds
+jolakotturinn-yule-cat,Yule cat
+airavata,Airavata
+strix,Strix (mythology)
+hidebehind,Hidebehind
+huldufolk,Huldufólk
+questing-beast,Questing Beast
+alp,Alp (folklore)
+kamaitachi,Kamaitachi
+makara,Makara
+kratt,Kratt
+turul,Turul
+tatzelwurm,Tatzelwurm
+firebird,Firebird (Slavic folklore)
+kinnara,Kinnara
+globster,Globster
+tikbalang,Tikbalang
+ningyo,Ningyo
+uktena,Horned Serpent
+orthrus,Orthrus
+sharabha,Sharabha
+amphisbaena,Amphisbaena
+carbunclo,Carbuncle (legendary creature)
+tylwyth-teg,Tylwyth Teg
+odiyan,Odiyan
+wawel-dragon-smok-wawelski,Wawel Dragon
+beast-of-bray-road,Beast of Bray Road
+hyakki-yagyo-night-parade-of-one-hundred-demons,Hyakki Yagyō
+python,Python (mythology)
+zashiki-warashi,Zashiki-warashi
+futakuchi-onna,Futakuchi-onna
+kodama,Kodama (spirit)
+vetala,Vetala
+gryla,Grýla
+mapinguari,Mapinguari
+perchta,Perchta
+kuttichathan,Kuttichathan
+omukade,Ōmukade
+blemmyes,Blemmyes
+cadborosaurus-caddy,Cadborosaurus
+poludnitsa,Lady Midday
+ceryneian-hind,Ceryneian Hind
+fouke-monster,Fouke Monster
+nopperabo,Noppera-bō
+orang-pendek,Orang Pendek
+tsuchigumo,Tsuchigumo
+rangda,Rangda
+leanan-sidhe,Leanan sídhe
+churel,Churel
+pope-lick-monster,Pope Lick Monster
+pukwudgie,Pukwudgie
+horned-serpent,Horned Serpent
+lotan,Lotan
+peryton,Peryton
+bai-ze,Bai Ze
+xiezhi,Xiezhi
+capricorn-sea-goat,Sea goat
+barong,Barong (mythology)
+sahmeran,Shahmaran
+yong-korean-dragon,Korean dragon
+el-silbon,El Silbón
+siguanaba,Sihuanaba
+cipactli,Cipactli
+cath-palug,Cath Palug
+yama-uba,Yama-uba
+karakasa-obake,Kasa-obake
+jenny-haniver,Jenny Haniver
+yeren,Yeren
+aspidochelone,Aspidochelone
+chort,Chort
+knocker,Knocker (folklore)
+penanggalan,Penanggalan
+dobhar-chu,Dobhar-chú
+gandabherunda,Gandabherunda
+hoop-snake,Hoop snake
+piasa-bird,Piasa
+catoblepas,Catoblepas
+qareen,Qareen
+asena,Asena
+merrow,Merrow
+menehune,Menehune
+mares-of-diomedes,Mares of Diomedes
+hafgufa,Hafgufa
+nachzehrer,Nachzehrer
+solomonar,Solomonari
+hraesvelgr,Hræsvelgr
+cadejo,Cadejo
+ox-head-and-horse-face,Ox-Head and Horse-Face
+ningen,Ningen (folklore)
+yinglong,Yinglong
+lizard-man-of-scape-ore-swamp,Lizard Man of Scape Ore Swamp
+almas,Almas (folklore)
+huma,Huma bird
+laume,Lauma
+sluagh,Sluagh
+ushi-oni,Ushi-oni
+ankou,Ankou
+tiyanak,Tiyanak
+taniwha,Taniwha
+mavka,Mavka
+hamadryad,Hamadryad
+mae-nak,Mae Nak Phra Khanong
+cu-sith,Cù-sìth
+audumbla,Auðumbla
+batibat,Batibat
+leyak,Leyak
+nian,Nian
+moroi,Moroi
+oread,Oread
+azhdaha,Azhdaha
+lemures,Lemures
+skogsra,Skogsrå
+baobhan-sith,Baobh-shìth
+black-annis,Black Annis
+klabautermann,Klabautermann
+amaru,Amaru (mythology)
+kun-and-peng,Peng (mythology)
+pishacha,Pishacha
+takshaka,Takshaka
+gallu,Gallu
+sirin,Sirin
+alkonost,Alkonost
+curupira,Curupira
+tzitzimitl,Tzitzimitl
+caladrius,Caladrius
+marid,Marid
+namazu,Namazu
+soucouyant,Soucouyant
+niu-mowang-bull-demon-king,Bull Demon King
+melon-heads,Melon heads
+tokoloshe,Tokoloshe
+peri,Parī
+leucrota,Crocotta
+church-grim,Church grim
+boo-hag,Boo hag
+owlman,Owlman
+cwn-annwn,Cŵn Annwn
+lilitu,Lilu (mythology)
+glaistig,Glaistig
+hamsa,Hamsa (bird)
+each-uisge,Each-uisge
+jiaolong,Jiaolong
+wewe-gombel,Wewe Gombel
+tityos,Tityos
+longma,Longma
+clurichaun,Clurichaun
+pishtaco,Pishtaco
+daitya,Daitya
+snow-lion,Snow Lion
+adze,Adze (folklore)
+grootslang,Grootslang
+iliamna-lake-monster,Iliamna Lake
+jenny-greenteeth,Jenny Greenteeth
+lusca,Lusca
+ahuizotl,Ahuizotl (mythology)
+momo-missouri-monster,Momo the Monster
+beast-of-busco,Beast of Busco
+dahu,Dahu
+al-mi-raj,Al-Mi'raj
+min-min-light,Min Min light
+inugami,Inugami
+kaliya,Kaliya
+gonggong,Gonggong
+lutin,Lutin
+shachihoko,Shachihoko
+zhulong-torch-dragon,Zhulong (mythology)
+finfolk,Finfolk
+impundulu,Lightning bird
+daidarabotchi,Daidarabotchi
+hairy-man-yokuts,Yokuts
+brahmarakshasa,Brahmarakshasa
+vedrfolnir,Veðrfölnir and eagle
+teumessian-fox,Teumessian fox
+sesshoseki-killing-stone,Sessho-seki
+anqa,Anqa
+yale,Yale (mythical creature)
+taltos,Táltos
+aisha-qandisha,Aisha Qandicha
+calydonian-boar,Calydonian boar hunt
+caoranach,Oilliphéist
+kirtimukha,Kirtimukha
+shtriga,Shtriga
+sarimanok,Sarimanok
+spartoi,Dragon's teeth (mythology)
+kallikantzaros,Kallikantzaros
+big-grey-man-of-ben-macdhui,Am Fear Liath Mòr
+tanngrisnir-and-tanngnjostr,Tanngrisnir and Tanngnjóstr
+ogbanje,Ogbanje
+amabie,Amabie
+gwisin,Gwisin
+girtablullu-scorpion-man,Scorpion man
+vouivre,Guivre
+st-augustine-monster,St. Augustine Monster
+balaur,Balaur
+grindylow,Grindylow
+drekavac,Drekavac
+navagunjara,Navagunjara
+ubume,Ubume
+telchines,Telchines
+kapre,Kapre
+serpopard,Serpopard
+barnacle-goose-myth,Barnacle goose myth
+nurikabe,Nurikabe
+gullinbursti,Gullinbursti
+akabeko,Akabeko
+honey-island-swamp-monster,Honey Island Swamp monster
+altamaha-ha,Altamaha-ha
+pouakai,Pouākai
+fur-bearing-trout,Fur-bearing trout
+eikthyrnir,Eikþyrnir
+lahmu,Lahmu
+kushtaka,Kushtaka
+ghillie-dhu,Ghillie Dhu
+duppy,Duppy
+white-lady,White Lady (ghost)
+bhoot,Bhoot (ghost)
+tahquitz,Tahquitz (spirit)

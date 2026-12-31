@@ -1,0 +1,30 @@
+name: Hidden Creatures Top 100 and Trending
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "43 11 * * *"
+  push:
+    branches: [main]
+    paths: [.github/scripts/popular.py, .github/scripts/creature-articles.csv, .github/workflows/popular.yml]
+permissions:
+  contents: write
+jobs:
+  popular:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python .github/scripts/popular.py
+      - name: Save lists
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add hidden-creatures/popular.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update Hidden Creatures Top 100 and Trending"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done
+          exit 1
