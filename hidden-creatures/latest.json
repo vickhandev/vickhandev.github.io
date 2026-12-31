@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:43:32.234213+00:00",
+ "updated": "2026-12-31T01:19:02.065252+00:00",
  "label": "Reported, unverified",
  "credit": "Headlines found with the GDELT Project",
  "creditURL": "https://www.gdeltproject.org/",
@@ -26,7 +26,8 @@
     }
    ],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   },
   {
    "title": "DNA Finally Reveals The Identity of an African Cryptid With a Lion Mane And a Leopard Spots",
@@ -35,7 +36,8 @@
    "date": "2026-12-27T14:30:00+00:00",
    "creatures": [],
    "kind": "creature",
-   "label": "Reported, unverified"
+   "label": "Reported, unverified",
+   "geoTried": true
   }
  ]
 }
