@@ -1,9 +1,23 @@
 {
- "updated": "2026-12-31T07:30:17.906163+00:00",
+ "updated": "2026-12-31T13:14:29.908101+00:00",
  "label": "Reported, unverified",
  "credit": "Headlines found with the GDELT Project",
  "creditURL": "https://www.gdeltproject.org/",
  "items": [
+  {
+   "title": "U . S . Forest Service Bigfoot files revive interest in 1986 New Mexico sighting",
+   "source": "dchieftain.com",
+   "link": "https://www.dchieftain.com/news/federal-files-renew-focus-on-new-mexico-bigfoot-report/3189502",
+   "date": "2026-12-31T10:30:00+00:00",
+   "creatures": [
+    {
+     "slug": "bigfoot-sasquatch",
+     "name": "Bigfoot (Sasquatch)"
+    }
+   ],
+   "kind": "creature",
+   "label": "Reported, unverified"
+  },
   {
    "title": "BBC show investigates haunted Redditch hotel with chilling past",
    "source": "redditchadvertiser.co.uk",
